@@ -58,6 +58,7 @@ function openWord(id,writeURL=true){
   const title=wordTitle('h2',w.form);title.id='word-title';body.append(posBadge(w.pos),title);
   if(w.ipa||w.reading)body.append(el('p',[w.ipa?`/${w.ipa}/`:'',w.reading].filter(Boolean).join('  ·  '),'pronunciation'));
   const meanings=el('ol');w.meanings.forEach(m=>meanings.append(el('li',m)));body.append(section('意味',meanings));
+  if(typeof w.usage==='string' && w.usage.trim())body.append(section('語義・語法',el('p',w.usage,'paragraph')));
   if(w.tags.length){const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));body.append(section('タグ',tags));}
   if(w.examples?.length){const examples=el('div');w.examples.forEach(e=>{const x=el('div',undefined,'example');x.append(el('p',e.text),el('p',e.translation));examples.append(x);});body.append(section('例文',examples));}
   for(const [key,label] of [['etymology','語源'],['notes','メモ']])if(w[key])body.append(section(label,el('p',w[key],'paragraph')));

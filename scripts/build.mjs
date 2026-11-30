@@ -1,8 +1,10 @@
+import {formsFor} from './inflections.mjs';
 import {cp,mkdir,rm,writeFile} from 'node:fs/promises';
 import {loadAndValidate} from './validate.mjs';
 const {words,classes,sentences}=await loadAndValidate();
 const sentenceMap=new Map(sentences.map(e=>[e.id,e]));
-const publishedWords=words.map(w=>({...w,examples:(w.examples??[]).map(id=>sentenceMap.get(id))}));
+const types = new Map(classes.map(c => [c.name,c]));
+const publishedWords=words.map(w=>({...w,tumInflections:formsFor(w,types.get(w.pos)),examples:(w.examples??[]).map(id=>sentenceMap.get(id))}));
 const output=new URL('../dist/',import.meta.url);
 await rm(output,{recursive:true,force:true});await mkdir(output,{recursive:true});
 await cp(new URL('../site/',import.meta.url),output,{recursive:true});

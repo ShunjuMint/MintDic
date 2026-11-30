@@ -183,5 +183,27 @@
       
     ],
     "ipaManual": false
+  },
+  {
+    "id": "w-65d581ead306418db344e13727bb4865",
+    "form": "mai",
+    "ipa": "mai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "文の名詞節化"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-11-29",
+    "examples": [
+      
+    ],
+    "sense": "後に続く文章を名詞節化する。"
   }
 ]

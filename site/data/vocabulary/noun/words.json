@@ -2133,5 +2133,50 @@
     "examples": [
       
     ]
+  },
+  {
+    "id": "w-4697ea6a5356482da702d6098d64fa8b",
+    "form": "cvaur",
+    "ipa": "kvaul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "塩",
+      "塩化ナトリウム"
+    ],
+    "tags": [
+      "食べ物"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-11-29",
+    "examples": [
+      
+    ],
+    "sense": "食品に塩味をつける調味料として使用される。一般的にはナトリウムの塩化物を指す。"
+  },
+  {
+    "id": "w-7abb7073fde44741a2272dfde297a4d1",
+    "form": "stuus",
+    "ipa": "stuːs",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "砂糖"
+    ],
+    "tags": [
+      "食べ物"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-11-29",
+    "examples": [
+      
+    ],
+    "sense": "主に甜菜から作られる、食品に甘味を加えるための調味料のこと。"
   }
 ]

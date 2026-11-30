@@ -20,6 +20,32 @@
     "updated": "2026-11-16",
     "examples": [
       
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "vit"
+      },
+      {
+        "label": "現在形",
+        "form": "vi"
+      },
+      {
+        "label": "未来形",
+        "form": "vic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "van"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "vir"
+      },
+      {
+        "label": "名詞形",
+        "form": "viif"
+      }
     ]
   }
 ]

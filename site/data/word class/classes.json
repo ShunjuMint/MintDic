@@ -2,7 +2,8 @@
   {
     "id": "noun",
     "name": "名詞",
-    "color": "#FFB5B5"
+    "color": "#FFB5B5",
+    "editableRulesVersion": 1
   },
   {
     "id": "verb",
@@ -11,164 +12,110 @@
     "inflectionRules": [
       {
         "label": "過去形",
-        "position": "語末",
-        "before": "i",
-        "after": "et",
         "tag": "第一動詞",
-        "excludeTags": "第二動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "現在形",
-        "position": "語末",
-        "before": "i",
-        "after": "e",
-        "tag": "第一動詞",
-        "excludeTags": "第二動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "未来形",
-        "position": "語末",
-        "before": "i",
-        "after": "ec",
-        "tag": "第一動詞",
-        "excludeTags": "第二動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "過去形",
-        "position": "語末",
-        "before": "i",
-        "after": "it",
-        "tag": "第二動詞",
-        "excludeTags": "第一動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "現在形",
-        "position": "語末",
-        "before": "i",
-        "after": "i",
-        "tag": "第二動詞",
-        "excludeTags": "第一動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "未来形",
-        "position": "語末",
-        "before": "i",
-        "after": "ic",
-        "tag": "第二動詞",
-        "excludeTags": "第一動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "過去形",
-        "position": "語末",
-        "before": "i",
-        "after": "et",
-        "tag": "",
-        "excludeTags": "第一動詞 第二動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "現在形",
-        "position": "語末",
-        "before": "i",
-        "after": "e",
-        "tag": "",
-        "excludeTags": "第一動詞 第二動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "未来形",
-        "position": "語末",
-        "before": "i",
-        "after": "ec",
-        "tag": "",
-        "excludeTags": "第一動詞 第二動詞",
-        "fallback": "はい"
-      },
-      {
-        "label": "過去形",
         "position": "語末",
         "before": "e",
         "after": "et",
-        "tag": "第一動詞",
         "excludeTags": "第二動詞",
         "fallback": "はい"
       },
       {
         "label": "現在形",
+        "tag": "第一動詞",
         "position": "語末",
         "before": "e",
         "after": "e",
-        "tag": "第一動詞",
         "excludeTags": "第二動詞",
         "fallback": "はい"
       },
       {
         "label": "未来形",
+        "tag": "第一動詞",
         "position": "語末",
         "before": "e",
         "after": "ec",
-        "tag": "第一動詞",
         "excludeTags": "第二動詞",
         "fallback": "はい"
       },
       {
         "label": "過去形",
-        "position": "語末",
-        "before": "e",
-        "after": "it",
         "tag": "第二動詞",
+        "position": "語末",
+        "before": "i",
+        "after": "it",
         "excludeTags": "第一動詞",
         "fallback": "はい"
       },
       {
         "label": "現在形",
-        "position": "語末",
-        "before": "e",
-        "after": "i",
         "tag": "第二動詞",
+        "position": "語末",
+        "before": "i",
+        "after": "i",
         "excludeTags": "第一動詞",
         "fallback": "はい"
       },
       {
         "label": "未来形",
-        "position": "語末",
-        "before": "e",
-        "after": "ic",
         "tag": "第二動詞",
+        "position": "語末",
+        "before": "i",
+        "after": "ic",
         "excludeTags": "第一動詞",
         "fallback": "はい"
       },
       {
-        "label": "過去形",
+        "label": "受動分詞形",
+        "tag": "第一動詞",
         "position": "語末",
         "before": "e",
-        "after": "it",
-        "tag": "",
-        "excludeTags": "第一動詞 第二動詞",
+        "after": "un",
+        "excludeTags": "第二動詞",
         "fallback": "はい"
       },
       {
-        "label": "現在形",
+        "label": "受動分詞形",
+        "tag": "第二動詞",
         "position": "語末",
-        "before": "e",
-        "after": "i",
-        "tag": "",
-        "excludeTags": "第一動詞 第二動詞",
+        "before": "i",
+        "after": "an",
+        "excludeTags": "第一動詞",
         "fallback": "はい"
       },
       {
-        "label": "未来形",
+        "label": "能動分詞形",
+        "tag": "第一動詞",
         "position": "語末",
         "before": "e",
-        "after": "ic",
-        "tag": "",
-        "excludeTags": "第一動詞 第二動詞",
+        "after": "er",
+        "excludeTags": "第二動詞",
+        "fallback": "はい"
+      },
+      {
+        "label": "能動分詞形",
+        "tag": "第二動詞",
+        "position": "語末",
+        "before": "i",
+        "after": "ir",
+        "excludeTags": "第一動詞",
+        "fallback": "はい"
+      },
+      {
+        "label": "名詞形",
+        "tag": "第一動詞",
+        "position": "語末",
+        "before": "e",
+        "after": "eef",
+        "excludeTags": "第二動詞",
+        "fallback": "はい"
+      },
+      {
+        "label": "名詞形",
+        "tag": "第二動詞",
+        "position": "語末",
+        "before": "i",
+        "after": "iif",
+        "excludeTags": "第一動詞",
         "fallback": "はい"
       }
     ],
@@ -177,16 +124,39 @@
   {
     "id": "modifier",
     "name": "修飾詞",
-    "color": "#FFB5F5"
+    "color": "#FFB5F5",
+    "editableRulesVersion": 1,
+    "inflectionRules": [
+      {
+        "label": "比較級",
+        "tag": "第一修飾詞",
+        "position": "語末",
+        "before": "oc",
+        "after": "ora",
+        "excludeTags": "第二修飾詞",
+        "fallback": "はい"
+      },
+      {
+        "label": "比較級",
+        "tag": "第二修飾詞",
+        "position": "語末",
+        "before": "ar",
+        "after": "am",
+        "excludeTags": "第一修飾詞",
+        "fallback": "はい"
+      }
+    ]
   },
   {
     "id": "conjunction",
     "name": "接続詞",
-    "color": "#FFE9B5"
+    "color": "#FFE9B5",
+    "editableRulesVersion": 1
   },
   {
     "id": "function",
     "name": "機能詞",
-    "color": "#E1B5FF"
+    "color": "#E1B5FF",
+    "editableRulesVersion": 1
   }
 ]

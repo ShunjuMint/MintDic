@@ -47,5 +47,1960 @@
         "form": "viif"
       }
     ]
+  },
+  {
+    "id": "w-6aeaf4acf4534dde8940196cf7a3f53f",
+    "form": "faure",
+    "ipa": "faule",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "食べる",
+      "飲む",
+      "食事する",
+      "摂取する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "fauret"
+      },
+      {
+        "label": "現在形",
+        "form": "faure"
+      },
+      {
+        "label": "未来形",
+        "form": "faurec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "faurun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "faurer"
+      },
+      {
+        "label": "名詞形",
+        "form": "faureef"
+      }
+    ]
+  },
+  {
+    "id": "w-058840ad8b2c4c2f97a9e07bdd3d16a5",
+    "form": "sci",
+    "ipa": "ski",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "行く",
+      "たどり着く"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "scit"
+      },
+      {
+        "label": "現在形",
+        "form": "sci"
+      },
+      {
+        "label": "未来形",
+        "form": "scic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "scan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "scir"
+      },
+      {
+        "label": "名詞形",
+        "form": "sciif"
+      }
+    ]
+  },
+  {
+    "id": "w-5e449c06f8c44d059077b965293e65bb",
+    "form": "seti",
+    "ipa": "seti",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "来る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "setit"
+      },
+      {
+        "label": "現在形",
+        "form": "seti"
+      },
+      {
+        "label": "未来形",
+        "form": "setic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "setan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "setir"
+      },
+      {
+        "label": "名詞形",
+        "form": "setiif"
+      }
+    ]
+  },
+  {
+    "id": "w-a4823d98f4bc4e1d8402de1c8da9753f",
+    "form": "feiri",
+    "ipa": "feili",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "歩く"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "feirit"
+      },
+      {
+        "label": "現在形",
+        "form": "feiri"
+      },
+      {
+        "label": "未来形",
+        "form": "feiric"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "feiran"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "feirir"
+      },
+      {
+        "label": "名詞形",
+        "form": "feiriif"
+      }
+    ]
+  },
+  {
+    "id": "w-2b0deac7cd9b4454b2f2e2ccb9cb9932",
+    "form": "speti",
+    "ipa": "speti",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "走る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "spetit"
+      },
+      {
+        "label": "現在形",
+        "form": "speti"
+      },
+      {
+        "label": "未来形",
+        "form": "spetic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "spetan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "spetir"
+      },
+      {
+        "label": "名詞形",
+        "form": "spetiif"
+      }
+    ]
+  },
+  {
+    "id": "w-72c6200bcbc74f338cd3c3abe39d67cb",
+    "form": "noini",
+    "ipa": "noini",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "泳ぐ"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "noinit"
+      },
+      {
+        "label": "現在形",
+        "form": "noini"
+      },
+      {
+        "label": "未来形",
+        "form": "noinic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "noinan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "noinir"
+      },
+      {
+        "label": "名詞形",
+        "form": "noiniif"
+      }
+    ]
+  },
+  {
+    "id": "w-c9be0b46529d420f9a463b370dfdabb5",
+    "form": "tumi",
+    "ipa": "tumi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "飛び跳ねる",
+      "跳躍する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tumit"
+      },
+      {
+        "label": "現在形",
+        "form": "tumi"
+      },
+      {
+        "label": "未来形",
+        "form": "tumic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tuman"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tumir"
+      },
+      {
+        "label": "名詞形",
+        "form": "tumiif"
+      }
+    ]
+  },
+  {
+    "id": "w-e083215aa7154b28bb6bb1d22c6a0a4c",
+    "form": "fani",
+    "ipa": "fani",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "飛ぶ",
+      "飛行する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "fanit"
+      },
+      {
+        "label": "現在形",
+        "form": "fani"
+      },
+      {
+        "label": "未来形",
+        "form": "fanic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "fanan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "fanir"
+      },
+      {
+        "label": "名詞形",
+        "form": "faniif"
+      }
+    ]
+  },
+  {
+    "id": "w-37d18fa25f8e4107a7b20275ab324f29",
+    "form": "rvei",
+    "ipa": "lvei",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "落ちる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "rveit"
+      },
+      {
+        "label": "現在形",
+        "form": "rvei"
+      },
+      {
+        "label": "未来形",
+        "form": "rveic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "rvean"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "rveir"
+      },
+      {
+        "label": "名詞形",
+        "form": "rveiif"
+      }
+    ]
+  },
+  {
+    "id": "w-7b49d1730a0f4d2fbc94046bd6cbe7aa",
+    "form": "rve",
+    "ipa": "lve",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "落す"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "rvet"
+      },
+      {
+        "label": "現在形",
+        "form": "rve"
+      },
+      {
+        "label": "未来形",
+        "form": "rvec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "rvun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "rver"
+      },
+      {
+        "label": "名詞形",
+        "form": "rveef"
+      }
+    ]
+  },
+  {
+    "id": "w-78c0f9f4760a48b9a648f0e7305d53b2",
+    "form": "roisi",
+    "ipa": "loisi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "立つ"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "roisit"
+      },
+      {
+        "label": "現在形",
+        "form": "roisi"
+      },
+      {
+        "label": "未来形",
+        "form": "roisic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "roisan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "roisir"
+      },
+      {
+        "label": "名詞形",
+        "form": "roisiif"
+      }
+    ]
+  },
+  {
+    "id": "w-b21397033b284ab9a036e7c6c53d2fa7",
+    "form": "dici",
+    "ipa": "diki",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "座る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "dicit"
+      },
+      {
+        "label": "現在形",
+        "form": "dici"
+      },
+      {
+        "label": "未来形",
+        "form": "dicic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "dican"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "dicir"
+      },
+      {
+        "label": "名詞形",
+        "form": "diciif"
+      }
+    ]
+  },
+  {
+    "id": "w-26921e5314f347b6bb43e61807d4cd6a",
+    "form": "rafi",
+    "ipa": "lafi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "寝る",
+      "睡眠する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "rafit"
+      },
+      {
+        "label": "現在形",
+        "form": "rafi"
+      },
+      {
+        "label": "未来形",
+        "form": "rafic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "rafan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "rafir"
+      },
+      {
+        "label": "名詞形",
+        "form": "rafiif"
+      }
+    ]
+  },
+  {
+    "id": "w-06df9d0934954b45a7058f0cd0718aab",
+    "form": "teni",
+    "ipa": "teni",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "起床する",
+      "起きる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tenit"
+      },
+      {
+        "label": "現在形",
+        "form": "teni"
+      },
+      {
+        "label": "未来形",
+        "form": "tenic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tenan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tenir"
+      },
+      {
+        "label": "名詞形",
+        "form": "teniif"
+      }
+    ]
+  },
+  {
+    "id": "w-ce12709da23e4059b237d2acc0ff3062",
+    "form": "ofi",
+    "ipa": "ofi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "入る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "ofit"
+      },
+      {
+        "label": "現在形",
+        "form": "ofi"
+      },
+      {
+        "label": "未来形",
+        "form": "ofic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "ofan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "ofir"
+      },
+      {
+        "label": "名詞形",
+        "form": "ofiif"
+      }
+    ]
+  },
+  {
+    "id": "w-4457488136294d5f804cb57a8a488f3c",
+    "form": "veni",
+    "ipa": "veni",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "出る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "venit"
+      },
+      {
+        "label": "現在形",
+        "form": "veni"
+      },
+      {
+        "label": "未来形",
+        "form": "venic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "venan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "venir"
+      },
+      {
+        "label": "名詞形",
+        "form": "veniif"
+      }
+    ]
+  },
+  {
+    "id": "w-a0b28921992540f4ac16b75fddc04646",
+    "form": "ape",
+    "ipa": "ape",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "持つ",
+      "所持する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "apet"
+      },
+      {
+        "label": "現在形",
+        "form": "ape"
+      },
+      {
+        "label": "未来形",
+        "form": "apec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "apun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "aper"
+      },
+      {
+        "label": "名詞形",
+        "form": "apeef"
+      }
+    ]
+  },
+  {
+    "id": "w-b253b6845d9c420c9e665043763a7821",
+    "form": "ute",
+    "ipa": "ute",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "置く",
+      "設置する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "utet"
+      },
+      {
+        "label": "現在形",
+        "form": "ute"
+      },
+      {
+        "label": "未来形",
+        "form": "utec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "utun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "uter"
+      },
+      {
+        "label": "名詞形",
+        "form": "uteef"
+      }
+    ]
+  },
+  {
+    "id": "w-472268283f2a44288bd9d6a8cda4cc72",
+    "form": "doste",
+    "ipa": "doste",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "取る",
+      "取得する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "dostet"
+      },
+      {
+        "label": "現在形",
+        "form": "doste"
+      },
+      {
+        "label": "未来形",
+        "form": "dostec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "dostun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "doster"
+      },
+      {
+        "label": "名詞形",
+        "form": "dosteef"
+      }
+    ]
+  },
+  {
+    "id": "w-467fbd6a9bda4a8688ec251f1e5fdb80",
+    "form": "dome",
+    "ipa": "dome",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "押す"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "domet"
+      },
+      {
+        "label": "現在形",
+        "form": "dome"
+      },
+      {
+        "label": "未来形",
+        "form": "domec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "domun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "domer"
+      },
+      {
+        "label": "名詞形",
+        "form": "domeef"
+      }
+    ]
+  },
+  {
+    "id": "w-f68605581dc649e78ba25cf337cbd73b",
+    "form": "ucuse",
+    "ipa": "ukuse",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "引く"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "ucuset"
+      },
+      {
+        "label": "現在形",
+        "form": "ucuse"
+      },
+      {
+        "label": "未来形",
+        "form": "ucusec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "ucusun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "ucuser"
+      },
+      {
+        "label": "名詞形",
+        "form": "ucuseef"
+      }
+    ]
+  },
+  {
+    "id": "w-64599dfe3d704c6c87871a2f6e24a5d2",
+    "form": "haife",
+    "ipa": "haife",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "見る"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "haifet"
+      },
+      {
+        "label": "現在形",
+        "form": "haife"
+      },
+      {
+        "label": "未来形",
+        "form": "haifec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "haifun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "haifer"
+      },
+      {
+        "label": "名詞形",
+        "form": "haifeef"
+      }
+    ]
+  },
+  {
+    "id": "w-a2c0c12cb87a4802865c726043d9af3d",
+    "form": "peme",
+    "ipa": "peme",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "聞く"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "sense": "自然に聞こえる、に近い。",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "pemet"
+      },
+      {
+        "label": "現在形",
+        "form": "peme"
+      },
+      {
+        "label": "未来形",
+        "form": "pemec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "pemun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "pemer"
+      },
+      {
+        "label": "名詞形",
+        "form": "pemeef"
+      }
+    ]
+  },
+  {
+    "id": "w-34e15a5a8f1e4e6e8acac7a71dcdd2e8",
+    "form": "vire",
+    "ipa": "vile",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "聴く"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "sense": "意識して聴く、に近い。ラジオを聴く、など。",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "viret"
+      },
+      {
+        "label": "現在形",
+        "form": "vire"
+      },
+      {
+        "label": "未来形",
+        "form": "virec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "virun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "virer"
+      },
+      {
+        "label": "名詞形",
+        "form": "vireef"
+      }
+    ]
+  },
+  {
+    "id": "w-405cd8f379c94cd39e36d9cf90baab78",
+    "form": "tume",
+    "ipa": "tume",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "伝える",
+      "告げる",
+      "（言語を）話す"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tumet"
+      },
+      {
+        "label": "現在形",
+        "form": "tume"
+      },
+      {
+        "label": "未来形",
+        "form": "tumec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tumun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tumer"
+      },
+      {
+        "label": "名詞形",
+        "form": "tumeef"
+      }
+    ]
+  },
+  {
+    "id": "w-5358f1fa6426430ebb024c6326bef214",
+    "form": "soife",
+    "ipa": "soife",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "会話する",
+      "話す"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "soifet"
+      },
+      {
+        "label": "現在形",
+        "form": "soife"
+      },
+      {
+        "label": "未来形",
+        "form": "soifec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "soifun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "soifer"
+      },
+      {
+        "label": "名詞形",
+        "form": "soifeef"
+      }
+    ]
+  },
+  {
+    "id": "w-5425f42bc0d34c4d9c3d43af0a6a0a86",
+    "form": "vaice",
+    "ipa": "vaike",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "言う",
+      "発言する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "vaicet"
+      },
+      {
+        "label": "現在形",
+        "form": "vaice"
+      },
+      {
+        "label": "未来形",
+        "form": "vaicec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "vaicun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "vaicer"
+      },
+      {
+        "label": "名詞形",
+        "form": "vaiceef"
+      }
+    ]
+  },
+  {
+    "id": "w-4fe3880bc61e42af8382b7b6320ad2dc",
+    "form": "jufe",
+    "ipa": "jufe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "知る",
+      "知覚する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "jufet"
+      },
+      {
+        "label": "現在形",
+        "form": "jufe"
+      },
+      {
+        "label": "未来形",
+        "form": "jufec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "jufun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "jufer"
+      },
+      {
+        "label": "名詞形",
+        "form": "jufeef"
+      }
+    ]
+  },
+  {
+    "id": "w-4d3d2b2398da439696ed9fd434889245",
+    "form": "juce",
+    "ipa": "juke",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "考える"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "jucet"
+      },
+      {
+        "label": "現在形",
+        "form": "juce"
+      },
+      {
+        "label": "未来形",
+        "form": "jucec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "jucun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "jucer"
+      },
+      {
+        "label": "名詞形",
+        "form": "juceef"
+      }
+    ]
+  },
+  {
+    "id": "w-1c4ec398f95340fb9c46ce74e929e715",
+    "form": "vre",
+    "ipa": "vle",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "感じる"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "vret"
+      },
+      {
+        "label": "現在形",
+        "form": "vre"
+      },
+      {
+        "label": "未来形",
+        "form": "vrec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "vrun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "vrer"
+      },
+      {
+        "label": "名詞形",
+        "form": "vreef"
+      }
+    ]
+  },
+  {
+    "id": "w-aaaf5f23c9c349de8346cb440133fa84",
+    "form": "atufe",
+    "ipa": "atufe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "欲する",
+      "要求する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "atufet"
+      },
+      {
+        "label": "現在形",
+        "form": "atufe"
+      },
+      {
+        "label": "未来形",
+        "form": "atufec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "atufun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "atufer"
+      },
+      {
+        "label": "名詞形",
+        "form": "atufeef"
+      }
+    ]
+  },
+  {
+    "id": "w-c058d200a65945a5a808c7d72807d42c",
+    "form": "naape",
+    "ipa": "naːpe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "与える",
+      "渡す"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "naapet"
+      },
+      {
+        "label": "現在形",
+        "form": "naape"
+      },
+      {
+        "label": "未来形",
+        "form": "naapec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "naapun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "naaper"
+      },
+      {
+        "label": "名詞形",
+        "form": "naapeef"
+      }
+    ]
+  },
+  {
+    "id": "w-9bec7289069848d8a5a851a64298ee42",
+    "form": "haase",
+    "ipa": "haːse",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "作製する",
+      "作る"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "haaset"
+      },
+      {
+        "label": "現在形",
+        "form": "haase"
+      },
+      {
+        "label": "未来形",
+        "form": "haasec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "haasun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "haaser"
+      },
+      {
+        "label": "名詞形",
+        "form": "haaseef"
+      }
+    ]
+  },
+  {
+    "id": "w-54e88a08eccd4f1d8d16e99b64455e88",
+    "form": "vruite",
+    "ipa": "vluite",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "壊す",
+      "破壊する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "vruitet"
+      },
+      {
+        "label": "現在形",
+        "form": "vruite"
+      },
+      {
+        "label": "未来形",
+        "form": "vruitec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "vruitun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "vruiter"
+      },
+      {
+        "label": "名詞形",
+        "form": "vruiteef"
+      }
+    ]
+  },
+  {
+    "id": "w-e1f022608bbe4da899a0a2732cd877c5",
+    "form": "shafe",
+    "ipa": "ʃafe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "切る",
+      "切断する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "shafet"
+      },
+      {
+        "label": "現在形",
+        "form": "shafe"
+      },
+      {
+        "label": "未来形",
+        "form": "shafec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "shafun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "shafer"
+      },
+      {
+        "label": "名詞形",
+        "form": "shafeef"
+      }
+    ]
+  },
+  {
+    "id": "w-0a19ba920d7e4e43a955ace07cd4676e",
+    "form": "pari",
+    "ipa": "pali",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "燃える",
+      "燃焼する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "parit"
+      },
+      {
+        "label": "現在形",
+        "form": "pari"
+      },
+      {
+        "label": "未来形",
+        "form": "paric"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "paran"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "parir"
+      },
+      {
+        "label": "名詞形",
+        "form": "pariif"
+      }
+    ]
+  },
+  {
+    "id": "w-7defd35caa53429a9d69187a54eeae01",
+    "form": "cvuri",
+    "ipa": "kvuli",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "死ぬ",
+      "死亡する",
+      "生命活動が停止する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "cvurit"
+      },
+      {
+        "label": "現在形",
+        "form": "cvuri"
+      },
+      {
+        "label": "未来形",
+        "form": "cvuric"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "cvuran"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "cvurir"
+      },
+      {
+        "label": "名詞形",
+        "form": "cvuriif"
+      }
+    ]
+  },
+  {
+    "id": "w-78c84a1a039f4e239f6f669e810aace1",
+    "form": "ocri",
+    "ipa": "okli",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "生きる",
+      "生命活動を継続する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "ocrit"
+      },
+      {
+        "label": "現在形",
+        "form": "ocri"
+      },
+      {
+        "label": "未来形",
+        "form": "ocric"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "ocran"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "ocrir"
+      },
+      {
+        "label": "名詞形",
+        "form": "ocriif"
+      }
+    ]
+  },
+  {
+    "id": "w-a7d9098010a84e3ba32921424f755ac6",
+    "form": "use",
+    "ipa": "use",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "好む"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "uset"
+      },
+      {
+        "label": "現在形",
+        "form": "use"
+      },
+      {
+        "label": "未来形",
+        "form": "usec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "usun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "user"
+      },
+      {
+        "label": "名詞形",
+        "form": "useef"
+      }
+    ]
+  },
+  {
+    "id": "w-359dfa344129463f8a92edbb2364783a",
+    "form": "suure",
+    "ipa": "suːle",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "愛する",
+      "恋愛する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "suuret"
+      },
+      {
+        "label": "現在形",
+        "form": "suure"
+      },
+      {
+        "label": "未来形",
+        "form": "suurec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "suurun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "suurer"
+      },
+      {
+        "label": "名詞形",
+        "form": "suureef"
+      }
+    ]
+  },
+  {
+    "id": "w-3dc7b43f8e634cf58d060899e572b2c1",
+    "form": "cnaane",
+    "ipa": "knaːne",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "恐れる"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "cnaanet"
+      },
+      {
+        "label": "現在形",
+        "form": "cnaane"
+      },
+      {
+        "label": "未来形",
+        "form": "cnaanec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "cnaanun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "cnaaner"
+      },
+      {
+        "label": "名詞形",
+        "form": "cnaaneef"
+      }
+    ]
   }
 ]

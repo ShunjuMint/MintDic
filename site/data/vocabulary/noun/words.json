@@ -2178,5 +2178,49 @@
       
     ],
     "sense": "主に甜菜から作られる、食品に甘味を加えるための調味料のこと。"
+  },
+  {
+    "id": "w-c356139d8a8b4f37929a0c52e38580a7",
+    "form": "faurom",
+    "ipa": "faulom",
+    "etymology": "faur- 食にまつわる語幹",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "食べ物",
+      "食品"
+    ],
+    "tags": [
+      "食べ物"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-61f41b19ebda46f8945b500645e9ce2a",
+    "form": "shafus",
+    "ipa": "ʃafus",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "断片",
+      "かけら"
+    ],
+    "tags": [
+      "物質"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-01",
+    "examples": [
+      
+    ]
   }
 ]

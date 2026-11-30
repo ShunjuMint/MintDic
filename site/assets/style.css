@@ -1092,3 +1092,8 @@ header nav .site-switch:focus-visible {
 #word-title { margin-top: .5rem; padding-top: calc(var(--font-size-romanization-detail) + .4em); }
 .detail-section { border-top: 0; padding-top: 0; }
 .detail-section h3 { font-size: var(--font-size-label); letter-spacing: normal; }
+
+.inflections {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.75rem 1rem;margin:0;}
+.inflections dt {font-weight:600;}
+.inflections dd {margin:0;font-size:1.6rem;overflow-wrap:anywhere;}
+.inflections .romanization {font-size:.85rem;}

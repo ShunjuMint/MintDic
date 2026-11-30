@@ -63,6 +63,11 @@ function openWord(id,writeURL=true){
   for (const [label, text] of [['語義', sense], ['語法', w.usageNote]]) {
     if (typeof text === 'string' && text.trim()) body.append(section(label, el('p', text, 'paragraph')));
   }
+  if(w.tumInflections?.length){
+    const list=el('dl',undefined,'inflections');
+    for(const {label,form} of w.tumInflections) list.append(el('dt',label),wordTitle('dd',form));
+    body.append(section('活用形',list));
+  }
   if(w.examples?.length){const examples=el('div');w.examples.forEach(e=>{const x=el('div',undefined,'example');x.append(el('p',e.text),el('p',e.translation));examples.append(x);});body.append(section('例文',examples));}
   for(const [key,label] of [['etymology','語源'],['notes','メモ']])if(w[key])body.append(section(label,el('p',w[key],'paragraph')));
   if(w.related?.length){const links=el('div',undefined,'card-tags');w.related.forEach(id=>{const other=words.find(x=>x.id===id);if(other)links.append(button(other.form+' ↗','outline',()=>openWord(id)));});body.append(section('関連語',links));}

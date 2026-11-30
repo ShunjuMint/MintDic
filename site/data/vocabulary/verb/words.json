@@ -1257,7 +1257,10 @@
     ],
     "updated": "2026-12-01",
     "examples": [
-      
+      {
+        "text": "tas tum soife ce.",
+        "translation": "私はTumを話す。"
+      }
     ],
     "tumInflections": [
       {

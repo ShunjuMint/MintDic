@@ -4,7 +4,7 @@ import {loadAndValidate} from './validate.mjs';
 const {words,classes,sentences}=await loadAndValidate();
 const sentenceMap=new Map(sentences.map(e=>[e.id,e]));
 const types = new Map(classes.map(c => [c.name,c]));
-const publishedWords=words.map(w=>({...w,tumInflections:formsFor(w,types.get(w.pos)),examples:(w.examples??[]).map(id=>sentenceMap.get(id))}));
+const publishedWords=words.map(w=>({...w,tumInflections:formsFor(w,types.get(w.pos)),examples:(w.examples??[]).map(example=>typeof example==='string'?sentenceMap.get(example):example)}));
 const output=new URL('../dist/',import.meta.url);
 await rm(output,{recursive:true,force:true});await mkdir(output,{recursive:true});
 await cp(new URL('../site/',import.meta.url),output,{recursive:true});

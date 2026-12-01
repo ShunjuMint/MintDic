@@ -41,5 +41,610 @@
     "examples": [
       
     ]
+  },
+  {
+    "id": "w-53b74d816776411fb5f3a66822d6eb4d",
+    "form": "nacar",
+    "ipa": "nakal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "大きい",
+      "大きく"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "nacam"
+      }
+    ]
+  },
+  {
+    "id": "w-44cc32a647784e53a16984def810bef7",
+    "form": "ramar",
+    "ipa": "lamal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "小さい",
+      "小さく"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "ramam"
+      }
+    ]
+  },
+  {
+    "id": "w-a62a6f146c33423aa8bbf92271993e39",
+    "form": "notar",
+    "ipa": "notal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "長い",
+      "長く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "notam"
+      }
+    ]
+  },
+  {
+    "id": "w-d07e737c4557435a8eea7857a81d2560",
+    "form": "vinar",
+    "ipa": "vinal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "短い",
+      "短く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "vinam"
+      }
+    ]
+  },
+  {
+    "id": "w-149ea996758a4c93857fd82213bb3c82",
+    "form": "humar",
+    "ipa": "humal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "高い",
+      "高く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "humam"
+      }
+    ]
+  },
+  {
+    "id": "w-90c52fc1862e4701a42d72e318424676",
+    "form": "hacar",
+    "ipa": "hakal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "低い",
+      "低く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "hacam"
+      }
+    ]
+  },
+  {
+    "id": "w-5428bdee67084692ab2b40ac1ea74dcc",
+    "form": "duucar",
+    "ipa": "duːkal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "多い"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "duucam"
+      }
+    ]
+  },
+  {
+    "id": "w-46c0c6913ff74d9c9bba477a87b44ded",
+    "form": "dufar",
+    "ipa": "dufal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "少ない"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "dufam"
+      }
+    ]
+  },
+  {
+    "id": "w-bf1f00d691f14c9887294b7202071b7a",
+    "form": "jatar",
+    "ipa": "jatal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "重い"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "jatam"
+      }
+    ]
+  },
+  {
+    "id": "w-5c4c75ccb23f46f9a2b326d2dcc7b4aa",
+    "form": "par",
+    "ipa": "pal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "軽い"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "pam"
+      }
+    ]
+  },
+  {
+    "id": "w-c15bde8c613f44a5b8ee71a86207e139",
+    "form": "cedoc",
+    "ipa": "kedok",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "熱い",
+      "暑い"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "cedora"
+      }
+    ]
+  },
+  {
+    "id": "w-5c2a0d58aa2c45c4a182090707ebdd78",
+    "form": "vunoc",
+    "ipa": "vunok",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "冷たい"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "vunora"
+      }
+    ]
+  },
+  {
+    "id": "w-31ffc8c1caf345c79756d9a847fc6001",
+    "form": "spaasoc",
+    "ipa": "spaːsok",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "寒い"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "spaasora"
+      }
+    ]
+  },
+  {
+    "id": "w-41e1cda314f64830a4c21f6643f589e4",
+    "form": "stunoc",
+    "ipa": "stunok",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "暖かい"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "stunora"
+      }
+    ]
+  },
+  {
+    "id": "w-7465932cf4cf4183b08e86ae7c500e4f",
+    "form": "shofoc",
+    "ipa": "ʃofok",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "新しい"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "shofora"
+      }
+    ]
+  },
+  {
+    "id": "w-664aa9836902462980f42f01c4998fb8",
+    "form": "croc",
+    "ipa": "klok",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "古い"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "crora"
+      }
+    ]
+  },
+  {
+    "id": "w-eea23efc59364b06a47ad8533ea071ec",
+    "form": "stiitar",
+    "ipa": "stiːtal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "強い",
+      "強く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "stiitam"
+      }
+    ]
+  },
+  {
+    "id": "w-b8abaa47e4d94a90ae4639e2bc652c65",
+    "form": "rvimar",
+    "ipa": "lvimal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "弱い",
+      "弱く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "rvimam"
+      }
+    ]
+  },
+  {
+    "id": "w-000604e626cc4a0491d53b91a07728d2",
+    "form": "sar",
+    "ipa": "sal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "良い"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "sam"
+      }
+    ]
+  },
+  {
+    "id": "w-84823f6467834aa3b8d8c969ab93202b",
+    "form": "far",
+    "ipa": "fal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "悪い"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "fam"
+      }
+    ]
+  },
+  {
+    "id": "w-6a334231423f46bda8c242ff85206435",
+    "form": "shar",
+    "ipa": "ʃal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "速い",
+      "速く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "sham"
+      }
+    ]
+  },
+  {
+    "id": "w-b81033cac0a64df8bdc119ae7dc05980",
+    "form": "maar",
+    "ipa": "maːl",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "遅い",
+      "遅く"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-02",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "maam"
+      }
+    ]
   }
 ]

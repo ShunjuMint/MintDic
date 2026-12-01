@@ -18,7 +18,7 @@ test('例文ID・本文・訳・参照先を検証する',()=>{
   assert.throws(()=>validate([word],config,[{...sentence,text:''}]),/text/);
   assert.throws(()=>validate([word],config,[{...sentence,translation:''}]),/translation/);
   assert.throws(()=>validate([word],config,[{...sentence,id:'bad id'}]),/例文ID/);
-  assert.throws(()=>validate([{...word,examples:[sentence]}],config,[sentence]),/例文ID/);
+  assert.throws(()=>validate([{...word,examples:[{text:'Example'}]}],config,[sentence]),/translation/);
 });
 
 test('複数ファイルの例文を参照順に公開し、共有例文の修正と単語追加を反映する',async()=>{
@@ -32,7 +32,8 @@ test('複数ファイルの例文を参照順に公開し、共有例文の修�
     await mkdir(path.join(root,'site/data/sample sentence'),{recursive:true});
     await write('site/data/config.json',config);
     await write('site/data/word class/classes.json',[{id:'noun',name:'名詞'}]);
-    const stored=[{...word,examples:['s2','s1']},{...word,id:'w2'}];
+    const inline={text:'Inline',translation:'直接入力'};
+    const stored=[{...word,examples:['s2','s1',inline]},{...word,id:'w2'}];
     await write('site/data/vocabulary/noun/words.json',stored);
     await write('site/data/sample sentence/基本.json',[sentence]);
     await write('site/data/sample sentence/other.json',[{id:'s2',text:'Second',translation:'二つ目'}]);
@@ -40,7 +41,8 @@ test('複数ファイルの例文を参照順に公開し、共有例文の修�
     let result=run('build.mjs');assert.equal(result.status,0,result.stderr);
     const readPublished=async()=>JSON.parse(await readFile(path.join(root,'dist/data/words.json'),'utf8'));
     let published=await readPublished();
-    assert.deepEqual(published[0].examples.map(e=>e.id),['s2','s1']);
+    assert.deepEqual(published[0].examples.slice(0,2).map(e=>e.id),['s2','s1']);
+    assert.deepEqual(published[0].examples[2],inline);
     assert.equal(published[1].examples[0].text,'Example');
     assert.equal(await readFile(path.join(root,'site/data/vocabulary/noun/words.json'),'utf8'),original);
     await write('site/data/sample sentence/基本.json',[{...sentence,text:'Changed'}]);
@@ -51,7 +53,7 @@ test('複数ファイルの例文を参照順に公開し、共有例文の修�
     result=run('add-word.mjs',['--id','new','--form','New','--pos','noun','--meaning','新規']);
     assert.equal(result.status,0,result.stderr);
     const saved=JSON.parse(await readFile(path.join(root,'site/data/vocabulary/noun/words.json'),'utf8'));
-    assert.deepEqual(saved[0].examples,['s2','s1']);
+    assert.deepEqual(saved[0].examples,['s2','s1',inline]);
     await write('site/data/sample sentence/other.json',[sentence]);
     result=run('build.mjs');assert.notEqual(result.status,0);assert.match(result.stderr,/例文IDが重複/);
   }finally{await rm(root,{recursive:true,force:true});}

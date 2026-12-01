@@ -1198,8 +1198,7 @@
     "ipaManual": false,
     "meanings": [
       "伝える",
-      "告げる",
-      "（言語を）話す"
+      "告げる"
     ],
     "tags": [
       "第一動詞"
@@ -1207,7 +1206,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "examples": [
       
     ],
@@ -1247,7 +1246,8 @@
     "ipaManual": false,
     "meanings": [
       "会話する",
-      "話す"
+      "話す",
+      "（言語を）話す"
     ],
     "tags": [
       "第一動詞"
@@ -1255,10 +1255,10 @@
     "related": [
       
     ],
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "examples": [
       {
-        "text": "tas tum soife ce.",
+        "text": "tas tum soife vaa.",
         "translation": "私はTumを話す。"
       }
     ],

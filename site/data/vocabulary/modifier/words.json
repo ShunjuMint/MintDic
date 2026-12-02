@@ -8,7 +8,8 @@
     "meanings": [
       "肯定の",
       "賛成の",
-      "（強調して）～"
+      "（強調して）～",
+      "有る"
     ],
     "tags": [
       
@@ -16,10 +17,11 @@
     "related": [
       
     ],
-    "updated": "2026-11-03",
+    "updated": "2026-12-03",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false
   },
   {
     "id": "w-d013b3fdf53546139a2c6118e78a5bbb",
@@ -29,7 +31,8 @@
     "notes": "",
     "meanings": [
       "否定の",
-      "～しない"
+      "～しない",
+      "無い"
     ],
     "tags": [
       
@@ -37,10 +40,11 @@
     "related": [
       
     ],
-    "updated": "2026-11-03",
+    "updated": "2026-12-03",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false
   },
   {
     "id": "w-53b74d816776411fb5f3a66822d6eb4d",
@@ -320,8 +324,8 @@
   },
   {
     "id": "w-c15bde8c613f44a5b8ee71a86207e139",
-    "form": "cedoc",
-    "ipa": "kedok",
+    "form": "cedon",
+    "ipa": "kedon",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -335,7 +339,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -348,8 +352,8 @@
   },
   {
     "id": "w-5c2a0d58aa2c45c4a182090707ebdd78",
-    "form": "vunoc",
-    "ipa": "vunok",
+    "form": "vunon",
+    "ipa": "vunon",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -362,7 +366,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -375,8 +379,8 @@
   },
   {
     "id": "w-31ffc8c1caf345c79756d9a847fc6001",
-    "form": "spaasoc",
-    "ipa": "spaːsok",
+    "form": "spaason",
+    "ipa": "spaːson",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -389,7 +393,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -402,8 +406,8 @@
   },
   {
     "id": "w-41e1cda314f64830a4c21f6643f589e4",
-    "form": "stunoc",
-    "ipa": "stunok",
+    "form": "stunon",
+    "ipa": "stunon",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -416,7 +420,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -429,8 +433,8 @@
   },
   {
     "id": "w-7465932cf4cf4183b08e86ae7c500e4f",
-    "form": "shofoc",
-    "ipa": "ʃofok",
+    "form": "shofon",
+    "ipa": "ʃofon",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -443,7 +447,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -456,8 +460,8 @@
   },
   {
     "id": "w-664aa9836902462980f42f01c4998fb8",
-    "form": "croc",
-    "ipa": "klok",
+    "form": "cron",
+    "ipa": "klon",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -470,7 +474,7 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -645,6 +649,77 @@
         "label": "比較級",
         "form": "maam"
       }
+    ]
+  },
+  {
+    "id": "w-615984e1dcec4cb68c7e549c0b861ec7",
+    "form": "asan",
+    "ipa": "asan",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "全ての",
+      "根こそぎ"
+    ],
+    "tags": [
+      "第一修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-f983c5878580466fa12ee94d4d9ebbc5",
+    "form": "mar",
+    "ipa": "mal",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "同様な",
+      "同じ"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "mam"
+      }
+    ]
+  },
+  {
+    "id": "w-7fb9fc3119e74826a5bcd9661a3d8a58",
+    "form": "sur",
+    "ipa": "sul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "違う"
+    ],
+    "tags": [
+      "第二修飾詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
     ]
   }
 ]

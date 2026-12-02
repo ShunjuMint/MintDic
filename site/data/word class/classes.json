@@ -131,7 +131,7 @@
         "label": "比較級",
         "tag": "第一修飾詞",
         "position": "語末",
-        "before": "oc",
+        "before": "on",
         "after": "ora",
         "excludeTags": "第二修飾詞",
         "fallback": "はい"

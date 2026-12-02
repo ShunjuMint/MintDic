@@ -317,7 +317,7 @@
     "etymology": "",
     "notes": "",
     "meanings": [
-      "4096"
+      "262144"
     ],
     "tags": [
       "数詞"
@@ -2223,6 +2223,512 @@
       
     ],
     "updated": "2026-12-01",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-511c3ab338234be2ad658cbb1a52a706",
+    "form": "smarut",
+    "ipa": "smalut",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "134217728"
+    ],
+    "tags": [
+      "数詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-0d3f80dba35243e89bf36e2e49df4009",
+    "form": "asa",
+    "ipa": "asa",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "全て"
+    ],
+    "tags": [
+      "数量"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-0899a2366b664f79834283b6c414cbbb",
+    "form": "moor",
+    "ipa": "moːl",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "一部"
+    ],
+    "tags": [
+      "数量"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-0b128595de564c9f940487565c2497a5",
+    "form": "mon",
+    "ipa": "mon",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "いくつかの"
+    ],
+    "tags": [
+      "数量"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-1c9d92977c444f26b5b901727917bcdf",
+    "form": "deun",
+    "ipa": "deun",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "1時間"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-9d12658a3ac44c9bac3c16b2569dd5e1",
+    "form": "niu",
+    "ipa": "niu",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "分"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-d8a3cced2f7a4f4f9bbd8e064b760e4b",
+    "form": "con",
+    "ipa": "kon",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "秒"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-2479311660b24228b61bb265eaffe416",
+    "form": "het",
+    "ipa": "het",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "時",
+      "時間",
+      "時刻"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-c4b35c7028524bab85eb72fa3ef44bd9",
+    "form": "ofur",
+    "ipa": "oful",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "日"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-1d00e2eeef854c9698452864c8523d1d",
+    "form": "iivu",
+    "ipa": "iːvu",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "年"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-5534eb7421b74816a7f59c22cdab74ca",
+    "form": "amesac",
+    "ipa": "amesak",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "朝"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-41a678a871d4482fb26cbb3799f6314e",
+    "form": "staur",
+    "ipa": "staul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "昼"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-6aac1b32762e4a198ebe33045c3ee401",
+    "form": "mudii",
+    "ipa": "mudiː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "夜"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-9c487866f8c2457b9931c0a477a877c7",
+    "form": "prif",
+    "ipa": "plif",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "今"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-9b865be3046547f69124a28bc734ddb6",
+    "form": "jiin",
+    "ipa": "jiːn",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "前方"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-8ac29df808904558a02719c28dee5617",
+    "form": "huus",
+    "ipa": "huːs",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "後方"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-e91881e9b2194531a73b53b007c30a8f",
+    "form": "ocu",
+    "ipa": "oku",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "上方"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-6123d554df344975a64e50dc88c2964e",
+    "form": "emaf",
+    "ipa": "emaf",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "下方"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-1dc1aa5be33549569f5541f5abea9577",
+    "form": "ofin",
+    "ipa": "ofin",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "内側"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-65af29bdaec14d99b1025d29d8ce179b",
+    "form": "deer",
+    "ipa": "deːl",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "外側"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-40aef91ba52c45e8bbd8915452f5b1c0",
+    "form": "jad",
+    "ipa": "jad",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "嘘"
+    ],
+    "tags": [
+      "論理"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-3cc64b8205ca4e8eb6dd08b56436a58c",
+    "form": "saan",
+    "ipa": "saːn",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "真実"
+    ],
+    "tags": [
+      "論理"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-f1a9a913a93d4c438ccecd7585215e9b",
+    "form": "hufer",
+    "ipa": "hufel",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "昨日"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-987b598f56ae4b98b06b568ed0566f9e",
+    "form": "jifer",
+    "ipa": "jifel",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "明日"
+    ],
+    "tags": [
+      "時間"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
     "examples": [
       
     ]

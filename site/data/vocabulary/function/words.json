@@ -1,5 +1,26 @@
 [
   {
+    "id": "w-186ecc73017a4837a6eb70c8ea50dc8e",
+    "form": "vete",
+    "ipa": "vete",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "～できる"
+    ],
+    "tags": [
+      "助動機能詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
     "id": "w-092e4a45bd81496facc636ad4cf3b640",
     "form": "da",
     "ipa": "da",
@@ -205,5 +226,68 @@
       
     ],
     "sense": "後に続く文章を名詞節化する。"
+  },
+  {
+    "id": "w-4115468a96a546a48cffb92aba22ebee",
+    "form": "tofe",
+    "ipa": "tofe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "～するべき"
+    ],
+    "tags": [
+      "助動機能詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-594c9f9dd0ea48ad943ecf3cd28e7d62",
+    "form": "mere",
+    "ipa": "mele",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "～しなければならない"
+    ],
+    "tags": [
+      "助動機能詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-f892499a13a0481f8f058b187222a7e8",
+    "form": "nee",
+    "ipa": "neː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "時格"
+    ],
+    "tags": [
+      "名詞機能語"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
   }
 ]

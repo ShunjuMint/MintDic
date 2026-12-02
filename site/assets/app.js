@@ -12,7 +12,13 @@ function wordTitle(tag,form){
   title.append(ruby);
   return title;
 }
-const PAGE_SIZE=24;
+const BATCH_SIZE=24;
+let results=[], shown=0;
+const more=$('load-more');
+const observer=window.IntersectionObserver ? new IntersectionObserver(entries=>{
+  if(entries.some(entry=>entry.isIntersecting)) appendBatch();
+},{rootMargin:'0px 0px 300px 0px'}) : null;
+more.onclick=()=>appendBatch(true);
 const posColors=new Map();
 function applyPosColor(node,name){
   const colors=classColors(posColors.get(name));
@@ -29,20 +35,33 @@ function syncURL(){const query=stateQuery(state);history.replaceState(null,'',lo
 function change(values){Object.assign(state,values,{page:1});render();syncURL();}
 function toggleTag(tag){change({tags:state.tags.includes(tag)?state.tags.filter(t=>t!==tag):[...state.tags,tag]});}
 function tagChip(tag){return button('# '+tag,'tag-chip',()=>{if($('word-dialog').open)closeWord();toggleTag(tag);});}
-function render(){
-  const results=searchWords(words,state);const pages=Math.max(1,Math.ceil(results.length/PAGE_SIZE));state.page=Math.min(state.page,pages);
-  $('result-count').textContent=`${results.length.toLocaleString()} / ${words.length.toLocaleString()} 語`;
-  $('cards').replaceChildren();
-  const start=(state.page-1)*PAGE_SIZE;
-  for(const [i,w] of results.slice(start,start+PAGE_SIZE).entries()){
-    const card=el('article',undefined,'word-card');const top=el('div',undefined,'card-top');top.append(posBadge(w.pos),el('span',String(start+i+1).padStart(3,'0'),'word-number'));
+function appendBatch(manual=false){
+  observer?.unobserve(more);
+  if(shown>=results.length){more.hidden=true;return;}
+  const start=shown, end=Math.min(start+BATCH_SIZE,results.length);
+  const fragment=document.createDocumentFragment();
+  for(let i=start;i<end;i++){
+    const w=results[i];
+    const card=el('article',undefined,'word-card');const top=el('div',undefined,'card-top');top.append(posBadge(w.pos),el('span',String(i+1).padStart(3,'0'),'word-number'));
     const open=button('','word-open',()=>openWord(w.id));open.append(wordTitle('h3',w.form));open.setAttribute('aria-label',`${w.form} の詳細を開く`);
     const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));
-    card.append(top,open,el('p',w.ipa?`/${w.ipa}/`:'','pronunciation'),el('p',w.meanings.slice(0,2).join(' / ')+(w.meanings.length>2?' …':''),'meaning'),tags);$('cards').append(card);
+    card.append(top,open,el('p',w.ipa?`/${w.ipa}/`:'','pronunciation'),el('p',w.meanings.slice(0,2).join(' / ')+(w.meanings.length>2?' …':''),'meaning'),tags);fragment.append(card);
   }
+  $('cards').append(fragment);
+  shown=end;
+  more.hidden=shown>=results.length;
+  if(manual) $('cards').children[start].querySelector('.word-open').focus();
+  if(!more.hidden) observer?.observe(more);
+}
+function render(){
+  results=searchWords(words,state);
+  shown=0;state.page=1;
+  $('result-count').textContent=`${results.length.toLocaleString()} / ${words.length.toLocaleString()} 語`;
+  $('cards').replaceChildren();
+  appendBatch();
   $('active-filters').replaceChildren(...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
   document.querySelectorAll('.tag-filter').forEach(b=>b.setAttribute('aria-pressed',String(state.tags.includes(b.dataset.tag))));
-  $('prev').disabled=state.page<=1;$('next').disabled=state.page>=pages;$('page-status').textContent=`${state.page} / ${pages}`;
+
   $('message').hidden=results.length>0;
   if(!results.length)$('message').textContent=words.length?'一致する単語はありません。':'まだ単語が登録されていません。';
 }
@@ -88,7 +107,7 @@ for(const n of document.querySelectorAll('[name=mode]'))n.onchange=()=>change({m
 $('reset').onclick=()=>{state=readState('');controls();$('tag-query').value='';filterTags();render();syncURL();};
 function filterTags(){const q=normalize($('tag-query').value);let visible=0;document.querySelectorAll('.tag-filter').forEach(b=>{b.hidden=!normalize(b.dataset.tag).includes(q);if(!b.hidden)visible++;});$('tag-empty').hidden=visible>0;}
 $('tag-query').oninput=filterTags;
-for(const [id,delta] of [['prev',-1],['next',1]])$(id).onclick=()=>{state.page+=delta;render();syncURL();$('results-title').focus();$('results-title').scrollIntoView({block:'start'});};
+
 window.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();$('query').focus();}});
 window.addEventListener('popstate',()=>{if(!ready)return;state=readState(location.search);controls();render();if(state.word)openWord(state.word,false);else if($('word-dialog').open)$('word-dialog').close();});
 async function loadJSON(path){const r=await fetch(new URL(path,document.baseURI),{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}

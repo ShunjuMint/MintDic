@@ -249,8 +249,8 @@
   },
   {
     "id": "w-1aad331374c644b8b8b9616a052321be",
-    "form": "tori",
-    "ipa": "toli",
+    "form": "tras",
+    "ipa": "tlas",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -262,15 +262,16 @@
     "related": [
       
     ],
-    "updated": "2026-11-11",
+    "updated": "2026-12-03",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false
   },
   {
     "id": "w-bcc8c0b445994a63844fb52aeee5a29b",
-    "form": "homi",
-    "ipa": "homi",
+    "form": "haus",
+    "ipa": "haus",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -282,15 +283,16 @@
     "related": [
       
     ],
-    "updated": "2026-11-11",
+    "updated": "2026-12-03",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false
   },
   {
     "id": "w-289ba728dbf043c191dc7b1153245f5c",
-    "form": "tarma",
-    "ipa": "talma",
+    "form": "taum",
+    "ipa": "taum",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -302,15 +304,16 @@
     "related": [
       
     ],
-    "updated": "2026-11-16",
+    "updated": "2026-12-03",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false
   },
   {
     "id": "w-511c3ab338234be2ad658cbb1a52a705",
-    "form": "tsufa",
-    "ipa": "tsufa",
+    "form": "tsufan",
+    "ipa": "tsufan",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -322,7 +325,7 @@
     "related": [
       
     ],
-    "updated": "2026-11-22",
+    "updated": "2026-12-03",
     "examples": [
       
     ],

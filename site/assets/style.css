@@ -490,11 +490,11 @@ select,#tag-query {
   white-space: pre-wrap;
 }
 
-.pagination {
-  justify-content: center;
+.list-more {
+  text-align: center;
+}
+.list-more button {
   margin-top: 28px;
-  font-size: var(--font-size-small);
-  gap: 24px;
 }
 
 .outline {

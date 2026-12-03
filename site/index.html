@@ -7,13 +7,13 @@
     <meta name="description" content="春秋みんとの自創作の為の人工言語「Tum」の為の辞書">
     <meta name="color-scheme" content="light">
     <title>Tum辞書</title>
-    <link rel="preload" href="./assets/fonts/Tum.otf?v=302b626ec178" as="font" type="font/otf" crossorigin>
+    <link rel="preload" href="./assets/fonts/Tum.otf?v=cbfdd7f509bd" as="font" type="font/otf" crossorigin>
     <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;600;700&amp;display=swap">
-    <link rel="stylesheet" href="./assets/style.css?v=conifer-1">
+    <link rel="stylesheet" href="./assets/style.css?v=cbfdd7f509bd">
     <script type="module" src="./assets/app.js"></script>
 </head>
 
@@ -73,9 +73,7 @@
                 <div id="active-filters" class="active-filters" aria-label="選択したタグ"></div>
                 <div id="message" class="message" role="status" hidden></div>
                 <div id="cards" class="cards"></div>
-                <nav class="pagination" aria-label="検索結果のページ"><button id="prev" class="outline" disabled>←
-                        前へ</button><span id="page-status">—</span><button id="next" class="outline" disabled>次へ
-                        →</button></nav>
+                <div class="list-more"><button id="load-more" type="button" class="outline" aria-controls="cards" hidden>さらに表示</button></div>
             </section>
         </div>
     </main>

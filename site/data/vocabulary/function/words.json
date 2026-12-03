@@ -149,7 +149,7 @@
     "etymology": "",
     "notes": "",
     "meanings": [
-      "処格"
+      "接格"
     ],
     "tags": [
       "名詞機能語"
@@ -157,7 +157,7 @@
     "related": [
       
     ],
-    "updated": "2026-11-23",
+    "updated": "2026-12-03",
     "examples": [
       
     ],
@@ -278,6 +278,27 @@
     "ipaManual": false,
     "meanings": [
       "時格"
+    ],
+    "tags": [
+      "名詞機能語"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-03",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-a8046cfcc44a4b2783a0d970db368367",
+    "form": "cir",
+    "ipa": "kil",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "向格"
     ],
     "tags": [
       "名詞機能語"

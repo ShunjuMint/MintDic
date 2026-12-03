@@ -158,5 +158,11 @@
     "name": "機能詞",
     "color": "#E1B5FF",
     "editableRulesVersion": 1
+  },
+  {
+    "id": "interrogative",
+    "name": "疑問詞",
+    "editableRulesVersion": 1,
+    "color": "#CAF88B"
   }
 ]

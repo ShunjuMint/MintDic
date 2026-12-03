@@ -2732,5 +2732,68 @@
     "examples": [
       
     ]
+  },
+  {
+    "id": "w-29fc522bfe2a4adfb553df5f05c5adea",
+    "form": "veep",
+    "ipa": "veːp",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "ここ"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-04",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-a41e4e81c07c43039c64de4c676dd084",
+    "form": "veen",
+    "ipa": "veːn",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "あそこ"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-04",
+    "examples": [
+      
+    ]
+  },
+  {
+    "id": "w-0a572f3a28d34cd384fc38e3ba738be0",
+    "form": "veec",
+    "ipa": "veːk",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "そこ"
+    ],
+    "tags": [
+      "位置"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-04",
+    "examples": [
+      
+    ]
   }
 ]

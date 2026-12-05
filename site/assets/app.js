@@ -1,5 +1,6 @@
 import {loadLanguageFont} from './language-font.js';
 void loadLanguageFont();
+import {describeSyllables} from './syllables.js';
 import {classColors} from './appearance.js';
 import {prepareWords,searchWords,readState,stateQuery,normalize} from './core.js';
 const $=id=>document.getElementById(id);
@@ -76,6 +77,11 @@ function openWord(id,writeURL=true){
   currentWord=w;state.word=w.id;const body=$('word-body');body.replaceChildren();
   const title=wordTitle('h2',w.form);title.id='word-title';body.append(posBadge(w.pos),title);
   if(w.ipa)body.append(el('p',`/${w.ipa}/`,'pronunciation'));
+  const syllables = describeSyllables(w);
+  if (syllables) {
+    const label = syllables.estimated ? '音節構造（綴りから推定）' : '音節構造（綴り基準）';
+    body.append(section(label, el('p', syllables.division + '　' + syllables.structure)));
+  }
   const meanings=el('ol');w.meanings.forEach(m=>meanings.append(el('li',m)));body.append(section('意味',meanings));
   if(w.tags.length){const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));body.append(section('タグ',tags));}
   const sense = w.sense ?? w.usage;

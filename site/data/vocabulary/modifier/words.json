@@ -1,8 +1,8 @@
 [
   {
     "id": "w-2d8d564f534747ec9f86721d80a8fe42",
-    "form": "na",
-    "ipa": "na",
+    "form": "nar",
+    "ipa": "nal",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -12,21 +12,27 @@
       "有る"
     ],
     "tags": [
-      
+      "第二修飾詞"
     ],
     "related": [
       
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-05",
     "examples": [
       
     ],
-    "ipaManual": false
+    "ipaManual": false,
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "nam"
+      }
+    ]
   },
   {
     "id": "w-d013b3fdf53546139a2c6118e78a5bbb",
-    "form": "tui",
-    "ipa": "tui",
+    "form": "ton",
+    "ipa": "ton",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -35,16 +41,22 @@
       "無い"
     ],
     "tags": [
-      
+      "第一修飾詞"
     ],
     "related": [
       
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-05",
     "examples": [
       
     ],
-    "ipaManual": false
+    "ipaManual": false,
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "tora"
+      }
+    ]
   },
   {
     "id": "w-53b74d816776411fb5f3a66822d6eb4d",

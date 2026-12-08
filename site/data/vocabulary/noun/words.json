@@ -17,10 +17,13 @@
     "related": [
       
     ],
-    "updated": "2026-11-21",
+    "updated": "2026-12-08",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false,
+    "syllableDivision": "tum",
+    "syllableStructure": "CVC"
   },
   {
     "id": "w-bc7480a1b76743aeac971d525b646e8c",
@@ -38,11 +41,13 @@
     "related": [
       
     ],
-    "updated": "2026-12-02",
+    "updated": "2026-12-08",
     "examples": [
       
     ],
-    "ipaManual": false
+    "ipaManual": false,
+    "syllableDivision": "vaa",
+    "syllableStructure": "CVV"
   },
   {
     "id": "w-5b4fa3a6969f4df2889dc6f42bde4a2f",

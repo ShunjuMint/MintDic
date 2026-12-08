@@ -104,8 +104,8 @@
   },
   {
     "id": "w-afd08f25c94f4536a77c7101acea943c",
-    "form": "do",
-    "ipa": "do",
+    "form": "de",
+    "ipa": "de",
     "etymology": "",
     "notes": "",
     "meanings": [
@@ -117,10 +117,11 @@
     "related": [
       
     ],
-    "updated": "2026-11-13",
+    "updated": "2026-12-06",
     "examples": [
       
-    ]
+    ],
+    "ipaManual": false
   },
   {
     "id": "w-29417a2c37d944f7a20f484b7ba75a05",

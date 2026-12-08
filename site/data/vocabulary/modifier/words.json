@@ -2,6 +2,8 @@
   {
     "id": "w-2d8d564f534747ec9f86721d80a8fe42",
     "form": "nar",
+    "syllableDivision": "nar",
+    "syllableStructure": "CVC",
     "ipa": "nal",
     "etymology": "",
     "notes": "",
@@ -32,6 +34,8 @@
   {
     "id": "w-d013b3fdf53546139a2c6118e78a5bbb",
     "form": "ton",
+    "syllableDivision": "ton",
+    "syllableStructure": "CVC",
     "ipa": "ton",
     "etymology": "",
     "notes": "",
@@ -61,6 +65,8 @@
   {
     "id": "w-53b74d816776411fb5f3a66822d6eb4d",
     "form": "nacar",
+    "syllableDivision": "na.car",
+    "syllableStructure": "CV.CVC",
     "ipa": "nakal",
     "etymology": "",
     "notes": "",
@@ -89,6 +95,8 @@
   {
     "id": "w-44cc32a647784e53a16984def810bef7",
     "form": "ramar",
+    "syllableDivision": "ra.mar",
+    "syllableStructure": "CV.CVC",
     "ipa": "lamal",
     "etymology": "",
     "notes": "",
@@ -117,6 +125,8 @@
   {
     "id": "w-a62a6f146c33423aa8bbf92271993e39",
     "form": "notar",
+    "syllableDivision": "no.tar",
+    "syllableStructure": "CV.CVC",
     "ipa": "notal",
     "etymology": "",
     "notes": "",
@@ -145,6 +155,8 @@
   {
     "id": "w-d07e737c4557435a8eea7857a81d2560",
     "form": "vinar",
+    "syllableDivision": "vi.nar",
+    "syllableStructure": "CV.CVC",
     "ipa": "vinal",
     "etymology": "",
     "notes": "",
@@ -173,6 +185,8 @@
   {
     "id": "w-149ea996758a4c93857fd82213bb3c82",
     "form": "humar",
+    "syllableDivision": "hu.mar",
+    "syllableStructure": "CV.CVC",
     "ipa": "humal",
     "etymology": "",
     "notes": "",
@@ -201,6 +215,8 @@
   {
     "id": "w-90c52fc1862e4701a42d72e318424676",
     "form": "hacar",
+    "syllableDivision": "ha.car",
+    "syllableStructure": "CV.CVC",
     "ipa": "hakal",
     "etymology": "",
     "notes": "",
@@ -229,6 +245,8 @@
   {
     "id": "w-5428bdee67084692ab2b40ac1ea74dcc",
     "form": "duucar",
+    "syllableDivision": "duu.car",
+    "syllableStructure": "CVV.CVC",
     "ipa": "duːkal",
     "etymology": "",
     "notes": "",
@@ -256,6 +274,8 @@
   {
     "id": "w-46c0c6913ff74d9c9bba477a87b44ded",
     "form": "dufar",
+    "syllableDivision": "du.far",
+    "syllableStructure": "CV.CVC",
     "ipa": "dufal",
     "etymology": "",
     "notes": "",
@@ -283,6 +303,8 @@
   {
     "id": "w-bf1f00d691f14c9887294b7202071b7a",
     "form": "jatar",
+    "syllableDivision": "ja.tar",
+    "syllableStructure": "CV.CVC",
     "ipa": "jatal",
     "etymology": "",
     "notes": "",
@@ -310,6 +332,8 @@
   {
     "id": "w-5c4c75ccb23f46f9a2b326d2dcc7b4aa",
     "form": "par",
+    "syllableDivision": "par",
+    "syllableStructure": "CVC",
     "ipa": "pal",
     "etymology": "",
     "notes": "",
@@ -337,6 +361,8 @@
   {
     "id": "w-c15bde8c613f44a5b8ee71a86207e139",
     "form": "cedon",
+    "syllableDivision": "ce.don",
+    "syllableStructure": "CV.CVC",
     "ipa": "kedon",
     "etymology": "",
     "notes": "",
@@ -365,6 +391,8 @@
   {
     "id": "w-5c2a0d58aa2c45c4a182090707ebdd78",
     "form": "vunon",
+    "syllableDivision": "vu.non",
+    "syllableStructure": "CV.CVC",
     "ipa": "vunon",
     "etymology": "",
     "notes": "",
@@ -392,6 +420,8 @@
   {
     "id": "w-31ffc8c1caf345c79756d9a847fc6001",
     "form": "spaason",
+    "syllableDivision": "spaa.son",
+    "syllableStructure": "CCVV.CVC",
     "ipa": "spaːson",
     "etymology": "",
     "notes": "",
@@ -419,6 +449,8 @@
   {
     "id": "w-41e1cda314f64830a4c21f6643f589e4",
     "form": "stunon",
+    "syllableDivision": "stu.non",
+    "syllableStructure": "CCV.CVC",
     "ipa": "stunon",
     "etymology": "",
     "notes": "",
@@ -446,6 +478,8 @@
   {
     "id": "w-7465932cf4cf4183b08e86ae7c500e4f",
     "form": "shofon",
+    "syllableDivision": "sho.fon",
+    "syllableStructure": "CCV.CVC",
     "ipa": "ʃofon",
     "etymology": "",
     "notes": "",
@@ -473,6 +507,8 @@
   {
     "id": "w-664aa9836902462980f42f01c4998fb8",
     "form": "cron",
+    "syllableDivision": "cron",
+    "syllableStructure": "CCVC",
     "ipa": "klon",
     "etymology": "",
     "notes": "",
@@ -500,6 +536,8 @@
   {
     "id": "w-eea23efc59364b06a47ad8533ea071ec",
     "form": "stiitar",
+    "syllableDivision": "stii.tar",
+    "syllableStructure": "CCVV.CVC",
     "ipa": "stiːtal",
     "etymology": "",
     "notes": "",
@@ -528,6 +566,8 @@
   {
     "id": "w-b8abaa47e4d94a90ae4639e2bc652c65",
     "form": "rvimar",
+    "syllableDivision": "rvi.mar",
+    "syllableStructure": "CCV.CVC",
     "ipa": "lvimal",
     "etymology": "",
     "notes": "",
@@ -556,6 +596,8 @@
   {
     "id": "w-000604e626cc4a0491d53b91a07728d2",
     "form": "sar",
+    "syllableDivision": "sar",
+    "syllableStructure": "CVC",
     "ipa": "sal",
     "etymology": "",
     "notes": "",
@@ -583,6 +625,8 @@
   {
     "id": "w-84823f6467834aa3b8d8c969ab93202b",
     "form": "far",
+    "syllableDivision": "far",
+    "syllableStructure": "CVC",
     "ipa": "fal",
     "etymology": "",
     "notes": "",
@@ -610,6 +654,8 @@
   {
     "id": "w-6a334231423f46bda8c242ff85206435",
     "form": "shar",
+    "syllableDivision": "shar",
+    "syllableStructure": "CCVC",
     "ipa": "ʃal",
     "etymology": "",
     "notes": "",
@@ -638,6 +684,8 @@
   {
     "id": "w-b81033cac0a64df8bdc119ae7dc05980",
     "form": "maar",
+    "syllableDivision": "maar",
+    "syllableStructure": "CVVC",
     "ipa": "maːl",
     "etymology": "",
     "notes": "",
@@ -666,6 +714,8 @@
   {
     "id": "w-615984e1dcec4cb68c7e549c0b861ec7",
     "form": "asan",
+    "syllableDivision": "a.san",
+    "syllableStructure": "V.CVC",
     "ipa": "asan",
     "etymology": "",
     "notes": "",
@@ -688,6 +738,8 @@
   {
     "id": "w-f983c5878580466fa12ee94d4d9ebbc5",
     "form": "mar",
+    "syllableDivision": "mar",
+    "syllableStructure": "CVC",
     "ipa": "mal",
     "etymology": "",
     "notes": "",
@@ -716,6 +768,8 @@
   {
     "id": "w-7fb9fc3119e74826a5bcd9661a3d8a58",
     "form": "sur",
+    "syllableDivision": "sur",
+    "syllableStructure": "CVC",
     "ipa": "sul",
     "etymology": "",
     "notes": "",

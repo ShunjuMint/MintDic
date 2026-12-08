@@ -2,6 +2,8 @@
   {
     "id": "w-6d4c33d0c9194328bfbf036840373707",
     "form": "vi",
+    "syllableDivision": "vi",
+    "syllableStructure": "CV",
     "ipa": "vi",
     "etymology": "",
     "notes": "",
@@ -53,6 +55,8 @@
   {
     "id": "w-6aeaf4acf4534dde8940196cf7a3f53f",
     "form": "faure",
+    "syllableDivision": "fau.re",
+    "syllableStructure": "CVV.CV",
     "ipa": "faule",
     "etymology": "",
     "notes": "",
@@ -103,6 +107,8 @@
   {
     "id": "w-058840ad8b2c4c2f97a9e07bdd3d16a5",
     "form": "sci",
+    "syllableDivision": "sci",
+    "syllableStructure": "CCV",
     "ipa": "ski",
     "etymology": "",
     "notes": "",
@@ -151,6 +157,8 @@
   {
     "id": "w-5e449c06f8c44d059077b965293e65bb",
     "form": "seti",
+    "syllableDivision": "se.ti",
+    "syllableStructure": "CV.CV",
     "ipa": "seti",
     "etymology": "",
     "notes": "",
@@ -198,6 +206,8 @@
   {
     "id": "w-a4823d98f4bc4e1d8402de1c8da9753f",
     "form": "feiri",
+    "syllableDivision": "fei.ri",
+    "syllableStructure": "CVV.CV",
     "ipa": "feili",
     "etymology": "",
     "notes": "",
@@ -245,6 +255,8 @@
   {
     "id": "w-2b0deac7cd9b4454b2f2e2ccb9cb9932",
     "form": "speti",
+    "syllableDivision": "spe.ti",
+    "syllableStructure": "CCV.CV",
     "ipa": "speti",
     "etymology": "",
     "notes": "",
@@ -292,6 +304,8 @@
   {
     "id": "w-72c6200bcbc74f338cd3c3abe39d67cb",
     "form": "noini",
+    "syllableDivision": "noi.ni",
+    "syllableStructure": "CVV.CV",
     "ipa": "noini",
     "etymology": "",
     "notes": "",
@@ -339,6 +353,8 @@
   {
     "id": "w-c9be0b46529d420f9a463b370dfdabb5",
     "form": "tumi",
+    "syllableDivision": "tu.mi",
+    "syllableStructure": "CV.CV",
     "ipa": "tumi",
     "etymology": "",
     "notes": "",
@@ -387,6 +403,8 @@
   {
     "id": "w-e083215aa7154b28bb6bb1d22c6a0a4c",
     "form": "fani",
+    "syllableDivision": "fa.ni",
+    "syllableStructure": "CV.CV",
     "ipa": "fani",
     "etymology": "",
     "notes": "",
@@ -435,6 +453,8 @@
   {
     "id": "w-37d18fa25f8e4107a7b20275ab324f29",
     "form": "rvei",
+    "syllableDivision": "rvei",
+    "syllableStructure": "CCVV",
     "ipa": "lvei",
     "etymology": "",
     "notes": "",
@@ -482,6 +502,8 @@
   {
     "id": "w-7b49d1730a0f4d2fbc94046bd6cbe7aa",
     "form": "rve",
+    "syllableDivision": "rve",
+    "syllableStructure": "CCV",
     "ipa": "lve",
     "etymology": "",
     "notes": "",
@@ -529,6 +551,8 @@
   {
     "id": "w-78c0f9f4760a48b9a648f0e7305d53b2",
     "form": "roisi",
+    "syllableDivision": "roi.si",
+    "syllableStructure": "CVV.CV",
     "ipa": "loisi",
     "etymology": "",
     "notes": "",
@@ -576,6 +600,8 @@
   {
     "id": "w-b21397033b284ab9a036e7c6c53d2fa7",
     "form": "dici",
+    "syllableDivision": "di.ci",
+    "syllableStructure": "CV.CV",
     "ipa": "diki",
     "etymology": "",
     "notes": "",
@@ -623,6 +649,8 @@
   {
     "id": "w-26921e5314f347b6bb43e61807d4cd6a",
     "form": "rafi",
+    "syllableDivision": "ra.fi",
+    "syllableStructure": "CV.CV",
     "ipa": "lafi",
     "etymology": "",
     "notes": "",
@@ -671,6 +699,8 @@
   {
     "id": "w-06df9d0934954b45a7058f0cd0718aab",
     "form": "teni",
+    "syllableDivision": "te.ni",
+    "syllableStructure": "CV.CV",
     "ipa": "teni",
     "etymology": "",
     "notes": "",
@@ -719,6 +749,8 @@
   {
     "id": "w-ce12709da23e4059b237d2acc0ff3062",
     "form": "ofi",
+    "syllableDivision": "o.fi",
+    "syllableStructure": "V.CV",
     "ipa": "ofi",
     "etymology": "",
     "notes": "",
@@ -766,6 +798,8 @@
   {
     "id": "w-4457488136294d5f804cb57a8a488f3c",
     "form": "veni",
+    "syllableDivision": "ve.ni",
+    "syllableStructure": "CV.CV",
     "ipa": "veni",
     "etymology": "",
     "notes": "",
@@ -813,6 +847,8 @@
   {
     "id": "w-a0b28921992540f4ac16b75fddc04646",
     "form": "ape",
+    "syllableDivision": "a.pe",
+    "syllableStructure": "V.CV",
     "ipa": "ape",
     "etymology": "",
     "notes": "",
@@ -861,6 +897,8 @@
   {
     "id": "w-b253b6845d9c420c9e665043763a7821",
     "form": "ute",
+    "syllableDivision": "u.te",
+    "syllableStructure": "V.CV",
     "ipa": "ute",
     "etymology": "",
     "notes": "",
@@ -909,6 +947,8 @@
   {
     "id": "w-472268283f2a44288bd9d6a8cda4cc72",
     "form": "doste",
+    "syllableDivision": "do.ste",
+    "syllableStructure": "CV.CCV",
     "ipa": "doste",
     "etymology": "",
     "notes": "",
@@ -957,6 +997,8 @@
   {
     "id": "w-467fbd6a9bda4a8688ec251f1e5fdb80",
     "form": "dome",
+    "syllableDivision": "do.me",
+    "syllableStructure": "CV.CV",
     "ipa": "dome",
     "etymology": "",
     "notes": "",
@@ -1004,6 +1046,8 @@
   {
     "id": "w-f68605581dc649e78ba25cf337cbd73b",
     "form": "ucuse",
+    "syllableDivision": "u.cu.se",
+    "syllableStructure": "V.CV.CV",
     "ipa": "ukuse",
     "etymology": "",
     "notes": "",
@@ -1051,6 +1095,8 @@
   {
     "id": "w-64599dfe3d704c6c87871a2f6e24a5d2",
     "form": "haife",
+    "syllableDivision": "hai.fe",
+    "syllableStructure": "CVV.CV",
     "ipa": "haife",
     "etymology": "",
     "notes": "",
@@ -1098,6 +1144,8 @@
   {
     "id": "w-a2c0c12cb87a4802865c726043d9af3d",
     "form": "peme",
+    "syllableDivision": "pe.me",
+    "syllableStructure": "CV.CV",
     "ipa": "peme",
     "etymology": "",
     "notes": "",
@@ -1146,6 +1194,8 @@
   {
     "id": "w-34e15a5a8f1e4e6e8acac7a71dcdd2e8",
     "form": "vire",
+    "syllableDivision": "vi.re",
+    "syllableStructure": "CV.CV",
     "ipa": "vile",
     "etymology": "",
     "notes": "",
@@ -1194,6 +1244,8 @@
   {
     "id": "w-405cd8f379c94cd39e36d9cf90baab78",
     "form": "tume",
+    "syllableDivision": "tu.me",
+    "syllableStructure": "CV.CV",
     "ipa": "tume",
     "etymology": "",
     "notes": "",
@@ -1242,6 +1294,8 @@
   {
     "id": "w-5358f1fa6426430ebb024c6326bef214",
     "form": "soife",
+    "syllableDivision": "soi.fe",
+    "syllableStructure": "CVV.CV",
     "ipa": "soife",
     "etymology": "",
     "notes": "",
@@ -1294,6 +1348,8 @@
   {
     "id": "w-5425f42bc0d34c4d9c3d43af0a6a0a86",
     "form": "vaice",
+    "syllableDivision": "vai.ce",
+    "syllableStructure": "CVV.CV",
     "ipa": "vaike",
     "etymology": "",
     "notes": "",
@@ -1342,6 +1398,8 @@
   {
     "id": "w-4fe3880bc61e42af8382b7b6320ad2dc",
     "form": "jufe",
+    "syllableDivision": "ju.fe",
+    "syllableStructure": "CV.CV",
     "ipa": "jufe",
     "etymology": "",
     "notes": "",
@@ -1390,6 +1448,8 @@
   {
     "id": "w-4d3d2b2398da439696ed9fd434889245",
     "form": "juce",
+    "syllableDivision": "ju.ce",
+    "syllableStructure": "CV.CV",
     "ipa": "juke",
     "etymology": "",
     "notes": "",
@@ -1437,6 +1497,8 @@
   {
     "id": "w-1c4ec398f95340fb9c46ce74e929e715",
     "form": "vre",
+    "syllableDivision": "vre",
+    "syllableStructure": "CCV",
     "ipa": "vle",
     "etymology": "",
     "notes": "",
@@ -1484,6 +1546,8 @@
   {
     "id": "w-aaaf5f23c9c349de8346cb440133fa84",
     "form": "atufe",
+    "syllableDivision": "a.tu.fe",
+    "syllableStructure": "V.CV.CV",
     "ipa": "atufe",
     "etymology": "",
     "notes": "",
@@ -1532,6 +1596,8 @@
   {
     "id": "w-c058d200a65945a5a808c7d72807d42c",
     "form": "naape",
+    "syllableDivision": "naa.pe",
+    "syllableStructure": "CVV.CV",
     "ipa": "naːpe",
     "etymology": "",
     "notes": "",
@@ -1580,6 +1646,8 @@
   {
     "id": "w-9bec7289069848d8a5a851a64298ee42",
     "form": "haase",
+    "syllableDivision": "haa.se",
+    "syllableStructure": "CVV.CV",
     "ipa": "haːse",
     "etymology": "",
     "notes": "",
@@ -1628,6 +1696,8 @@
   {
     "id": "w-54e88a08eccd4f1d8d16e99b64455e88",
     "form": "vruite",
+    "syllableDivision": "vrui.te",
+    "syllableStructure": "CCVV.CV",
     "ipa": "vluite",
     "etymology": "",
     "notes": "",
@@ -1676,6 +1746,8 @@
   {
     "id": "w-e1f022608bbe4da899a0a2732cd877c5",
     "form": "shafe",
+    "syllableDivision": "sha.fe",
+    "syllableStructure": "CCV.CV",
     "ipa": "ʃafe",
     "etymology": "",
     "notes": "",
@@ -1724,6 +1796,8 @@
   {
     "id": "w-0a19ba920d7e4e43a955ace07cd4676e",
     "form": "pari",
+    "syllableDivision": "pa.ri",
+    "syllableStructure": "CV.CV",
     "ipa": "pali",
     "etymology": "",
     "notes": "",
@@ -1772,6 +1846,8 @@
   {
     "id": "w-7defd35caa53429a9d69187a54eeae01",
     "form": "cvuri",
+    "syllableDivision": "cvu.ri",
+    "syllableStructure": "CCV.CV",
     "ipa": "kvuli",
     "etymology": "",
     "notes": "",
@@ -1821,6 +1897,8 @@
   {
     "id": "w-78c84a1a039f4e239f6f669e810aace1",
     "form": "ocri",
+    "syllableDivision": "o.cri",
+    "syllableStructure": "V.CCV",
     "ipa": "okli",
     "etymology": "",
     "notes": "",
@@ -1869,6 +1947,8 @@
   {
     "id": "w-a7d9098010a84e3ba32921424f755ac6",
     "form": "use",
+    "syllableDivision": "u.se",
+    "syllableStructure": "V.CV",
     "ipa": "use",
     "etymology": "",
     "notes": "",
@@ -1916,6 +1996,8 @@
   {
     "id": "w-359dfa344129463f8a92edbb2364783a",
     "form": "suure",
+    "syllableDivision": "suu.re",
+    "syllableStructure": "CVV.CV",
     "ipa": "suːle",
     "etymology": "",
     "notes": "",
@@ -1964,6 +2046,8 @@
   {
     "id": "w-3dc7b43f8e634cf58d060899e572b2c1",
     "form": "cnaane",
+    "syllableDivision": "cnaa.ne",
+    "syllableStructure": "CCVV.CV",
     "ipa": "knaːne",
     "etymology": "",
     "notes": "",
@@ -2011,6 +2095,8 @@
   {
     "id": "w-d6d56e4afe644e3582fe37732fc79633",
     "form": "diimi",
+    "syllableDivision": "dii.mi",
+    "syllableStructure": "CVV.CV",
     "ipa": "diːmi",
     "etymology": "",
     "notes": "",

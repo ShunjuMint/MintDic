@@ -52,6 +52,8 @@
   {
     "id": "w-5b4fa3a6969f4df2889dc6f42bde4a2f",
     "form": "meu",
+    "syllableDivision": "meu",
+    "syllableStructure": "CVV",
     "ipa": "meu",
     "etymology": "",
     "notes": "",
@@ -73,6 +75,8 @@
   {
     "id": "w-c41e9eae4b98459c98fbe591a6bca7fc",
     "form": "sa",
+    "syllableDivision": "sa",
+    "syllableStructure": "CV",
     "ipa": "sa",
     "etymology": "",
     "notes": "",
@@ -93,6 +97,8 @@
   {
     "id": "w-19a4c0d51fe1473297e042f2c8066ea0",
     "form": "arum",
+    "syllableDivision": "a.rum",
+    "syllableStructure": "V.CVC",
     "ipa": "alum",
     "etymology": "",
     "notes": "",
@@ -113,6 +119,8 @@
   {
     "id": "w-41645f2e8dd841408cf1f8fd513bce10",
     "form": "cas",
+    "syllableDivision": "cas",
+    "syllableStructure": "CVC",
     "ipa": "kas",
     "etymology": "",
     "notes": "",
@@ -133,6 +141,8 @@
   {
     "id": "w-4860f54267fb467387f76c4859b2dcda",
     "form": "tvas",
+    "syllableDivision": "tvas",
+    "syllableStructure": "CCVC",
     "ipa": "tvas",
     "etymology": "",
     "notes": "",
@@ -153,6 +163,8 @@
   {
     "id": "w-46ed2b36c1fd4daca322c54e39e718c0",
     "form": "pris",
+    "syllableDivision": "pris",
+    "syllableStructure": "CCVC",
     "ipa": "plis",
     "etymology": "",
     "notes": "",
@@ -173,6 +185,8 @@
   {
     "id": "w-2cdb408bf35d46ac99ef8d631cd3a393",
     "form": "ferii",
+    "syllableDivision": "fe.rii",
+    "syllableStructure": "CV.CVV",
     "ipa": "feliː",
     "etymology": "",
     "notes": "",
@@ -193,6 +207,8 @@
   {
     "id": "w-1955dfa02f5443bdb77494e374f43dc3",
     "form": "jema",
+    "syllableDivision": "je.ma",
+    "syllableStructure": "CV.CV",
     "ipa": "jema",
     "etymology": "",
     "notes": "",
@@ -214,6 +230,8 @@
   {
     "id": "w-d746cb295ce44a9a84f93cbdeb8de884",
     "form": "somi",
+    "syllableDivision": "so.mi",
+    "syllableStructure": "CV.CV",
     "ipa": "somi",
     "etymology": "",
     "notes": "",
@@ -234,6 +252,8 @@
   {
     "id": "w-c5b38bcf30f243fbb38f2899ab20b9b2",
     "form": "doc",
+    "syllableDivision": "doc",
+    "syllableStructure": "CVC",
     "ipa": "dok",
     "etymology": "",
     "notes": "",
@@ -255,6 +275,8 @@
   {
     "id": "w-1aad331374c644b8b8b9616a052321be",
     "form": "tras",
+    "syllableDivision": "tras",
+    "syllableStructure": "CCVC",
     "ipa": "tlas",
     "etymology": "",
     "notes": "",
@@ -276,6 +298,8 @@
   {
     "id": "w-bcc8c0b445994a63844fb52aeee5a29b",
     "form": "haus",
+    "syllableDivision": "haus",
+    "syllableStructure": "CVVC",
     "ipa": "haus",
     "etymology": "",
     "notes": "",
@@ -297,6 +321,8 @@
   {
     "id": "w-289ba728dbf043c191dc7b1153245f5c",
     "form": "taum",
+    "syllableDivision": "taum",
+    "syllableStructure": "CVVC",
     "ipa": "taum",
     "etymology": "",
     "notes": "",
@@ -318,6 +344,8 @@
   {
     "id": "w-511c3ab338234be2ad658cbb1a52a705",
     "form": "tsufan",
+    "syllableDivision": "tsu.fan",
+    "syllableStructure": "CCV.CVC",
     "ipa": "tsufan",
     "etymology": "",
     "notes": "",
@@ -339,6 +367,8 @@
   {
     "id": "w-cf8a023577c047c19893438032f04eef",
     "form": "tap",
+    "syllableDivision": "tap",
+    "syllableStructure": "CVC",
     "ipa": "tap",
     "etymology": "",
     "notes": "",
@@ -359,6 +389,8 @@
   {
     "id": "w-5a325020384241b6a556697233f9aa32",
     "form": "tan",
+    "syllableDivision": "tan",
+    "syllableStructure": "CVC",
     "ipa": "tan",
     "etymology": "",
     "notes": "",
@@ -379,6 +411,8 @@
   {
     "id": "w-7537278bbbab4ee5b504946a037bbbd1",
     "form": "tac",
+    "syllableDivision": "tac",
+    "syllableStructure": "CVC",
     "ipa": "tak",
     "etymology": "",
     "notes": "",
@@ -399,6 +433,8 @@
   {
     "id": "w-69329b5f878c42febb8774515ae6fa64",
     "form": "scut",
+    "syllableDivision": "scut",
+    "syllableStructure": "CCVC",
     "ipa": "skut",
     "etymology": "",
     "notes": "",
@@ -420,6 +456,8 @@
   {
     "id": "w-1e4f9fffbd4348468caaa8ec57115af2",
     "form": "cnai",
+    "syllableDivision": "cnai",
+    "syllableStructure": "CCVV",
     "ipa": "knai",
     "etymology": "",
     "notes": "",
@@ -442,6 +480,8 @@
   {
     "id": "w-fed525e9f83c4e848976671ab4e5fd9f",
     "form": "cro",
+    "syllableDivision": "cro",
+    "syllableStructure": "CCV",
     "ipa": "klo",
     "etymology": "",
     "notes": "",
@@ -464,6 +504,8 @@
   {
     "id": "w-68c91b4cdaf74c0399c66d848c025a61",
     "form": "fait",
+    "syllableDivision": "fait",
+    "syllableStructure": "CVVC",
     "ipa": "fait",
     "etymology": "",
     "notes": "",
@@ -485,6 +527,8 @@
   {
     "id": "w-235fb97705db47819f9c135bae472eea",
     "form": "mtuir",
+    "syllableDivision": "mtuir",
+    "syllableStructure": "CCVVC",
     "ipa": "mtuil",
     "etymology": "",
     "notes": "",
@@ -507,6 +551,8 @@
   {
     "id": "w-0778adb86a1b4913896afb14b4048af3",
     "form": "tuup",
+    "syllableDivision": "tuup",
+    "syllableStructure": "CVVC",
     "ipa": "tuːp",
     "etymology": "",
     "notes": "",
@@ -528,6 +574,8 @@
   {
     "id": "w-67d8243a9cd84d408cfcaf61ea7fcd25",
     "form": "feur",
+    "syllableDivision": "feur",
+    "syllableStructure": "CVVC",
     "ipa": "feul",
     "etymology": "",
     "notes": "",
@@ -550,6 +598,8 @@
   {
     "id": "w-1c221262e0ec43828b81cdf47491f297",
     "form": "sip",
+    "syllableDivision": "sip",
+    "syllableStructure": "CVC",
     "ipa": "sip",
     "etymology": "",
     "notes": "",
@@ -572,6 +622,8 @@
   {
     "id": "w-552a5e236f214a28abf1156a78c7bd2f",
     "form": "nac",
+    "syllableDivision": "nac",
+    "syllableStructure": "CVC",
     "ipa": "nak",
     "etymology": "",
     "notes": "",
@@ -593,6 +645,8 @@
   {
     "id": "w-a264baa1bab44702b1757b5265b41458",
     "form": "fei",
+    "syllableDivision": "fei",
+    "syllableStructure": "CVV",
     "ipa": "fei",
     "etymology": "",
     "notes": "",
@@ -614,6 +668,8 @@
   {
     "id": "w-0890f7aa94764b79b4af669631a772ee",
     "form": "rovaa",
+    "syllableDivision": "ro.vaa",
+    "syllableStructure": "CV.CVV",
     "ipa": "lovaː",
     "etymology": "",
     "notes": "",
@@ -635,6 +691,8 @@
   {
     "id": "w-169c7c3450954f7fa199fd3fff04a760",
     "form": "joodi",
+    "syllableDivision": "joo.di",
+    "syllableStructure": "CVV.CV",
     "ipa": "joːdi",
     "etymology": "",
     "notes": "",
@@ -657,6 +715,8 @@
   {
     "id": "w-6e270fcb7ce74f0fbe39b350be88e1d2",
     "form": "jarme",
+    "syllableDivision": "jar.me",
+    "syllableStructure": "CVC.CV",
     "ipa": "jalme",
     "etymology": "",
     "notes": "",
@@ -678,6 +738,8 @@
   {
     "id": "w-88a0272685b84470b4e699e458187827",
     "form": "heup",
+    "syllableDivision": "heup",
+    "syllableStructure": "CVVC",
     "ipa": "heup",
     "etymology": "",
     "notes": "",
@@ -700,6 +762,8 @@
   {
     "id": "w-0986252b4e35411ebf0dee1d18d51e45",
     "form": "hen",
+    "syllableDivision": "hen",
+    "syllableStructure": "CVC",
     "ipa": "hen",
     "etymology": "",
     "notes": "",
@@ -723,6 +787,8 @@
   {
     "id": "w-65d0cb9fb3bf4bf1b890b88ac829c8ae",
     "form": "heuta",
+    "syllableDivision": "heu.ta",
+    "syllableStructure": "CVV.CV",
     "ipa": "heuta",
     "etymology": "",
     "notes": "",
@@ -745,6 +811,8 @@
   {
     "id": "w-a0b7b8f019a7465eb385385b73c05b71",
     "form": "noom",
+    "syllableDivision": "noom",
+    "syllableStructure": "CVVC",
     "ipa": "noːm",
     "etymology": "",
     "notes": "",
@@ -766,6 +834,8 @@
   {
     "id": "w-b8473830d5db4e6491e11b8e5e660ce0",
     "form": "vrat",
+    "syllableDivision": "vrat",
+    "syllableStructure": "CCVC",
     "ipa": "vlat",
     "etymology": "",
     "notes": "",
@@ -787,6 +857,8 @@
   {
     "id": "w-d4741113405c4601ba582320bf437b1f",
     "form": "vruu",
+    "syllableDivision": "vruu",
+    "syllableStructure": "CCVV",
     "ipa": "vluː",
     "etymology": "",
     "notes": "",
@@ -808,6 +880,8 @@
   {
     "id": "w-8a951c630856452492324c086a469537",
     "form": "jam",
+    "syllableDivision": "jam",
+    "syllableStructure": "CVC",
     "ipa": "jam",
     "etymology": "",
     "notes": "",
@@ -830,6 +904,8 @@
   {
     "id": "w-ab2e3740aa0c4777b72c459de23f30b2",
     "form": "deim",
+    "syllableDivision": "deim",
+    "syllableStructure": "CVVC",
     "ipa": "deim",
     "etymology": "",
     "notes": "",
@@ -851,6 +927,8 @@
   {
     "id": "w-11b066ccd9a34df69c987c9438fea8d5",
     "form": "pseu",
+    "syllableDivision": "pseu",
+    "syllableStructure": "CCVV",
     "ipa": "pseu",
     "etymology": "",
     "notes": "",
@@ -872,6 +950,8 @@
   {
     "id": "w-6eea29436cb14865996be0b639452803",
     "form": "soim",
+    "syllableDivision": "soim",
+    "syllableStructure": "CVVC",
     "ipa": "soim",
     "etymology": "",
     "notes": "",
@@ -893,6 +973,8 @@
   {
     "id": "w-6dba5a04aa414d24b4422dbc1eb114f4",
     "form": "shou",
+    "syllableDivision": "shou",
+    "syllableStructure": "CCVV",
     "ipa": "ʃou",
     "etymology": "",
     "notes": "",
@@ -914,6 +996,8 @@
   {
     "id": "w-73be74ba77a4431286ae0727b726222e",
     "form": "mtuf",
+    "syllableDivision": "mtuf",
+    "syllableStructure": "CCVC",
     "ipa": "mtuf",
     "etymology": "",
     "notes": "",
@@ -936,6 +1020,8 @@
   {
     "id": "w-6cad10f5809446a59a6ce15c367951eb",
     "form": "raus",
+    "syllableDivision": "raus",
+    "syllableStructure": "CVVC",
     "ipa": "laus",
     "etymology": "",
     "notes": "",
@@ -957,6 +1043,8 @@
   {
     "id": "w-291410da378d4fc69da75483b8632412",
     "form": "tcai",
+    "syllableDivision": "tcai",
+    "syllableStructure": "CCVV",
     "ipa": "tkai",
     "etymology": "",
     "notes": "",
@@ -979,6 +1067,8 @@
   {
     "id": "w-83459363236f48b8b16a8ac0a99f913f",
     "form": "heid",
+    "syllableDivision": "heid",
+    "syllableStructure": "CVVC",
     "ipa": "heid",
     "etymology": "",
     "notes": "",
@@ -1000,6 +1090,8 @@
   {
     "id": "w-8b74e65fcb144709b24df7cc0530f2d0",
     "form": "huim",
+    "syllableDivision": "huim",
+    "syllableStructure": "CVVC",
     "ipa": "huim",
     "etymology": "",
     "notes": "",
@@ -1021,6 +1113,8 @@
   {
     "id": "w-31898b8afebe41cfa251307486e126e4",
     "form": "hius",
+    "syllableDivision": "hius",
+    "syllableStructure": "CVVC",
     "ipa": "hius",
     "etymology": "",
     "notes": "",
@@ -1042,6 +1136,8 @@
   {
     "id": "w-e4607d10e82e46708c3c7dcb012f3ad1",
     "form": "niid",
+    "syllableDivision": "niid",
+    "syllableStructure": "CVVC",
     "ipa": "niːd",
     "etymology": "",
     "notes": "",
@@ -1063,6 +1159,8 @@
   {
     "id": "w-81373b29d2bf42cb94621f2fba80a42c",
     "form": "niir",
+    "syllableDivision": "niir",
+    "syllableStructure": "CVVC",
     "ipa": "niːl",
     "etymology": "",
     "notes": "",
@@ -1084,6 +1182,8 @@
   {
     "id": "w-861985771f4a496daa9f4d510c88733f",
     "form": "feuma",
+    "syllableDivision": "feu.ma",
+    "syllableStructure": "CVV.CV",
     "ipa": "feuma",
     "etymology": "",
     "notes": "",
@@ -1106,6 +1206,8 @@
   {
     "id": "w-761ae42d94ca48e2914094a32b8035fd",
     "form": "faus",
+    "syllableDivision": "faus",
+    "syllableStructure": "CVVC",
     "ipa": "faus",
     "etymology": "",
     "notes": "",
@@ -1128,6 +1230,8 @@
   {
     "id": "w-be03443c338d4d0aa15ff4875f729905",
     "form": "faar",
+    "syllableDivision": "faar",
+    "syllableStructure": "CVVC",
     "ipa": "faːl",
     "etymology": "",
     "notes": "",
@@ -1149,6 +1253,8 @@
   {
     "id": "w-43563e726c8c4c2c8a6ab34eec5a5e92",
     "form": "feem",
+    "syllableDivision": "feem",
+    "syllableStructure": "CVVC",
     "ipa": "feːm",
     "etymology": "",
     "notes": "",
@@ -1170,6 +1276,8 @@
   {
     "id": "w-a77d48b760a443c3aff6af74338745dd",
     "form": "jom",
+    "syllableDivision": "jom",
+    "syllableStructure": "CVC",
     "ipa": "jom",
     "etymology": "",
     "notes": "",
@@ -1193,6 +1301,8 @@
   {
     "id": "w-168100d08a1b43b49fb8a510792a2420",
     "form": "jaif",
+    "syllableDivision": "jaif",
+    "syllableStructure": "CVVC",
     "ipa": "jaif",
     "etymology": "",
     "notes": "",
@@ -1215,6 +1325,8 @@
   {
     "id": "w-25ada0fd0a734c66b0eb5326c80fadff",
     "form": "doim",
+    "syllableDivision": "doim",
+    "syllableStructure": "CVVC",
     "ipa": "doim",
     "etymology": "",
     "notes": "",
@@ -1236,6 +1348,8 @@
   {
     "id": "w-ac3c2b1b1b85436db77210e6ba9f104b",
     "form": "seer",
+    "syllableDivision": "seer",
+    "syllableStructure": "CVVC",
     "ipa": "seːl",
     "etymology": "",
     "notes": "",
@@ -1257,6 +1371,8 @@
   {
     "id": "w-ceab4a6d53c04f479a650b3c40772229",
     "form": "scuur",
+    "syllableDivision": "scuur",
+    "syllableStructure": "CCVVC",
     "ipa": "skuːl",
     "etymology": "",
     "notes": "",
@@ -1278,6 +1394,8 @@
   {
     "id": "w-a2d0291ffd0d4b66abaa8aaa26fc6824",
     "form": "staac",
+    "syllableDivision": "staac",
+    "syllableStructure": "CCVVC",
     "ipa": "staːk",
     "etymology": "",
     "notes": "",
@@ -1300,6 +1418,8 @@
   {
     "id": "w-52ac968e29cd45e78aa5d4358765fc9c",
     "form": "sheun",
+    "syllableDivision": "sheun",
+    "syllableStructure": "CCVVC",
     "ipa": "ʃeun",
     "etymology": "",
     "notes": "",
@@ -1321,6 +1441,8 @@
   {
     "id": "w-b60fd642456d431eb772ea2cf492551d",
     "form": "shuis",
+    "syllableDivision": "shuis",
+    "syllableStructure": "CCVVC",
     "ipa": "ʃuis",
     "etymology": "",
     "notes": "",
@@ -1342,6 +1464,8 @@
   {
     "id": "w-67a4f2615fb8478f85a47827e82eeb6a",
     "form": "fuus",
+    "syllableDivision": "fuus",
+    "syllableStructure": "CVVC",
     "ipa": "fuːs",
     "etymology": "",
     "notes": "",
@@ -1363,6 +1487,8 @@
   {
     "id": "w-c4790d10ca444044a64e66eec5e7e681",
     "form": "pram",
+    "syllableDivision": "pram",
+    "syllableStructure": "CCVC",
     "ipa": "plam",
     "etymology": "",
     "notes": "",
@@ -1385,6 +1511,8 @@
   {
     "id": "w-44f882c226724c908e01b861bff836fa",
     "form": "dees",
+    "syllableDivision": "dees",
+    "syllableStructure": "CVVC",
     "ipa": "deːs",
     "etymology": "",
     "notes": "",
@@ -1406,6 +1534,8 @@
   {
     "id": "w-04e816a693094fe08cd27c6f50c9c8a7",
     "form": "coun",
+    "syllableDivision": "coun",
+    "syllableStructure": "CVVC",
     "ipa": "koun",
     "etymology": "",
     "notes": "",
@@ -1428,6 +1558,8 @@
   {
     "id": "w-a37f52f3cb934f418f56e4a73d8a65dc",
     "form": "mtup",
+    "syllableDivision": "mtup",
+    "syllableStructure": "CCVC",
     "ipa": "mtup",
     "etymology": "",
     "notes": "",
@@ -1450,6 +1582,8 @@
   {
     "id": "w-edc90cbc08344794b2981b09bf741db9",
     "form": "shat",
+    "syllableDivision": "shat",
+    "syllableStructure": "CCVC",
     "ipa": "ʃat",
     "etymology": "",
     "notes": "",
@@ -1472,6 +1606,8 @@
   {
     "id": "w-2e13c446691246738b9559cad5e0f5e7",
     "form": "shai",
+    "syllableDivision": "shai",
+    "syllableStructure": "CCVV",
     "ipa": "ʃai",
     "etymology": "",
     "notes": "",
@@ -1494,6 +1630,8 @@
   {
     "id": "w-08aec30d64134d1caf5ff46761663011",
     "form": "spaid",
+    "syllableDivision": "spaid",
+    "syllableStructure": "CCVVC",
     "ipa": "spaid",
     "etymology": "",
     "notes": "",
@@ -1516,6 +1654,8 @@
   {
     "id": "w-5e8df8a670f04d9187746a4a2addb70a",
     "form": "viut",
+    "syllableDivision": "viut",
+    "syllableStructure": "CVVC",
     "ipa": "viut",
     "etymology": "",
     "notes": "",
@@ -1538,6 +1678,8 @@
   {
     "id": "w-27794fd0b79141749eeb957e5904a0d6",
     "form": "vreus",
+    "syllableDivision": "vreus",
+    "syllableStructure": "CCVVC",
     "ipa": "vleus",
     "etymology": "",
     "notes": "",
@@ -1560,6 +1702,8 @@
   {
     "id": "w-7c2ae2268473481eb7dc431db0ea3f02",
     "form": "cum",
+    "syllableDivision": "cum",
+    "syllableStructure": "CVC",
     "ipa": "kum",
     "etymology": "",
     "notes": "",
@@ -1581,6 +1725,8 @@
   {
     "id": "w-08f86241277240518c54cc145318da90",
     "form": "starc",
+    "syllableDivision": "starc",
+    "syllableStructure": "CCVCC",
     "ipa": "stalk",
     "etymology": "",
     "notes": "",
@@ -1604,6 +1750,8 @@
   {
     "id": "w-35251900906a484c928bf81c0ec675a3",
     "form": "dem",
+    "syllableDivision": "dem",
+    "syllableStructure": "CVC",
     "ipa": "dem",
     "etymology": "",
     "notes": "",
@@ -1625,6 +1773,8 @@
   {
     "id": "w-090e0ba873c545de8aa705d459f2abd9",
     "form": "stuuna",
+    "syllableDivision": "stuu.na",
+    "syllableStructure": "CCVV.CV",
     "ipa": "stuːna",
     "etymology": "",
     "notes": "",
@@ -1646,6 +1796,8 @@
   {
     "id": "w-d20e93660c4647238be56907c3d20e29",
     "form": "sperc",
+    "syllableDivision": "sperc",
+    "syllableStructure": "CCVCC",
     "ipa": "spelk",
     "etymology": "",
     "notes": "",
@@ -1667,6 +1819,8 @@
   {
     "id": "w-0f76abf3718247a5a3441d6078c8948a",
     "form": "sparece",
+    "syllableDivision": "spa.re.ce",
+    "syllableStructure": "CCV.CV.CV",
     "ipa": "spaleke",
     "etymology": "",
     "notes": "",
@@ -1688,6 +1842,8 @@
   {
     "id": "w-547f7afbbbbd4aea9664f41e9d500ec2",
     "form": "rmo",
+    "syllableDivision": "rmo",
+    "syllableStructure": "CCV",
     "ipa": "lmo",
     "etymology": "",
     "notes": "",
@@ -1709,6 +1865,8 @@
   {
     "id": "w-392f9310a9284b21aeefe273305364ae",
     "form": "vrauc",
+    "syllableDivision": "vrauc",
+    "syllableStructure": "CCVVC",
     "ipa": "vlauk",
     "etymology": "",
     "notes": "",
@@ -1730,6 +1888,8 @@
   {
     "id": "w-74183a2099344ee0bfc8613c837e38a9",
     "form": "puif",
+    "syllableDivision": "puif",
+    "syllableStructure": "CVVC",
     "ipa": "puif",
     "etymology": "",
     "notes": "",
@@ -1752,6 +1912,8 @@
   {
     "id": "w-cb84f564c10f480d84fd8c42cd729f84",
     "form": "faup",
+    "syllableDivision": "faup",
+    "syllableStructure": "CVVC",
     "ipa": "faup",
     "etymology": "",
     "notes": "",
@@ -1773,6 +1935,8 @@
   {
     "id": "w-3ebe70ed4d264871812eceeb5bb0d80b",
     "form": "cium",
+    "syllableDivision": "cium",
+    "syllableStructure": "CVVC",
     "ipa": "kium",
     "etymology": "",
     "notes": "",
@@ -1795,6 +1959,8 @@
   {
     "id": "w-bf1d9e22cf224bdda5e7e5f519246370",
     "form": "niscun",
+    "syllableDivision": "ni.scun",
+    "syllableStructure": "CV.CCVC",
     "ipa": "niskun",
     "etymology": "",
     "notes": "",
@@ -1816,6 +1982,8 @@
   {
     "id": "w-62ff76cd4720406c8e35924ba5de2677",
     "form": "memtus",
+    "syllableDivision": "mem.tus",
+    "syllableStructure": "CVC.CVC",
     "ipa": "memtus",
     "etymology": "",
     "notes": "",
@@ -1837,6 +2005,8 @@
   {
     "id": "w-17a88ecba21641f6b5453dfc948cf670",
     "form": "rpeitvas",
+    "syllableDivision": "rpei.tvas",
+    "syllableStructure": "CCVV.CCVC",
     "ipa": "lpeitvas",
     "etymology": "",
     "notes": "",
@@ -1858,6 +2028,8 @@
   {
     "id": "w-a25520617d384a3dbd06a3907d74e774",
     "form": "jaap",
+    "syllableDivision": "jaap",
+    "syllableStructure": "CVVC",
     "ipa": "jaːp",
     "etymology": "",
     "notes": "",
@@ -1880,6 +2052,8 @@
   {
     "id": "w-c5562157f82e483682fb1805394636c9",
     "form": "feen",
+    "syllableDivision": "feen",
+    "syllableStructure": "CVVC",
     "ipa": "feːn",
     "etymology": "",
     "notes": "",
@@ -1902,6 +2076,8 @@
   {
     "id": "w-94693703fe0a48358c2aca9aa7d25f6b",
     "form": "jaat",
+    "syllableDivision": "jaat",
+    "syllableStructure": "CVVC",
     "ipa": "jaːt",
     "etymology": "",
     "notes": "",
@@ -1923,6 +2099,8 @@
   {
     "id": "w-bc115ec8e59b4603b097635a08ae4d47",
     "form": "doip",
+    "syllableDivision": "doip",
+    "syllableStructure": "CVVC",
     "ipa": "doip",
     "etymology": "",
     "notes": "",
@@ -1945,6 +2123,8 @@
   {
     "id": "w-e25bb060a2fb44fe9b7c96ebd6977752",
     "form": "mtuup",
+    "syllableDivision": "mtuup",
+    "syllableStructure": "CCVVC",
     "ipa": "mtuːp",
     "etymology": "",
     "notes": "",
@@ -1967,6 +2147,8 @@
   {
     "id": "w-aaa76ed189d645c29a68b805a564e4f7",
     "form": "vroic",
+    "syllableDivision": "vroic",
+    "syllableStructure": "CCVVC",
     "ipa": "vloik",
     "etymology": "",
     "notes": "",
@@ -1989,6 +2171,8 @@
   {
     "id": "w-20bf149bfdbe4db79a992ddfe752b969",
     "form": "vin",
+    "syllableDivision": "vin",
+    "syllableStructure": "CVC",
     "ipa": "vin",
     "etymology": "",
     "notes": "",
@@ -2011,6 +2195,8 @@
   {
     "id": "w-6147f1244f90400081f84966c602d26f",
     "form": "cveen",
+    "syllableDivision": "cveen",
+    "syllableStructure": "CCVVC",
     "ipa": "kveːn",
     "etymology": "",
     "notes": "",
@@ -2035,6 +2221,8 @@
   {
     "id": "w-bea0c2ff1bd340fc815907e93d5f0093",
     "form": "smar",
+    "syllableDivision": "smar",
+    "syllableStructure": "CCVC",
     "ipa": "smal",
     "etymology": "",
     "notes": "",
@@ -2058,6 +2246,8 @@
   {
     "id": "w-2ce5b8a58259434497f9cbc1a0385e69",
     "form": "urof",
+    "syllableDivision": "u.rof",
+    "syllableStructure": "V.CVC",
     "ipa": "ulof",
     "etymology": "",
     "notes": "",
@@ -2080,6 +2270,8 @@
   {
     "id": "w-ed7eafd3804b4e2aad24afd70ce04207",
     "form": "uriup",
+    "syllableDivision": "u.riup",
+    "syllableStructure": "V.CVVC",
     "ipa": "uliup",
     "etymology": "",
     "notes": "",
@@ -2102,6 +2294,8 @@
   {
     "id": "w-de9fdb5cc03c437189178a7eaae7f4b8",
     "form": "omtei",
+    "syllableDivision": "om.tei",
+    "syllableStructure": "VC.CVV",
     "ipa": "omtei",
     "etymology": "",
     "notes": "",
@@ -2124,6 +2318,8 @@
   {
     "id": "w-a41f776df7314af7a9edb818a8895e91",
     "form": "emoim",
+    "syllableDivision": "e.moim",
+    "syllableStructure": "V.CVVC",
     "ipa": "emoim",
     "etymology": "",
     "notes": "",
@@ -2146,6 +2342,8 @@
   {
     "id": "w-4697ea6a5356482da702d6098d64fa8b",
     "form": "cvaur",
+    "syllableDivision": "cvaur",
+    "syllableStructure": "CCVVC",
     "ipa": "kvaul",
     "etymology": "",
     "notes": "",
@@ -2169,6 +2367,8 @@
   {
     "id": "w-7abb7073fde44741a2272dfde297a4d1",
     "form": "stuus",
+    "syllableDivision": "stuus",
+    "syllableStructure": "CCVVC",
     "ipa": "stuːs",
     "etymology": "",
     "notes": "",
@@ -2191,6 +2391,8 @@
   {
     "id": "w-c356139d8a8b4f37929a0c52e38580a7",
     "form": "faurom",
+    "syllableDivision": "fau.rom",
+    "syllableStructure": "CVV.CVC",
     "ipa": "faulom",
     "etymology": "faur- 食にまつわる語幹",
     "notes": "",
@@ -2213,6 +2415,8 @@
   {
     "id": "w-61f41b19ebda46f8945b500645e9ce2a",
     "form": "shafus",
+    "syllableDivision": "sha.fus",
+    "syllableStructure": "CCV.CVC",
     "ipa": "ʃafus",
     "etymology": "",
     "notes": "",
@@ -2235,6 +2439,8 @@
   {
     "id": "w-511c3ab338234be2ad658cbb1a52a706",
     "form": "smarut",
+    "syllableDivision": "sma.rut",
+    "syllableStructure": "CCV.CVC",
     "ipa": "smalut",
     "etymology": "",
     "notes": "",
@@ -2256,6 +2462,8 @@
   {
     "id": "w-0d3f80dba35243e89bf36e2e49df4009",
     "form": "asa",
+    "syllableDivision": "a.sa",
+    "syllableStructure": "V.CV",
     "ipa": "asa",
     "etymology": "",
     "notes": "",
@@ -2277,6 +2485,8 @@
   {
     "id": "w-0899a2366b664f79834283b6c414cbbb",
     "form": "moor",
+    "syllableDivision": "moor",
+    "syllableStructure": "CVVC",
     "ipa": "moːl",
     "etymology": "",
     "notes": "",
@@ -2298,6 +2508,8 @@
   {
     "id": "w-0b128595de564c9f940487565c2497a5",
     "form": "mon",
+    "syllableDivision": "mon",
+    "syllableStructure": "CVC",
     "ipa": "mon",
     "etymology": "",
     "notes": "",
@@ -2319,6 +2531,8 @@
   {
     "id": "w-1c9d92977c444f26b5b901727917bcdf",
     "form": "deun",
+    "syllableDivision": "deun",
+    "syllableStructure": "CVVC",
     "ipa": "deun",
     "etymology": "",
     "notes": "",
@@ -2340,6 +2554,8 @@
   {
     "id": "w-9d12658a3ac44c9bac3c16b2569dd5e1",
     "form": "niu",
+    "syllableDivision": "niu",
+    "syllableStructure": "CVV",
     "ipa": "niu",
     "etymology": "",
     "notes": "",
@@ -2361,6 +2577,8 @@
   {
     "id": "w-d8a3cced2f7a4f4f9bbd8e064b760e4b",
     "form": "con",
+    "syllableDivision": "con",
+    "syllableStructure": "CVC",
     "ipa": "kon",
     "etymology": "",
     "notes": "",
@@ -2382,6 +2600,8 @@
   {
     "id": "w-2479311660b24228b61bb265eaffe416",
     "form": "het",
+    "syllableDivision": "het",
+    "syllableStructure": "CVC",
     "ipa": "het",
     "etymology": "",
     "notes": "",
@@ -2405,6 +2625,8 @@
   {
     "id": "w-c4b35c7028524bab85eb72fa3ef44bd9",
     "form": "ofur",
+    "syllableDivision": "o.fur",
+    "syllableStructure": "V.CVC",
     "ipa": "oful",
     "etymology": "",
     "notes": "",
@@ -2426,6 +2648,8 @@
   {
     "id": "w-1d00e2eeef854c9698452864c8523d1d",
     "form": "iivu",
+    "syllableDivision": "ii.vu",
+    "syllableStructure": "VV.CV",
     "ipa": "iːvu",
     "etymology": "",
     "notes": "",
@@ -2447,6 +2671,8 @@
   {
     "id": "w-5534eb7421b74816a7f59c22cdab74ca",
     "form": "amesac",
+    "syllableDivision": "a.me.sac",
+    "syllableStructure": "V.CV.CVC",
     "ipa": "amesak",
     "etymology": "",
     "notes": "",
@@ -2468,6 +2694,8 @@
   {
     "id": "w-41a678a871d4482fb26cbb3799f6314e",
     "form": "staur",
+    "syllableDivision": "staur",
+    "syllableStructure": "CCVVC",
     "ipa": "staul",
     "etymology": "",
     "notes": "",
@@ -2489,6 +2717,8 @@
   {
     "id": "w-6aac1b32762e4a198ebe33045c3ee401",
     "form": "mudii",
+    "syllableDivision": "mu.dii",
+    "syllableStructure": "CV.CVV",
     "ipa": "mudiː",
     "etymology": "",
     "notes": "",
@@ -2510,6 +2740,8 @@
   {
     "id": "w-9c487866f8c2457b9931c0a477a877c7",
     "form": "prif",
+    "syllableDivision": "prif",
+    "syllableStructure": "CCVC",
     "ipa": "plif",
     "etymology": "",
     "notes": "",
@@ -2531,6 +2763,8 @@
   {
     "id": "w-9b865be3046547f69124a28bc734ddb6",
     "form": "jiin",
+    "syllableDivision": "jiin",
+    "syllableStructure": "CVVC",
     "ipa": "jiːn",
     "etymology": "",
     "notes": "",
@@ -2552,6 +2786,8 @@
   {
     "id": "w-8ac29df808904558a02719c28dee5617",
     "form": "huus",
+    "syllableDivision": "huus",
+    "syllableStructure": "CVVC",
     "ipa": "huːs",
     "etymology": "",
     "notes": "",
@@ -2573,6 +2809,8 @@
   {
     "id": "w-e91881e9b2194531a73b53b007c30a8f",
     "form": "ocu",
+    "syllableDivision": "o.cu",
+    "syllableStructure": "V.CV",
     "ipa": "oku",
     "etymology": "",
     "notes": "",
@@ -2594,6 +2832,8 @@
   {
     "id": "w-6123d554df344975a64e50dc88c2964e",
     "form": "emaf",
+    "syllableDivision": "e.maf",
+    "syllableStructure": "V.CVC",
     "ipa": "emaf",
     "etymology": "",
     "notes": "",
@@ -2615,6 +2855,8 @@
   {
     "id": "w-1dc1aa5be33549569f5541f5abea9577",
     "form": "ofin",
+    "syllableDivision": "o.fin",
+    "syllableStructure": "V.CVC",
     "ipa": "ofin",
     "etymology": "",
     "notes": "",
@@ -2636,6 +2878,8 @@
   {
     "id": "w-65af29bdaec14d99b1025d29d8ce179b",
     "form": "deer",
+    "syllableDivision": "deer",
+    "syllableStructure": "CVVC",
     "ipa": "deːl",
     "etymology": "",
     "notes": "",
@@ -2657,6 +2901,8 @@
   {
     "id": "w-40aef91ba52c45e8bbd8915452f5b1c0",
     "form": "jad",
+    "syllableDivision": "jad",
+    "syllableStructure": "CVC",
     "ipa": "jad",
     "etymology": "",
     "notes": "",
@@ -2678,6 +2924,8 @@
   {
     "id": "w-3cc64b8205ca4e8eb6dd08b56436a58c",
     "form": "saan",
+    "syllableDivision": "saan",
+    "syllableStructure": "CVVC",
     "ipa": "saːn",
     "etymology": "",
     "notes": "",
@@ -2699,6 +2947,8 @@
   {
     "id": "w-f1a9a913a93d4c438ccecd7585215e9b",
     "form": "hufer",
+    "syllableDivision": "hu.fer",
+    "syllableStructure": "CV.CVC",
     "ipa": "hufel",
     "etymology": "",
     "notes": "",
@@ -2720,6 +2970,8 @@
   {
     "id": "w-987b598f56ae4b98b06b568ed0566f9e",
     "form": "jifer",
+    "syllableDivision": "ji.fer",
+    "syllableStructure": "CV.CVC",
     "ipa": "jifel",
     "etymology": "",
     "notes": "",
@@ -2741,6 +2993,8 @@
   {
     "id": "w-29fc522bfe2a4adfb553df5f05c5adea",
     "form": "veep",
+    "syllableDivision": "veep",
+    "syllableStructure": "CVVC",
     "ipa": "veːp",
     "etymology": "",
     "notes": "",
@@ -2762,6 +3016,8 @@
   {
     "id": "w-a41e4e81c07c43039c64de4c676dd084",
     "form": "veen",
+    "syllableDivision": "veen",
+    "syllableStructure": "CVVC",
     "ipa": "veːn",
     "etymology": "",
     "notes": "",
@@ -2783,6 +3039,8 @@
   {
     "id": "w-0a572f3a28d34cd384fc38e3ba738be0",
     "form": "veec",
+    "syllableDivision": "veec",
+    "syllableStructure": "CVVC",
     "ipa": "veːk",
     "etymology": "",
     "notes": "",

@@ -15,15 +15,12 @@
       "存在する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "存在"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -68,15 +65,12 @@
       "摂取する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "食事"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -118,15 +112,13 @@
       "たどり着く"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動",
+      "方向"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -167,15 +159,13 @@
       "来る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動",
+      "方向"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -216,15 +206,12 @@
       "歩く"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -265,15 +252,12 @@
       "走る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -314,15 +298,12 @@
       "泳ぐ"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -364,15 +345,12 @@
       "跳躍する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -414,15 +392,12 @@
       "飛行する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -463,15 +438,13 @@
       "落ちる"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動",
+      "方向"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -512,15 +485,14 @@
       "落す"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "移動",
+      "方向",
+      "操作"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -561,15 +533,12 @@
       "立つ"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "姿勢"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -610,15 +579,12 @@
       "座る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "姿勢"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -660,15 +626,12 @@
       "睡眠する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "睡眠"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -710,15 +673,12 @@
       "起きる"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "睡眠"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -759,15 +719,13 @@
       "入る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動",
+      "方向"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -808,15 +766,13 @@
       "出る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動",
+      "方向"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -858,15 +814,12 @@
       "所持する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "所有"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -908,15 +861,12 @@
       "設置する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "操作"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -958,15 +908,13 @@
       "取得する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "所有",
+      "操作"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1007,15 +955,12 @@
       "押す"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "操作"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1056,15 +1001,12 @@
       "引く"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "操作"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1105,15 +1047,12 @@
       "見る"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感覚"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1154,15 +1093,12 @@
       "聞く"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感覚"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "sense": "自然に聞こえる、に近い。",
     "tumInflections": [
       {
@@ -1204,15 +1140,12 @@
       "聴く"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感覚"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "sense": "意識して聴く、に近い。ラジオを聴く、など。",
     "tumInflections": [
       {
@@ -1255,15 +1188,12 @@
       "告げる"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "言語"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1306,11 +1236,10 @@
       "（言語を）話す"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "言語"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
     "examples": [
       {
@@ -1359,15 +1288,12 @@
       "発言する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "言語"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1409,15 +1335,13 @@
       "知覚する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感覚",
+      "認知"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1458,15 +1382,12 @@
       "考える"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "認知"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1507,15 +1428,13 @@
       "感じる"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感覚",
+      "認知"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1557,15 +1476,12 @@
       "要求する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "意思"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1607,15 +1523,13 @@
       "渡す"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "所有",
+      "授受"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1657,15 +1571,13 @@
       "作る"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "操作",
+      "製作"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1707,15 +1619,13 @@
       "破壊する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "操作",
+      "破壊"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1757,15 +1667,14 @@
       "切断する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "操作",
+      "破壊",
+      "分離"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1807,15 +1716,12 @@
       "燃焼する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "燃焼"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1858,15 +1764,12 @@
       "生命活動が停止する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "生命"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1908,15 +1811,12 @@
       "生命活動を継続する"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "生命"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1957,15 +1857,12 @@
       "好む"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感情"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -2007,15 +1904,12 @@
       "恋愛する"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感情"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -2056,15 +1950,12 @@
       "恐れる"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "感情"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-01",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -2105,15 +1996,13 @@
       "登る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "移動",
+      "方向"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "過去形",
@@ -2153,15 +2042,13 @@
       "（人々を）導く"
     ],
     "tags": [
-      "第一動詞"
+      "第一動詞",
+      "社会",
+      "政治"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-09",
-    "examples": [
-      
-    ],
+    "examples": [],
     "syllableDivision": "tuu.fe",
     "syllableStructure": "CVV.CV",
     "tumInflections": [
@@ -2202,15 +2089,12 @@
       "燻る"
     ],
     "tags": [
-      "第二動詞"
+      "第二動詞",
+      "燃焼"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-10",
-    "examples": [
-      
-    ],
+    "examples": [],
     "syllableDivision": "pa.cri",
     "syllableStructure": "CV.CVV",
     "tumInflections": [

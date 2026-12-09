@@ -12,15 +12,12 @@
       "～できる"
     ],
     "tags": [
-      "助動機能詞"
+      "助動機能詞",
+      "モダリティ"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-092e4a45bd81496facc636ad4cf3b640",
@@ -34,15 +31,12 @@
       "主格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-21",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-1991b4e408b94e2b8b242062ce559a7e",
@@ -56,15 +50,12 @@
       "対格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-23",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false
   },
   {
@@ -79,15 +70,12 @@
       "与格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-04",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-b4877872e9574edb82ef9c0378e94453",
@@ -101,15 +89,12 @@
       "属格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-23",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false
   },
   {
@@ -124,15 +109,12 @@
       "完結相"
     ],
     "tags": [
-      "動詞機能語"
+      "動詞機能語",
+      "相"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-06",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false
   },
   {
@@ -147,15 +129,12 @@
       "非完結相"
     ],
     "tags": [
-      "動詞機能語"
+      "動詞機能語",
+      "相"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-13",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-36954e5543bf49178b04862a6d0432d3",
@@ -169,15 +148,12 @@
       "接格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false
   },
   {
@@ -192,15 +168,12 @@
       "奪格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-23",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false
   },
   {
@@ -215,15 +188,12 @@
       "具格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-22",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false
   },
   {
@@ -239,15 +209,11 @@
       "文の名詞節化"
     ],
     "tags": [
-      
+      "節"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-11-29",
-    "examples": [
-      
-    ],
+    "examples": [],
     "sense": "後に続く文章を名詞節化する。"
   },
   {
@@ -263,15 +229,12 @@
       "～するべき"
     ],
     "tags": [
-      "助動機能詞"
+      "助動機能詞",
+      "モダリティ"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-594c9f9dd0ea48ad943ecf3cd28e7d62",
@@ -286,15 +249,12 @@
       "～しなければならない"
     ],
     "tags": [
-      "助動機能詞"
+      "助動機能詞",
+      "モダリティ"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-f892499a13a0481f8f058b187222a7e8",
@@ -309,15 +269,12 @@
       "時格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ]
+    "examples": []
   },
   {
     "id": "w-a8046cfcc44a4b2783a0d970db368367",
@@ -332,14 +289,11 @@
       "向格"
     ],
     "tags": [
-      "名詞機能語"
+      "名詞機能語",
+      "格"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ]
+    "examples": []
   }
 ]

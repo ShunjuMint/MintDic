@@ -14,15 +14,14 @@
       "有る"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "論理",
+      "肯否",
+      "存在"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-05",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false,
     "tumInflections": [
       {
@@ -45,15 +44,14 @@
       "無い"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "論理",
+      "肯否",
+      "存在"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-05",
-    "examples": [
-      
-    ],
+    "examples": [],
     "ipaManual": false,
     "tumInflections": [
       {
@@ -76,15 +74,13 @@
       "大きく"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "寸法"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -106,15 +102,13 @@
       "小さく"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "寸法"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -136,15 +130,13 @@
       "長く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "寸法"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -166,15 +158,13 @@
       "短く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "寸法"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -196,15 +186,13 @@
       "高く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "寸法"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -226,15 +214,13 @@
       "低く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "寸法"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -255,15 +241,12 @@
       "多い"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "数量"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -284,15 +267,12 @@
       "少ない"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "数量"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -313,15 +293,13 @@
       "重い"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "重量"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -342,15 +320,13 @@
       "軽い"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "重量"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -372,15 +348,13 @@
       "暑い"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "性質",
+      "温度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -401,15 +375,14 @@
       "冷たい"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "寒冷",
+      "性質",
+      "温度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -430,15 +403,14 @@
       "寒い"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "寒冷",
+      "性質",
+      "温度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -459,15 +431,13 @@
       "暖かい"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "性質",
+      "温度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -488,15 +458,13 @@
       "新しい"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "時間",
+      "性質"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -517,15 +485,13 @@
       "古い"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "時間",
+      "性質"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -547,15 +513,13 @@
       "強く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "強度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -577,15 +541,13 @@
       "弱く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "強度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -606,15 +568,13 @@
       "良い"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "評価"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -635,15 +595,13 @@
       "悪い"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "評価"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -665,15 +623,13 @@
       "速く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "速度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -695,15 +651,13 @@
       "遅く"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "性質",
+      "速度"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-02",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -725,15 +679,12 @@
       "根こそぎ"
     ],
     "tags": [
-      "第一修飾詞"
+      "第一修飾詞",
+      "数量"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-09",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -755,15 +706,14 @@
       "同じ"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "論理",
+      "比較",
+      "性質"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-03",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",
@@ -785,15 +735,14 @@
       "別の"
     ],
     "tags": [
-      "第二修飾詞"
+      "第二修飾詞",
+      "論理",
+      "比較",
+      "性質"
     ],
-    "related": [
-      
-    ],
+    "related": [],
     "updated": "2026-12-09",
-    "examples": [
-      
-    ],
+    "examples": [],
     "tumInflections": [
       {
         "label": "比較級",

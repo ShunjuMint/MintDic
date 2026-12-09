@@ -1829,12 +1829,12 @@
       "激しく強い吹雪"
     ],
     "tags": [
-      
+      "自然"
     ],
     "related": [
       
     ],
-    "updated": "2026-11-26",
+    "updated": "2026-12-09",
     "examples": [
       
     ]
@@ -2086,12 +2086,12 @@
       "果実"
     ],
     "tags": [
-      
+      "自然、生物"
     ],
     "related": [
       
     ],
-    "updated": "2026-11-27",
+    "updated": "2026-12-09",
     "examples": [
       
     ]
@@ -2353,7 +2353,7 @@
       "塩化ナトリウム"
     ],
     "tags": [
-      "食べ物"
+      "食品"
     ],
     "related": [
       
@@ -2377,7 +2377,7 @@
       "砂糖"
     ],
     "tags": [
-      "食べ物"
+      "食品"
     ],
     "related": [
       
@@ -2398,11 +2398,11 @@
     "notes": "",
     "ipaManual": false,
     "meanings": [
-      "食べ物",
+      "食品",
       "食品"
     ],
     "tags": [
-      "食べ物"
+      "食品"
     ],
     "related": [
       
@@ -3058,5 +3058,1225 @@
     "examples": [
       
     ]
+  },
+  {
+    "id": "w-ed864e1295f04c75a6920e816fe96f09",
+    "form": "stan",
+    "ipa": "stan",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "新雪"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "stan",
+    "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-3289757a54c944bf9f5d76b3b229bb8b",
+    "form": "staum",
+    "ipa": "staum",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "深い積雪"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "staum",
+    "syllableStructure": "CCVVC"
+  },
+  {
+    "id": "w-8b6d76e0949b4d07838ccb1736ca4df4",
+    "form": "staruf",
+    "ipa": "staluf",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "粉雪"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sta.ruf",
+    "syllableStructure": "CCV.CVC"
+  },
+  {
+    "id": "w-055b1bb00a1d4d5bb36a34caaab4b20f",
+    "form": "stuup",
+    "ipa": "stuːp",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "霰",
+      "あられ"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "stuup",
+    "syllableStructure": "CCVVC"
+  },
+  {
+    "id": "w-8a6679a722944a578fc62b4c4889fe2f",
+    "form": "speun",
+    "ipa": "speun",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "地吹雪"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "speun",
+    "sense": "積もった雪が再び舞い上がり吹くこと。",
+    "syllableStructure": "CCVVC"
+  },
+  {
+    "id": "w-399b6bf6465c4c6f8476a77cf161e619",
+    "form": "faurm",
+    "ipa": "faulm",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "備蓄された食品",
+      "食料"
+    ],
+    "tags": [
+      "食品"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "faurm",
+    "sense": "蓄えられている食品を指す。",
+    "syllableStructure": "CVVCC"
+  },
+  {
+    "id": "w-2bb4248e52454775b6b1b528bec69685",
+    "form": "faruhen",
+    "ipa": "faluhen",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "食堂",
+      "食事をとる場所"
+    ],
+    "tags": [
+      "部屋"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "far.u.hen",
+    "syllableStructure": "CVC.V.CVC"
+  },
+  {
+    "id": "w-5cfd6f3a60254fd4a12b79e5c9b10095",
+    "form": "tumur",
+    "ipa": "tumul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "文字"
+    ],
+    "tags": [
+      "言語"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tu.mur",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-8e9d393d89914eb2ae7608bfc217525e",
+    "form": "tumanaa",
+    "ipa": "tumanaː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "発音",
+      "声の出し方"
+    ],
+    "tags": [
+      "言語"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tu.ma.naa",
+    "syllableStructure": "CV.CV.CVV"
+  },
+  {
+    "id": "w-8c50f4d2028e4d008e2c1514f23865cd",
+    "form": "tuneeca",
+    "ipa": "tuneːka",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "文",
+      "文章"
+    ],
+    "tags": [
+      "言語"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tu.nee.ca",
+    "syllableStructure": "CV.CVV.CV"
+  },
+  {
+    "id": "w-145574ad2f3b4ce396b2f8b55411293a",
+    "form": "tunasa",
+    "ipa": "tunasa",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "単語"
+    ],
+    "tags": [
+      "言語"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tu.na.sa",
+    "syllableStructure": "CV.CV.CV"
+  },
+  {
+    "id": "w-4df02e09a3bd41cf8bef1a0461bfb17f",
+    "form": "haad",
+    "ipa": "haːd",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "名前"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "haad",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-6e5663b792d24a0fb5c2f51bb748056d",
+    "form": "ertup",
+    "ipa": "eltup",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "祖父"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "er.tup",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-21f312219ea245a39335e319017087e9",
+    "form": "erufeur",
+    "ipa": "elufeul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "祖母"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "e.ru.feur",
+    "syllableStructure": "V.CV.CVVC"
+  },
+  {
+    "id": "w-ffa7fe754f5c43cb85cbf7d8b78d43ec",
+    "form": "doof",
+    "ipa": "doːf",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "夫"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "doof",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-4120df5158c34a39b9dc52a612a74be7",
+    "form": "miur",
+    "ipa": "miul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "妻",
+      "嫁"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "miur",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-c687df4703d14500b069c26bb03ad458",
+    "form": "tuufer",
+    "ipa": "tuːfel",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "指導者",
+      "リーダー"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tuu.fer",
+    "syllableStructure": "CVV.CVC"
+  },
+  {
+    "id": "w-88613253f25c4cbbbaa570076eda75e8",
+    "form": "ctap",
+    "ipa": "ktap",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "仲間"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ctap",
+    "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-3960cd8b00014d12a99d4dd831c94416",
+    "form": "heumep",
+    "ipa": "heumep",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "国"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "heu.mep",
+    "syllableStructure": "CVV.CVC"
+  },
+  {
+    "id": "w-ad2f484a0327422e901e023a6670bd3f",
+    "form": "heutimi",
+    "ipa": "heutimi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "都市"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "heu.ti.mi",
+    "syllableStructure": "CVV.CV.CV"
+  },
+  {
+    "id": "w-bd31dea2817c4909907b789b909ecc0c",
+    "form": "ferus",
+    "ipa": "felus",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "道",
+      "道路"
+    ],
+    "tags": [
+      "社会",
+      "インフラ"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "fe.rus",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-3900323775e543d19740e1915668cc0c",
+    "form": "tci",
+    "ipa": "tki",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "法",
+      "決まり事",
+      "ルール"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tci",
+    "syllableStructure": "CCV"
+  },
+  {
+    "id": "w-67303984be134aa19d7e2fd3476bd1b1",
+    "form": "stem",
+    "ipa": "stem",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "通貨",
+      "貨幣",
+      "お金"
+    ],
+    "tags": [
+      "社会"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "stem",
+    "sense": "取引の仲立ちとして使われる、人間の間で流通するものの意。",
+    "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-2d44eae221c14f0ea0133ab1513d67d0",
+    "form": "nimu",
+    "ipa": "nimu",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "爪"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ni.mu",
+    "syllableStructure": "CV.CV"
+  },
+  {
+    "id": "w-f9b38e97c5ae4d0cbf9f11ed830dc698",
+    "form": "jurum",
+    "ipa": "julum",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "脳",
+      "精神"
+    ],
+    "tags": [
+      "身体",
+      "概念"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ju.rum",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-6204b614767749b8a0bc4ee0cce584c4",
+    "form": "viip",
+    "ipa": "viːp",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "肺"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "viip",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-c78e760e3f2d44ce8c660ab23ae03e24",
+    "form": "ovuc",
+    "ipa": "ovuk",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "胸"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "o.vuc",
+    "syllableStructure": "V.CVC"
+  },
+  {
+    "id": "w-bf1b5fb4cf024f6d938b1bbaa6420f68",
+    "form": "haim",
+    "ipa": "haim",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "腹"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "haim",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-cf51b11672234baca63edd97a8adac7b",
+    "form": "disif",
+    "ipa": "disif",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "背中"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "di.sif",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-76060ec2932142f8b9a4d9c958528b55",
+    "form": "matom",
+    "ipa": "matom",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "筋肉"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ma.tom",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-e1fc8a948b1749adb70a307f49b05822",
+    "form": "taf",
+    "ipa": "taf",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "唇"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "taf",
+    "syllableStructure": "CVC"
+  },
+  {
+    "id": "w-b2352604f29f4375b753764eaef2709b",
+    "form": "shus",
+    "ipa": "ʃus",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "唾",
+      "唾液"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "shus",
+    "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-bcdce1952017434a99dde84b421a885f",
+    "form": "stop",
+    "ipa": "stop",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "汗"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "stop",
+    "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-a0a014b811da4ef1a7180a4423621f14",
+    "form": "ishac",
+    "ipa": "iʃak",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "体液"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "i.shac",
+    "sense": "汗・血液・唾液など、動物から出る液体全般を指す。",
+    "syllableStructure": "V.CCVC"
+  },
+  {
+    "id": "w-cc18bd3132de44869fb6259cd8f312bc",
+    "form": "jic",
+    "ipa": "jik",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "病気",
+      "風邪"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "jic",
+    "sense": "他人に移る病のことを指す。流行性の病もこれで表す。",
+    "syllableStructure": "CVC"
+  },
+  {
+    "id": "w-f23bf086bbe44e769e93617e700d24e4",
+    "form": "nuc",
+    "ipa": "nuk",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "涙"
+    ],
+    "tags": [
+      "身体"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "nuc",
+    "syllableStructure": "CVC"
+  },
+  {
+    "id": "w-f74a58460d0b42ea8f49ba50dc57f33b",
+    "form": "shama",
+    "ipa": "ʃama",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "霧"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sha.ma",
+    "syllableStructure": "CCV.CV"
+  },
+  {
+    "id": "w-a7727be0732847e296fded109abbf414",
+    "form": "staca",
+    "ipa": "staka",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "霜"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sta.ca",
+    "syllableStructure": "CCV.CV"
+  },
+  {
+    "id": "w-b023027e9fb944f0832679024a61c2e5",
+    "form": "paca",
+    "ipa": "paka",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "煙"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "pa.ca",
+    "syllableStructure": "CV.CV"
+  },
+  {
+    "id": "w-36e2dbde8f324020b514ac3bf9e623ad",
+    "form": "pas",
+    "ipa": "pas",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "灰"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "pas",
+    "syllableStructure": "CVC"
+  },
+  {
+    "id": "w-b43b2cabd81043458877bdd14a8f4f3e",
+    "form": "ica",
+    "ipa": "ika",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "砂"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "i.ca",
+    "syllableStructure": "V.CV"
+  },
+  {
+    "id": "w-cd9b0a6cab654a86a8a4c8a55d468b60",
+    "form": "duhem",
+    "ipa": "duhem",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "泥"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "du.hem",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-797b55c9a76c4f27ac53ef15e467697e",
+    "form": "paum",
+    "ipa": "paum",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "木炭"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "paum",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-5b839e47aad54733812a6110f73ee214",
+    "form": "corum",
+    "ipa": "kolum",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "石炭"
+    ],
+    "tags": [
+      "自然"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "co.rum",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-2612e857b47e44f0a105b52cd0d9623d",
+    "form": "mtad",
+    "ipa": "mtad",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "谷"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "mtad",
+    "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-bab912be7d7345c59d2b4da3876bc4bb",
+    "form": "mtoos",
+    "ipa": "mtoːs",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "崖"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "mtoos",
+    "syllableStructure": "CCVVC"
+  },
+  {
+    "id": "w-957fc43d29534d93b3b8f4a5780eeaaf",
+    "form": "mtaan",
+    "ipa": "mtaːn",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "丘"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "mtaan",
+    "sense": "比較的小さな隆起の意。",
+    "syllableStructure": "CCVVC"
+  },
+  {
+    "id": "w-a882467ae85640a9b1f843f8189aa566",
+    "form": "coof",
+    "ipa": "koːf",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "洞窟"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "coof",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-5d8ae808f26f4993b611bddfd38e9e03",
+    "form": "cishur",
+    "ipa": "kiʃul",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "島"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ci.shur",
+    "syllableStructure": "CV.CCVC"
+  },
+  {
+    "id": "w-f8533f0f3e7d4628bb4605a61aee166d",
+    "form": "shamt",
+    "ipa": "ʃamt",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "岸",
+      "海岸"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "shamt",
+    "syllableStructure": "CCVCC"
+  },
+  {
+    "id": "w-59ed88ba21564ec08fccf7350d97b697",
+    "form": "savu",
+    "ipa": "savu",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "波"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sa.vu",
+    "syllableStructure": "CV.CV"
+  },
+  {
+    "id": "w-fb75bcaf81bb465cbac7f521272a3480",
+    "form": "shanum",
+    "ipa": "ʃanum",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "氷河"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sha.num",
+    "syllableStructure": "CCV.CVC"
   }
 ]

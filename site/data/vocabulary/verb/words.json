@@ -2140,5 +2140,104 @@
         "form": "diimiif"
       }
     ]
+  },
+  {
+    "id": "w-e9a849a26f4048a9ba334c18516a99f4",
+    "form": "tuufe",
+    "ipa": "tuːfe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "指導する",
+      "（人々を）導く"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-09",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tuu.fe",
+    "syllableStructure": "CVV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tuufet"
+      },
+      {
+        "label": "現在形",
+        "form": "tuufe"
+      },
+      {
+        "label": "未来形",
+        "form": "tuufec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tuufun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tuufer"
+      },
+      {
+        "label": "名詞形",
+        "form": "tuufeef"
+      }
+    ]
+  },
+  {
+    "id": "w-23b92d27502842828eb58fb4bce9aaa3",
+    "form": "pacri",
+    "ipa": "pakli",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "燻る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-10",
+    "examples": [
+      
+    ],
+    "syllableDivision": "pa.cri",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "pacrit"
+      },
+      {
+        "label": "現在形",
+        "form": "pacri"
+      },
+      {
+        "label": "未来形",
+        "form": "pacric"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "pacran"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "pacrir"
+      },
+      {
+        "label": "名詞形",
+        "form": "pacriif"
+      }
+    ]
   }
 ]

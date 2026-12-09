@@ -713,10 +713,10 @@
   },
   {
     "id": "w-615984e1dcec4cb68c7e549c0b861ec7",
-    "form": "asan",
-    "syllableDivision": "a.san",
+    "form": "ason",
+    "syllableDivision": "a.son",
     "syllableStructure": "V.CVC",
-    "ipa": "asan",
+    "ipa": "ason",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -730,9 +730,15 @@
     "related": [
       
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "examples": [
       
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "asora"
+      }
     ]
   },
   {
@@ -767,15 +773,16 @@
   },
   {
     "id": "w-7fb9fc3119e74826a5bcd9661a3d8a58",
-    "form": "sur",
-    "syllableDivision": "sur",
+    "form": "sonar",
+    "syllableDivision": "sonar",
     "syllableStructure": "CVC",
-    "ipa": "sul",
+    "ipa": "sonal",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
     "meanings": [
-      "違う"
+      "違いのある",
+      "別の"
     ],
     "tags": [
       "第二修飾詞"
@@ -783,9 +790,15 @@
     "related": [
       
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "examples": [
       
+    ],
+    "tumInflections": [
+      {
+        "label": "比較級",
+        "form": "sonam"
+      }
     ]
   }
 ]

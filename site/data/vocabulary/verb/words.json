@@ -973,8 +973,8 @@
   {
     "id": "w-472268283f2a44288bd9d6a8cda4cc72",
     "form": "doste",
-    "syllableDivision": "do.ste",
-    "syllableStructure": "CV.CCV",
+    "syllableDivision": "dos.te",
+    "syllableStructure": "CVC.CV",
     "ipa": "doste",
     "etymology": "",
     "notes": "",
@@ -1950,8 +1950,8 @@
   {
     "id": "w-78c84a1a039f4e239f6f669e810aace1",
     "form": "ocri",
-    "syllableDivision": "o.cri",
-    "syllableStructure": "V.CCV",
+    "syllableDivision": "oc.ri",
+    "syllableStructure": "VC.CV",
     "ipa": "okli",
     "etymology": "",
     "notes": "",
@@ -2322,8 +2322,8 @@
     "examples": [
       
     ],
-    "syllableDivision": "iire",
-    "syllableStructure": "VVCV",
+    "syllableDivision": "ii.re",
+    "syllableStructure": "VV.CV",
     "tumInflections": [
       {
         "label": "過去形",

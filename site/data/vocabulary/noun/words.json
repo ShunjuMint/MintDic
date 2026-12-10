@@ -2131,8 +2131,8 @@
   {
     "id": "w-17a88ecba21641f6b5453dfc948cf670",
     "form": "rpeitvas",
-    "syllableDivision": "rpei.tvas",
-    "syllableStructure": "CCVV.CCVC",
+    "syllableDivision": "rpeit.vas",
+    "syllableStructure": "CCVVC.CVC",
     "ipa": "lpeitvas",
     "etymology": "",
     "notes": "",
@@ -4083,7 +4083,7 @@
     ],
     "syllableDivision": "i.shac",
     "sense": "汗・血液・唾液など、動物から出る液体全般を指す。",
-    "syllableStructure": "V.CCVC"
+    "syllableStructure": "V.CVC"
   },
   {
     "id": "w-cc18bd3132de44869fb6259cd8f312bc",
@@ -4455,7 +4455,7 @@
       
     ],
     "syllableDivision": "ci.shur",
-    "syllableStructure": "CV.CCVC"
+    "syllableStructure": "CV.CVC"
   },
   {
     "id": "w-f8533f0f3e7d4628bb4605a61aee166d",

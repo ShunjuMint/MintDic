@@ -78,6 +78,7 @@ function section(title,node){const s=el('section',undefined,'detail-section');s.
 function openWord(id,writeURL=true){
   const w=words.find(w=>w.id===id);
   if(!w){state.word='';if($('word-dialog').open)$('word-dialog').close();if(writeURL)syncURL();$('message').textContent='指定された単語は見つかりませんでした。';$('message').hidden=false;return;}
+  document.title=w.form+'（'+w.meanings.join('／')+'）｜'+$('site-name').textContent;
   currentWord=w;state.word=w.id;const body=$('word-body');body.replaceChildren();
   const title=wordTitle('h2',w.form);title.id='word-title';body.append(posBadge(w.pos),title);
   const pronunciation=pronunciationText(w);
@@ -101,7 +102,7 @@ function openWord(id,writeURL=true){
   if(!$('word-dialog').open)$('word-dialog').showModal();else $('word-dialog').scrollTop=0;
   if(writeURL)syncURL();
 }
-function closeWord(){state.word='';currentWord=null;$('word-dialog').close();syncURL();}
+function closeWord(){document.title=$('site-name').textContent;state.word='';currentWord=null;$('word-dialog').close();syncURL();}
 $('close-word').onclick=closeWord;
 $('word-dialog').addEventListener('cancel',e=>{e.preventDefault();closeWord();});
 $('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeWord();}});
@@ -115,7 +116,7 @@ function filterTags(){const q=normalize($('tag-query').value);let visible=0;docu
 $('tag-query').oninput=filterTags;
 
 window.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();$('query').focus();}});
-window.addEventListener('popstate',()=>{if(!ready)return;state=readState(location.search);controls();render();if(state.word)openWord(state.word,false);else if($('word-dialog').open)$('word-dialog').close();});
+window.addEventListener('popstate',()=>{if(!ready)return;state=readState(location.search);controls();render();if(state.word)openWord(state.word,false);else {document.title=$('site-name').textContent;if($('word-dialog').open)$('word-dialog').close();}});
 async function loadJSON(path){const r=await fetch(new URL(path,document.baseURI),{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}
 try{
   const [config,data,classes]=await Promise.all([loadJSON('./data/config.json'),loadJSON('./data/words.json'),loadJSON('./data/classes.json')]);

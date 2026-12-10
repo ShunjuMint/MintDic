@@ -2083,8 +2083,8 @@
   {
     "id": "w-bf1d9e22cf224bdda5e7e5f519246370",
     "form": "niscun",
-    "syllableDivision": "ni.scun",
-    "syllableStructure": "CV.CCVC",
+    "syllableDivision": "nis.cun",
+    "syllableStructure": "CVC.CVC",
     "ipa": "niskun",
     "etymology": "",
     "notes": "",
@@ -2099,7 +2099,7 @@
     "related": [
       
     ],
-    "updated": "2026-11-27",
+    "updated": "2026-12-10",
     "examples": [
       
     ]

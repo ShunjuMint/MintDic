@@ -3371,8 +3371,8 @@
   },
   {
     "id": "w-399b6bf6465c4c6f8476a77cf161e619",
-    "form": "faurm",
-    "ipa": "faulm",
+    "form": "faurum",
+    "ipa": "faulum",
     "etymology": "",
     "notes": "",
     "ipaManual": false,
@@ -3387,13 +3387,13 @@
     "related": [
       
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "examples": [
       
     ],
-    "syllableDivision": "faurm",
+    "syllableDivision": "fau.rum",
     "sense": "蓄えられている食品を指す。",
-    "syllableStructure": "CVVCC"
+    "syllableStructure": "CVV.CVC"
   },
   {
     "id": "w-2bb4248e52454775b6b1b528bec69685",

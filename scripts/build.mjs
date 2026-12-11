@@ -1,3 +1,4 @@
+import {wordPath, writeWordPages} from './word-pages.mjs';
 import {formsFor} from './inflections.mjs';
 import {cp,mkdir,rm,writeFile} from 'node:fs/promises';
 import {loadAndValidate} from './validate.mjs';
@@ -13,7 +14,8 @@ await writeFile(new URL('data/classes.json',output),JSON.stringify(classes,null,
 await writeFile(new URL('.nojekyll',output),'');
 const base='https://shunjumint.github.io/MintDic/';
  const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
- const groups=Array.from(new Set(publishedWords.map(w=>w.pos)),pos=>({title:pos,rows:publishedWords.filter(w=>w.pos===pos).map(w=>({url:'?word='+encodeURIComponent(w.id),text:w.form,note:w.meanings.join('／')}))}));
+ await writeWordPages(publishedWords, output, base, esc);
+ const groups=Array.from(new Set(publishedWords.map(w=>w.pos)),pos=>({title:pos,rows:publishedWords.filter(w=>w.pos===pos).map(w=>({url:wordPath(w.id),text:w.form,note:w.meanings.join('／')}))}));
  const urls=['','contents.html',...groups.flatMap(g=>g.rows.map(r=>r.url))];
  const heading='単語索引';
  const title=heading+'｜人工言語Tumの辞書';

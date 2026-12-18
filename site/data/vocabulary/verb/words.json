@@ -1,5 +1,105 @@
 [
   {
+    "id": "w-562a55949978429f8e8151903ac477e2",
+    "form": "purcee",
+    "ipa": "pulkeː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "分ける",
+      "分別する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "pur.cee",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "purceet"
+      },
+      {
+        "label": "現在形",
+        "form": "purcee"
+      },
+      {
+        "label": "未来形",
+        "form": "purceec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "purceun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "purceer"
+      },
+      {
+        "label": "名詞形",
+        "form": "purceeef"
+      }
+    ]
+  },
+  {
+    "id": "w-6209a48720bc430aa9ee0f4d54495082",
+    "form": "ecree",
+    "ipa": "ekleː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "履行する",
+      "約束を守る"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ec.ree",
+    "syllableStructure": "VC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "ecreet"
+      },
+      {
+        "label": "現在形",
+        "form": "ecree"
+      },
+      {
+        "label": "未来形",
+        "form": "ecreec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "ecreun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "ecreer"
+      },
+      {
+        "label": "名詞形",
+        "form": "ecreeef"
+      }
+    ]
+  },
+  {
     "id": "w-6d4c33d0c9194328bfbf036840373707",
     "form": "vi",
     "syllableDivision": "vi",
@@ -18,9 +118,13 @@
       "第二動詞",
       "存在"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-03",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -68,9 +172,13 @@
       "第一動詞",
       "食事"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -116,9 +224,13 @@
       "移動",
       "方向"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -163,9 +275,13 @@
       "移動",
       "方向"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -209,9 +325,13 @@
       "第二動詞",
       "移動"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -255,9 +375,13 @@
       "第二動詞",
       "移動"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -301,9 +425,13 @@
       "第二動詞",
       "移動"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -348,9 +476,13 @@
       "第二動詞",
       "移動"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -395,9 +527,13 @@
       "第二動詞",
       "移動"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -442,9 +578,13 @@
       "移動",
       "方向"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -490,9 +630,13 @@
       "方向",
       "操作"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -536,9 +680,13 @@
       "第二動詞",
       "姿勢"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -582,9 +730,13 @@
       "第二動詞",
       "姿勢"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -629,9 +781,13 @@
       "第二動詞",
       "睡眠"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -676,9 +832,13 @@
       "第二動詞",
       "睡眠"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -723,9 +883,13 @@
       "移動",
       "方向"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -770,9 +934,13 @@
       "移動",
       "方向"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -817,9 +985,13 @@
       "第一動詞",
       "所有"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -864,9 +1036,13 @@
       "第一動詞",
       "操作"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -912,9 +1088,13 @@
       "所有",
       "操作"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -958,9 +1138,13 @@
       "第一動詞",
       "操作"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1004,9 +1188,13 @@
       "第一動詞",
       "操作"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1050,9 +1238,13 @@
       "第一動詞",
       "感覚"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1096,9 +1288,13 @@
       "第一動詞",
       "感覚"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "sense": "自然に聞こえる、に近い。",
     "tumInflections": [
       {
@@ -1143,9 +1339,13 @@
       "第一動詞",
       "感覚"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "sense": "意識して聴く、に近い。ラジオを聴く、など。",
     "tumInflections": [
       {
@@ -1191,9 +1391,13 @@
       "第一動詞",
       "言語"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-02",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1239,7 +1443,9 @@
       "第一動詞",
       "言語"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-02",
     "examples": [
       {
@@ -1291,9 +1497,13 @@
       "第一動詞",
       "言語"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1339,9 +1549,13 @@
       "感覚",
       "認知"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1385,9 +1599,13 @@
       "第一動詞",
       "認知"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1432,9 +1650,13 @@
       "感覚",
       "認知"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1479,9 +1701,13 @@
       "第一動詞",
       "意思"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1527,9 +1753,13 @@
       "所有",
       "授受"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1575,9 +1805,13 @@
       "操作",
       "製作"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1623,9 +1857,13 @@
       "操作",
       "破壊"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1672,9 +1910,13 @@
       "破壊",
       "分離"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1713,15 +1955,20 @@
     "ipaManual": false,
     "meanings": [
       "燃える",
-      "燃焼する"
+      "燃焼する",
+      "燃やす"
     ],
     "tags": [
       "第二動詞",
       "燃焼"
     ],
-    "related": [],
-    "updated": "2026-12-01",
-    "examples": [],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1747,7 +1994,8 @@
         "label": "名詞形",
         "form": "pariif"
       }
-    ]
+    ],
+    "usageNote": "対格名詞を取るときは他動詞的用法を、取らない時は自動詞的用法を取る。"
   },
   {
     "id": "w-7defd35caa53429a9d69187a54eeae01",
@@ -1761,15 +2009,20 @@
     "meanings": [
       "死ぬ",
       "死亡する",
-      "生命活動が停止する"
+      "生命活動が停止する",
+      "殺す"
     ],
     "tags": [
       "第二動詞",
       "生命"
     ],
-    "related": [],
-    "updated": "2026-12-01",
-    "examples": [],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1795,7 +2048,8 @@
         "label": "名詞形",
         "form": "cvuriif"
       }
-    ]
+    ],
+    "usageNote": "対格を取る時、他動詞的用法になる。"
   },
   {
     "id": "w-78c84a1a039f4e239f6f669e810aace1",
@@ -1808,15 +2062,20 @@
     "ipaManual": false,
     "meanings": [
       "生きる",
-      "生命活動を継続する"
+      "生命活動を継続する",
+      "生かす"
     ],
     "tags": [
       "第二動詞",
       "生命"
     ],
-    "related": [],
-    "updated": "2026-12-01",
-    "examples": [],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1842,7 +2101,8 @@
         "label": "名詞形",
         "form": "ocriif"
       }
-    ]
+    ],
+    "usageNote": "対格を取る時、他動詞的用法になる。"
   },
   {
     "id": "w-a7d9098010a84e3ba32921424f755ac6",
@@ -1860,9 +2120,13 @@
       "第一動詞",
       "感情"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1907,9 +2171,13 @@
       "第一動詞",
       "感情"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -1953,9 +2221,13 @@
       "第一動詞",
       "感情"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-01",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -2000,9 +2272,13 @@
       "移動",
       "方向"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-03",
-    "examples": [],
+    "examples": [
+      
+    ],
     "tumInflections": [
       {
         "label": "過去形",
@@ -2046,9 +2322,13 @@
       "社会",
       "政治"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-09",
-    "examples": [],
+    "examples": [
+      
+    ],
     "syllableDivision": "tuu.fe",
     "syllableStructure": "CVV.CV",
     "tumInflections": [
@@ -2092,9 +2372,13 @@
       "第二動詞",
       "燃焼"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-10",
-    "examples": [],
+    "examples": [
+      
+    ],
     "syllableDivision": "pa.cri",
     "syllableStructure": "CV.CVV",
     "tumInflections": [
@@ -2139,9 +2423,13 @@
       "感覚",
       "視覚"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-10",
-    "examples": [],
+    "examples": [
+      
+    ],
     "syllableDivision": "ii.re",
     "syllableStructure": "VV.CV",
     "tumInflections": [
@@ -2168,6 +2456,1029 @@
       {
         "label": "名詞形",
         "form": "iireef"
+      }
+    ]
+  },
+  {
+    "id": "w-2fbec45edff540da86c67651a8a260f5",
+    "form": "scume",
+    "ipa": "skume",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "嗅ぐ",
+      "匂ぐ"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "scu.me",
+    "syllableStructure": "CVC.VV"
+  },
+  {
+    "id": "w-51f802d47ed34220a4f144cd9793832f",
+    "form": "aproi",
+    "ipa": "aploi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "滞在する",
+      "居る",
+      "留まる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ap.roi",
+    "syllableStructure": "VC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "aproit"
+      },
+      {
+        "label": "現在形",
+        "form": "aproi"
+      },
+      {
+        "label": "未来形",
+        "form": "aproic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "aproan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "aproir"
+      },
+      {
+        "label": "名詞形",
+        "form": "aproiif"
+      }
+    ]
+  },
+  {
+    "id": "w-e07d255ec9ee4d0f9a0ddf09df77af09",
+    "form": "dee",
+    "ipa": "deː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "使う",
+      "使用する",
+      "用いる"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "dee",
+    "syllableStructure": "CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "deet"
+      },
+      {
+        "label": "現在形",
+        "form": "dee"
+      },
+      {
+        "label": "未来形",
+        "form": "deec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "deun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "deer"
+      },
+      {
+        "label": "名詞形",
+        "form": "deeef"
+      }
+    ]
+  },
+  {
+    "id": "w-5e0919034dca477daacd992c95915289",
+    "form": "tee",
+    "ipa": "teː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "開ける",
+      "開封する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tee",
+    "syllableStructure": "CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "teet"
+      },
+      {
+        "label": "現在形",
+        "form": "tee"
+      },
+      {
+        "label": "未来形",
+        "form": "teec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "teun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "teer"
+      },
+      {
+        "label": "名詞形",
+        "form": "teeef"
+      }
+    ]
+  },
+  {
+    "id": "w-aafbacd4bd7241339f23dcc8bb908658",
+    "form": "tinee",
+    "ipa": "tineː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "閉じる",
+      "閉める",
+      "梱包する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ti.nee",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tineet"
+      },
+      {
+        "label": "現在形",
+        "form": "tinee"
+      },
+      {
+        "label": "未来形",
+        "form": "tineec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tineun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tineer"
+      },
+      {
+        "label": "名詞形",
+        "form": "tineeef"
+      }
+    ]
+  },
+  {
+    "id": "w-192df07de9e14a7dad4e3ea521565952",
+    "form": "aipre",
+    "ipa": "aiple",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "運ぶ",
+      "運搬する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "aip.re",
+    "syllableStructure": "VVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "aipret"
+      },
+      {
+        "label": "現在形",
+        "form": "aipre"
+      },
+      {
+        "label": "未来形",
+        "form": "aiprec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "aiprun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "aiprer"
+      },
+      {
+        "label": "名詞形",
+        "form": "aipreef"
+      }
+    ]
+  },
+  {
+    "id": "w-8dbea5bd9e2b4b889d4bcf28ea9e6cf2",
+    "form": "isanee",
+    "ipa": "isaneː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "送る"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "i.san.ee",
+    "syllableStructure": "V.CVC.VV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "isaneet"
+      },
+      {
+        "label": "現在形",
+        "form": "isanee"
+      },
+      {
+        "label": "未来形",
+        "form": "isaneec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "isaneun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "isaneer"
+      },
+      {
+        "label": "名詞形",
+        "form": "isaneeef"
+      }
+    ]
+  },
+  {
+    "id": "w-0f8c254e60d54570a7bb9228ece0b63b",
+    "form": "acree",
+    "ipa": "akleː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "受け取る"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ac.ree",
+    "syllableStructure": "VC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "acreet"
+      },
+      {
+        "label": "現在形",
+        "form": "acree"
+      },
+      {
+        "label": "未来形",
+        "form": "acreec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "acreun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "acreer"
+      },
+      {
+        "label": "名詞形",
+        "form": "acreeef"
+      }
+    ]
+  },
+  {
+    "id": "w-f8323625283f41f09c40acf27f6f84bf",
+    "form": "seve",
+    "ipa": "seve",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "捨てる",
+      "破棄する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "se.ve",
+    "syllableStructure": "CV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "sevet"
+      },
+      {
+        "label": "現在形",
+        "form": "seve"
+      },
+      {
+        "label": "未来形",
+        "form": "sevec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "sevun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "sever"
+      },
+      {
+        "label": "名詞形",
+        "form": "seveef"
+      }
+    ]
+  },
+  {
+    "id": "w-5bc36d336ded45ae93aa34a173031cad",
+    "form": "serpe",
+    "ipa": "selpe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "拾う",
+      "取得する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ser.pe",
+    "syllableStructure": "CVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "serpet"
+      },
+      {
+        "label": "現在形",
+        "form": "serpe"
+      },
+      {
+        "label": "未来形",
+        "form": "serpec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "serpun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "serper"
+      },
+      {
+        "label": "名詞形",
+        "form": "serpeef"
+      }
+    ]
+  },
+  {
+    "id": "w-71a64bf8b1d04b1ca0432702cd2d8ca4",
+    "form": "stoccee",
+    "ipa": "stokkeː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "探す"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "stoc.cee",
+    "sense": "見つからないものがどこにあるかを明らかにするという意味。",
+    "syllableStructure": "CCVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "stocceet"
+      },
+      {
+        "label": "現在形",
+        "form": "stoccee"
+      },
+      {
+        "label": "未来形",
+        "form": "stocceec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "stocceun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "stocceer"
+      },
+      {
+        "label": "名詞形",
+        "form": "stocceeef"
+      }
+    ]
+  },
+  {
+    "id": "w-f325c271d756412894eb33cd9dd40841",
+    "form": "tonee",
+    "ipa": "toneː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "失う"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "to.nee",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "toneet"
+      },
+      {
+        "label": "現在形",
+        "form": "tonee"
+      },
+      {
+        "label": "未来形",
+        "form": "toneec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "toneun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "toneer"
+      },
+      {
+        "label": "名詞形",
+        "form": "toneeef"
+      }
+    ]
+  },
+  {
+    "id": "w-4e626dfb53b8410caaf0b895f7936cc4",
+    "form": "eurte",
+    "ipa": "eulte",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "選ぶ",
+      "選択する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "eur.te",
+    "syllableStructure": "VVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "eurtet"
+      },
+      {
+        "label": "現在形",
+        "form": "eurte"
+      },
+      {
+        "label": "未来形",
+        "form": "eurtec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "eurtun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "eurter"
+      },
+      {
+        "label": "名詞形",
+        "form": "eurteef"
+      }
+    ]
+  },
+  {
+    "id": "w-3cfb0c2a64a34387a85690fb156ff2f1",
+    "form": "mirce",
+    "ipa": "milke",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "混ぜる",
+      "混合する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "mir.ce",
+    "syllableStructure": "CVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "mircet"
+      },
+      {
+        "label": "現在形",
+        "form": "mirce"
+      },
+      {
+        "label": "未来形",
+        "form": "mircec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "mircun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "mircer"
+      },
+      {
+        "label": "名詞形",
+        "form": "mirceef"
+      }
+    ]
+  },
+  {
+    "id": "w-3057251fc878450992a6ac1a217100b3",
+    "form": "tapree",
+    "ipa": "tapleː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "紐を結ぶ",
+      "二つのものをつなぐ"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tap.ree",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tapreet"
+      },
+      {
+        "label": "現在形",
+        "form": "tapree"
+      },
+      {
+        "label": "未来形",
+        "form": "tapreec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tapreun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tapreer"
+      },
+      {
+        "label": "名詞形",
+        "form": "tapreeef"
+      }
+    ]
+  },
+  {
+    "id": "w-2a3a6f947227482ca0d230d5cef3ceee",
+    "form": "tarre",
+    "ipa": "talle",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "結び目を解く",
+      "解体する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ta.rre",
+    "syllableStructure": "CV.CCV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tarret"
+      },
+      {
+        "label": "現在形",
+        "form": "tarre"
+      },
+      {
+        "label": "未来形",
+        "form": "tarrec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tarrun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tarrer"
+      },
+      {
+        "label": "名詞形",
+        "form": "tarreef"
+      }
+    ]
+  },
+  {
+    "id": "w-72d29146d15d47d18146d60e8eaa1702",
+    "form": "share",
+    "ipa": "ʃale",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "洗う",
+      "洗浄する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sha.re",
+    "syllableStructure": "CCV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "sharet"
+      },
+      {
+        "label": "現在形",
+        "form": "share"
+      },
+      {
+        "label": "未来形",
+        "form": "sharec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "sharun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "sharer"
+      },
+      {
+        "label": "名詞形",
+        "form": "shareef"
+      }
+    ]
+  },
+  {
+    "id": "w-f70478dbe4cd4fbdb3b423fab9ed7186",
+    "form": "muufe",
+    "ipa": "muːfe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "拭く"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "muu.fe",
+    "syllableStructure": "CVV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "muufet"
+      },
+      {
+        "label": "現在形",
+        "form": "muufe"
+      },
+      {
+        "label": "未来形",
+        "form": "muufec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "muufun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "muufer"
+      },
+      {
+        "label": "名詞形",
+        "form": "muufeef"
+      }
+    ]
+  },
+  {
+    "id": "w-1ff1e0bb1c6b43d8895eed7309653467",
+    "form": "tcaahe",
+    "ipa": "tkaːhe",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "守る"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "tcaa.he",
+    "sense": "害や侵入を防ぐという意味。",
+    "syllableStructure": "CCVV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "tcaahet"
+      },
+      {
+        "label": "現在形",
+        "form": "tcaahe"
+      },
+      {
+        "label": "未来形",
+        "form": "tcaahec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "tcaahun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "tcaaher"
+      },
+      {
+        "label": "名詞形",
+        "form": "tcaaheef"
+      }
+    ]
+  },
+  {
+    "id": "w-e292c1a045f3417f9ba8c37db0aea382",
+    "form": "itvee",
+    "ipa": "itveː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "助ける"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "it.vee",
+    "syllableStructure": "VC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "itveet"
+      },
+      {
+        "label": "現在形",
+        "form": "itvee"
+      },
+      {
+        "label": "未来形",
+        "form": "itveec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "itveun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "itveer"
+      },
+      {
+        "label": "名詞形",
+        "form": "itveeef"
+      }
+    ]
+  },
+  {
+    "id": "w-97956dbf3b1549deb9470866161e6dbe",
+    "form": "acre",
+    "ipa": "akle",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "教える",
+      "学ぶ"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ac.re",
+    "sense": "対格名詞を取らない時、自動詞的用法をする。",
+    "syllableStructure": "VC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "acret"
+      },
+      {
+        "label": "現在形",
+        "form": "acre"
+      },
+      {
+        "label": "未来形",
+        "form": "acrec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "acrun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "acrer"
+      },
+      {
+        "label": "名詞形",
+        "form": "acreef"
       }
     ]
   }

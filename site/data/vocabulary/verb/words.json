@@ -1995,7 +1995,7 @@
         "form": "pariif"
       }
     ],
-    "usageNote": "対格を取るときは他動詞的用法を、取らない時は自動詞的用法を取る。"
+    "usageNote": "対格を取る時は他動詞的用法になる。"
   },
   {
     "id": "w-7defd35caa53429a9d69187a54eeae01",
@@ -2049,7 +2049,7 @@
         "form": "cvuriif"
       }
     ],
-    "usageNote": "対格を取る時、他動詞的用法になる。"
+    "usageNote": "対格を取る時は他動詞的用法になる。"
   },
   {
     "id": "w-78c84a1a039f4e239f6f669e810aace1",
@@ -2102,7 +2102,7 @@
         "form": "ocriif"
       }
     ],
-    "usageNote": "対格を取る時、他動詞的用法になる。"
+    "usageNote": "対格を取る時は他動詞的用法になる。"
   },
   {
     "id": "w-a7d9098010a84e3ba32921424f755ac6",
@@ -4593,7 +4593,7 @@
       
     ],
     "syllableDivision": "dut.vei",
-    "usageNote": "対格を取る時、他動詞的用法になる。",
+    "usageNote": "対格を取る時は他動詞的用法になる。",
     "syllableStructure": "CVC.CVV",
     "tumInflections": [
       {
@@ -4742,7 +4742,7 @@
       
     ],
     "syllableDivision": "heu.fi",
-    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "usageNote": "対格を取る時は他動詞的用法になる。",
     "syllableStructure": "CVV.CV",
     "tumInflections": [
       {
@@ -4892,7 +4892,7 @@
       
     ],
     "syllableDivision": "eis.tui",
-    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "usageNote": "対格を取る時は他動詞的用法になる。",
     "syllableStructure": "VVC.CVV",
     "tumInflections": [
       {
@@ -5041,7 +5041,7 @@
       
     ],
     "syllableDivision": "stoi",
-    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "usageNote": "対格を取る時は他動詞的用法になる。",
     "syllableStructure": "CCVV",
     "tumInflections": [
       {
@@ -5092,7 +5092,7 @@
       
     ],
     "syllableDivision": "ter.moi",
-    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "usageNote": "対格を取る時は他動詞的用法になる。",
     "syllableStructure": "CVC.CVV",
     "tumInflections": [
       {

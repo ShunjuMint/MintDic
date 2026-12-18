@@ -5739,5 +5739,28 @@
     ],
     "syllableDivision": "fu.cam",
     "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-58997cb344e148bd877a6cbb7e72e341",
+    "form": "cajat",
+    "ipa": "kajat",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "りんご"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ca.jat",
+    "syllableStructure": "CV.CVC"
   }
 ]

@@ -5653,5 +5653,75 @@
     ],
     "syllableDivision": "cram",
     "syllableStructure": "CCVC"
+  },
+  {
+    "id": "w-6d2811ff0a484ec5a70e046d4c511026",
+    "form": "hacrum",
+    "ipa": "haklum",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "記憶"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "hac.rum",
+    "syllableStructure": "CVC.CVC"
+  },
+  {
+    "id": "w-eebc7aeabf4e4290a07b599f50e58617",
+    "form": "tafuc",
+    "ipa": "tafuk",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "息"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ta.fuc",
+    "syllableStructure": "CV.CVC"
+  },
+  {
+    "id": "w-57d47cfbccd64fc7ba37ded7efaa582e",
+    "form": "fucam",
+    "ipa": "fukam",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "仕事",
+      "課題"
+    ],
+    "tags": [
+      
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "fu.cam",
+    "syllableStructure": "CV.CVC"
   }
 ]

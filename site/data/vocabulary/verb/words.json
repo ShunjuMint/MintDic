@@ -1995,7 +1995,7 @@
         "form": "pariif"
       }
     ],
-    "usageNote": "対格名詞を取るときは他動詞的用法を、取らない時は自動詞的用法を取る。"
+    "usageNote": "対格を取るときは他動詞的用法を、取らない時は自動詞的用法を取る。"
   },
   {
     "id": "w-7defd35caa53429a9d69187a54eeae01",
@@ -3479,6 +3479,1645 @@
       {
         "label": "名詞形",
         "form": "acreef"
+      }
+    ]
+  },
+  {
+    "id": "w-35ebcfd2d5584776aa2ed6afa221c250",
+    "form": "hecree",
+    "ipa": "hekleː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "覚える"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "hec.ree",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "hecreet"
+      },
+      {
+        "label": "現在形",
+        "form": "hecree"
+      },
+      {
+        "label": "未来形",
+        "form": "hecreec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "hecreun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "hecreer"
+      },
+      {
+        "label": "名詞形",
+        "form": "hecreeef"
+      }
+    ]
+  },
+  {
+    "id": "w-306a3dddcb7443de92b3584956369807",
+    "form": "neusee",
+    "ipa": "neuseː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "忘れる",
+      "忘却する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "neu.see",
+    "syllableStructure": "CVV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "neuseet"
+      },
+      {
+        "label": "現在形",
+        "form": "neusee"
+      },
+      {
+        "label": "未来形",
+        "form": "neuseec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "neuseun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "neuseer"
+      },
+      {
+        "label": "名詞形",
+        "form": "neuseeef"
+      }
+    ]
+  },
+  {
+    "id": "w-c10fefd990ca4c33ab68bc21be8dc9f8",
+    "form": "stote",
+    "ipa": "stote",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "理解する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "sto.te",
+    "syllableStructure": "CCV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "stotet"
+      },
+      {
+        "label": "現在形",
+        "form": "stote"
+      },
+      {
+        "label": "未来形",
+        "form": "stotec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "stotun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "stoter"
+      },
+      {
+        "label": "名詞形",
+        "form": "stoteef"
+      }
+    ]
+  },
+  {
+    "id": "w-19e3e25d48774a3292032423e76859ed",
+    "form": "femme",
+    "ipa": "femme",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "信じる",
+      "信仰する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "fem.me",
+    "syllableStructure": "CVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "femmet"
+      },
+      {
+        "label": "現在形",
+        "form": "femme"
+      },
+      {
+        "label": "未来形",
+        "form": "femmec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "femmun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "femmer"
+      },
+      {
+        "label": "名詞形",
+        "form": "femmeef"
+      }
+    ]
+  },
+  {
+    "id": "w-521df1d737b242a6a3e3a08dc8520b90",
+    "form": "japsee",
+    "ipa": "japseː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "疑う"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "jap.see",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "japseet"
+      },
+      {
+        "label": "現在形",
+        "form": "japsee"
+      },
+      {
+        "label": "未来形",
+        "form": "japseec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "japseun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "japseer"
+      },
+      {
+        "label": "名詞形",
+        "form": "japseeef"
+      }
+    ]
+  },
+  {
+    "id": "w-e1c68910a6624605a886fc644c1ba776",
+    "form": "votvee",
+    "ipa": "votveː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "待つ",
+      "待機する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "vot.vee",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "votveet"
+      },
+      {
+        "label": "現在形",
+        "form": "votvee"
+      },
+      {
+        "label": "未来形",
+        "form": "votveec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "votveun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "votveer"
+      },
+      {
+        "label": "名詞形",
+        "form": "votveeef"
+      }
+    ]
+  },
+  {
+    "id": "w-32e6609208c84fcfa920a60519652bb5",
+    "form": "futve",
+    "ipa": "futve",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "読む"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "fut.ve",
+    "syllableStructure": "CVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "futvet"
+      },
+      {
+        "label": "現在形",
+        "form": "futve"
+      },
+      {
+        "label": "未来形",
+        "form": "futvec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "futvun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "futver"
+      },
+      {
+        "label": "名詞形",
+        "form": "futveef"
+      }
+    ]
+  },
+  {
+    "id": "w-3cbd29b6a3e744b19ab309914305bfdc",
+    "form": "fenee",
+    "ipa": "feneː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "書く"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "fe.nee",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "feneet"
+      },
+      {
+        "label": "現在形",
+        "form": "fenee"
+      },
+      {
+        "label": "未来形",
+        "form": "feneec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "feneun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "feneer"
+      },
+      {
+        "label": "名詞形",
+        "form": "feneeef"
+      }
+    ]
+  },
+  {
+    "id": "w-4629c2cfb00749fdb63572382ad4af14",
+    "form": "juttee",
+    "ipa": "jutteː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "買う",
+      "購入する"
+    ],
+    "tags": [
+      "第一動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "jut.tee",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "jutteet"
+      },
+      {
+        "label": "現在形",
+        "form": "juttee"
+      },
+      {
+        "label": "未来形",
+        "form": "jutteec"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "jutteun"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "jutteer"
+      },
+      {
+        "label": "名詞形",
+        "form": "jutteeef"
+      }
+    ]
+  },
+  {
+    "id": "w-58cd313dc10c4e8e9991ba95882dea1e",
+    "form": "ocrefai",
+    "ipa": "oklefai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "生まれる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "oc.re.fai",
+    "syllableStructure": "VC.CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "ocrefait"
+      },
+      {
+        "label": "現在形",
+        "form": "ocrefai"
+      },
+      {
+        "label": "未来形",
+        "form": "ocrefaic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "ocrefaan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "ocrefair"
+      },
+      {
+        "label": "名詞形",
+        "form": "ocrefaiif"
+      }
+    ]
+  },
+  {
+    "id": "w-bd728e57fb154e208dc89fb8a262be9e",
+    "form": "acri",
+    "ipa": "akli",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "成長する",
+      "老いる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "a.cri",
+    "syllableStructure": "V.CCV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "acrit"
+      },
+      {
+        "label": "現在形",
+        "form": "acri"
+      },
+      {
+        "label": "未来形",
+        "form": "acric"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "acran"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "acrir"
+      },
+      {
+        "label": "名詞形",
+        "form": "acriif"
+      }
+    ],
+    "sense": "Tumでは、生き物は老いに向かって進んでいくという観がある。"
+  },
+  {
+    "id": "w-6634ce9817d144efb725061b3c29e97b",
+    "form": "mtafei",
+    "ipa": "mtafei",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "呼吸する",
+      "息をする"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "mta.fei",
+    "syllableStructure": "CCV.CVC",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "mtafeit"
+      },
+      {
+        "label": "現在形",
+        "form": "mtafei"
+      },
+      {
+        "label": "未来形",
+        "form": "mtafeic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "mtafean"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "mtafeir"
+      },
+      {
+        "label": "名詞形",
+        "form": "mtafeiif"
+      }
+    ]
+  },
+  {
+    "id": "w-d34eef452fc6446e95eab93bad27b113",
+    "form": "hemai",
+    "ipa": "hemai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "笑う"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "he.mai",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "hemait"
+      },
+      {
+        "label": "現在形",
+        "form": "hemai"
+      },
+      {
+        "label": "未来形",
+        "form": "hemaic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "hemaan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "hemair"
+      },
+      {
+        "label": "名詞形",
+        "form": "hemaiif"
+      }
+    ]
+  },
+  {
+    "id": "w-144f60d209e54c8d84766ec08e5c01a8",
+    "form": "nucai",
+    "ipa": "nukai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "泣く"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "nu.cai",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "nucait"
+      },
+      {
+        "label": "現在形",
+        "form": "nucai"
+      },
+      {
+        "label": "未来形",
+        "form": "nucaic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "nucaan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "nucair"
+      },
+      {
+        "label": "名詞形",
+        "form": "nucaiif"
+      }
+    ]
+  },
+  {
+    "id": "w-a2f820e203f441e4961e73fda168795e",
+    "form": "casoi",
+    "ipa": "kasoi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "怒る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ca.soi",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "casoit"
+      },
+      {
+        "label": "現在形",
+        "form": "casoi"
+      },
+      {
+        "label": "未来形",
+        "form": "casoic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "casoan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "casoir"
+      },
+      {
+        "label": "名詞形",
+        "form": "casoiif"
+      }
+    ]
+  },
+  {
+    "id": "w-6e06bd01b70d437f866ee6eaac4d3acd",
+    "form": "uurcoi",
+    "ipa": "uːlkoi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "驚く"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "uur.coi",
+    "syllableStructure": "VVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "uurcoit"
+      },
+      {
+        "label": "現在形",
+        "form": "uurcoi"
+      },
+      {
+        "label": "未来形",
+        "form": "uurcoic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "uurcoan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "uurcoir"
+      },
+      {
+        "label": "名詞形",
+        "form": "uurcoiif"
+      }
+    ]
+  },
+  {
+    "id": "w-05b6507f38d04a9fa83568162cfc9d35",
+    "form": "hoiccei",
+    "ipa": "hoikkei",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "喜ぶ"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "hoic.cei",
+    "syllableStructure": "CVVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "hoicceit"
+      },
+      {
+        "label": "現在形",
+        "form": "hoiccei"
+      },
+      {
+        "label": "未来形",
+        "form": "hoicceic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "hoiccean"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "hoicceir"
+      },
+      {
+        "label": "名詞形",
+        "form": "hoicceiif"
+      }
+    ]
+  },
+  {
+    "id": "w-5628cb00e75a4b6da48c1699fda518a8",
+    "form": "diumai",
+    "ipa": "diumai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "疲れる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "diu.mai",
+    "syllableStructure": "CVV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "diumait"
+      },
+      {
+        "label": "現在形",
+        "form": "diumai"
+      },
+      {
+        "label": "未来形",
+        "form": "diumaic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "diumaan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "diumair"
+      },
+      {
+        "label": "名詞形",
+        "form": "diumaiif"
+      }
+    ]
+  },
+  {
+    "id": "w-85b19e2dac2546a5ab0d85729a95cb03",
+    "form": "imtui",
+    "ipa": "imtui",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "休む",
+      "休憩する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "im.tui",
+    "syllableStructure": "VC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "imtuit"
+      },
+      {
+        "label": "現在形",
+        "form": "imtui"
+      },
+      {
+        "label": "未来形",
+        "form": "imtuic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "imtuan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "imtuir"
+      },
+      {
+        "label": "名詞形",
+        "form": "imtuiif"
+      }
+    ]
+  },
+  {
+    "id": "w-b3b92753a1c9468b8aea20d088346d14",
+    "form": "furcai",
+    "ipa": "fulkai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "働く",
+      "仕事をする"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "fur.cai",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "furcait"
+      },
+      {
+        "label": "現在形",
+        "form": "furcai"
+      },
+      {
+        "label": "未来形",
+        "form": "furcaic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "furcaan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "furcair"
+      },
+      {
+        "label": "名詞形",
+        "form": "furcaiif"
+      }
+    ]
+  },
+  {
+    "id": "w-2a3f6e4f63fe449a9a79c88b511f9d61",
+    "form": "nepsoi",
+    "ipa": "nepsoi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "遊ぶ"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "nep.soi",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "nepsoit"
+      },
+      {
+        "label": "現在形",
+        "form": "nepsoi"
+      },
+      {
+        "label": "未来形",
+        "form": "nepsoic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "nepsoan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "nepsoir"
+      },
+      {
+        "label": "名詞形",
+        "form": "nepsoiif"
+      }
+    ]
+  },
+  {
+    "id": "w-f7112ee249564d23ad33498fa1c6d12d",
+    "form": "msei",
+    "ipa": "msei",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "逃げる",
+      "逃避する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "msei",
+    "syllableStructure": "CCVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "mseit"
+      },
+      {
+        "label": "現在形",
+        "form": "msei"
+      },
+      {
+        "label": "未来形",
+        "form": "mseic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "msean"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "mseir"
+      },
+      {
+        "label": "名詞形",
+        "form": "mseiif"
+      }
+    ]
+  },
+  {
+    "id": "w-3e8b7567b3d1452798788a45eacecd2b",
+    "form": "dutvei",
+    "ipa": "dutvei",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "止まる",
+      "停止する",
+      "止める"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "dut.vei",
+    "usageNote": "対格を取る時、他動詞的用法になる。",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "dutveit"
+      },
+      {
+        "label": "現在形",
+        "form": "dutvei"
+      },
+      {
+        "label": "未来形",
+        "form": "dutveic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "dutvean"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "dutveir"
+      },
+      {
+        "label": "名詞形",
+        "form": "dutveiif"
+      }
+    ]
+  },
+  {
+    "id": "w-8f49b7f8f8694c099c0ad9b141e7dcb9",
+    "form": "saacti",
+    "ipa": "saːkti",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "戻る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "saac.ti",
+    "syllableStructure": "CVVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "saactit"
+      },
+      {
+        "label": "現在形",
+        "form": "saacti"
+      },
+      {
+        "label": "未来形",
+        "form": "saactic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "saactan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "saactir"
+      },
+      {
+        "label": "名詞形",
+        "form": "saactiif"
+      }
+    ]
+  },
+  {
+    "id": "w-c7eba1089ae2450a96d77216ee105669",
+    "form": "mafui",
+    "ipa": "mafui",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "下る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ma.fui",
+    "syllableStructure": "CV.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "mafuit"
+      },
+      {
+        "label": "現在形",
+        "form": "mafui"
+      },
+      {
+        "label": "未来形",
+        "form": "mafuic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "mafuan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "mafuir"
+      },
+      {
+        "label": "名詞形",
+        "form": "mafuiif"
+      }
+    ]
+  },
+  {
+    "id": "w-a8de12f8cdc5451abe877346f4029dae",
+    "form": "heufi",
+    "ipa": "heufi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "集まる",
+      "集める"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "heu.fi",
+    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "syllableStructure": "CVV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "heufit"
+      },
+      {
+        "label": "現在形",
+        "form": "heufi"
+      },
+      {
+        "label": "未来形",
+        "form": "heufic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "heufan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "heufir"
+      },
+      {
+        "label": "名詞形",
+        "form": "heufiif"
+      }
+    ]
+  },
+  {
+    "id": "w-2fd04b062396400ea5836362eda739e7",
+    "form": "dicni",
+    "ipa": "dikni",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "散らばる"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "dic.ni",
+    "syllableStructure": "CVC.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "dicnit"
+      },
+      {
+        "label": "現在形",
+        "form": "dicni"
+      },
+      {
+        "label": "未来形",
+        "form": "dicnic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "dicnan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "dicnir"
+      },
+      {
+        "label": "名詞形",
+        "form": "dicniif"
+      }
+    ]
+  },
+  {
+    "id": "w-6872ab85a2db47e1a8896fdb79b09207",
+    "form": "jervai",
+    "ipa": "jelvai",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "変わる",
+      "変化する"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "jer.vai",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "jervait"
+      },
+      {
+        "label": "現在形",
+        "form": "jervai"
+      },
+      {
+        "label": "未来形",
+        "form": "jervaic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "jervaan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "jervair"
+      },
+      {
+        "label": "名詞形",
+        "form": "jervaiif"
+      }
+    ]
+  },
+  {
+    "id": "w-46b1899d28554f6caea9667816183e1f",
+    "form": "eistui",
+    "ipa": "eistui",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "壊れる",
+      "壊す"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "eis.tui",
+    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "syllableStructure": "VVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "eistuit"
+      },
+      {
+        "label": "現在形",
+        "form": "eistui"
+      },
+      {
+        "label": "未来形",
+        "form": "eistuic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "eistuan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "eistuir"
+      },
+      {
+        "label": "名詞形",
+        "form": "eistuiif"
+      }
+    ]
+  },
+  {
+    "id": "w-124109d3ccdd443aab5a5d23dd358f19",
+    "form": "spestii",
+    "ipa": "spestiː",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "凍る"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "spes.tii",
+    "syllableStructure": "CCVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "spestiit"
+      },
+      {
+        "label": "現在形",
+        "form": "spestii"
+      },
+      {
+        "label": "未来形",
+        "form": "spestiic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "spestian"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "spestiir"
+      },
+      {
+        "label": "名詞形",
+        "form": "spestiiif"
+      }
+    ]
+  },
+  {
+    "id": "w-b6d5dc8f12664754a0ce624d490ee01d",
+    "form": "rvami",
+    "ipa": "lvami",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "溶ける"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "rva.mi",
+    "syllableStructure": "CCV.CV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "rvamit"
+      },
+      {
+        "label": "現在形",
+        "form": "rvami"
+      },
+      {
+        "label": "未来形",
+        "form": "rvamic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "rvaman"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "rvamir"
+      },
+      {
+        "label": "名詞形",
+        "form": "rvamiif"
+      }
+    ]
+  },
+  {
+    "id": "w-41fd8281228a4bc7a31a7917d4672e0a",
+    "form": "stoi",
+    "ipa": "stoi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "流れる",
+      "流す"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "stoi",
+    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "syllableStructure": "CCVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "stoit"
+      },
+      {
+        "label": "現在形",
+        "form": "stoi"
+      },
+      {
+        "label": "未来形",
+        "form": "stoic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "stoan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "stoir"
+      },
+      {
+        "label": "名詞形",
+        "form": "stoiif"
+      }
+    ]
+  },
+  {
+    "id": "w-4d9067aee84f47129b4c84e098c22872",
+    "form": "termoi",
+    "ipa": "telmoi",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "消える",
+      "消す"
+    ],
+    "tags": [
+      "第二動詞"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-18",
+    "examples": [
+      
+    ],
+    "syllableDivision": "ter.moi",
+    "usageNote": "対格を取るとき、他動詞的用法になる。",
+    "syllableStructure": "CVC.CVV",
+    "tumInflections": [
+      {
+        "label": "過去形",
+        "form": "termoit"
+      },
+      {
+        "label": "現在形",
+        "form": "termoi"
+      },
+      {
+        "label": "未来形",
+        "form": "termoic"
+      },
+      {
+        "label": "受動分詞形",
+        "form": "termoan"
+      },
+      {
+        "label": "能動分詞形",
+        "form": "termoir"
+      },
+      {
+        "label": "名詞形",
+        "form": "termoiif"
       }
     ]
   }

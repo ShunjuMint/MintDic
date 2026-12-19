@@ -13,13 +13,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;600;700&amp;display=swap">
-    <link rel="stylesheet" href="./assets/style.css?v=cbfdd7f509bd">
-    <script type="module" src="./assets/app.js"></script>
+    <link rel="stylesheet" href="./assets/style.css?v=d66a1c5e9f05">
+    <script type="module" src="./assets/app.js?v=night4"></script>
+    <link rel="stylesheet" href="./assets/night.css?v=4">
 </head>
 
 <body>
     <a class="skip" href="#results-title">検索結果へ</a>
-    <header class="header"><a class="brand" href="./"><span id="site-name">Tum辞書</span></a>
+    <header class="header">
+        <div class="brand-group">
+            <button id="night-entry" aria-label="星の間へ" aria-haspopup="dialog" hidden>✦</button>
+            <a class="brand" href="./"><span id="site-name">Tum辞書</span></a>
+        </div>
         <nav aria-label="メイン"><a class="site-switch" href="https://shunjumint.github.io/MintGrammarBook/"><span>文法書</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button id="about-button" class="text-button">この辞書について
                 ↗</button></nav>
     </header>
@@ -79,6 +84,13 @@
     </main>
     <footer id="site-footer"><a id="repo-link" hidden target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     <a href="./contents.html">単語索引</a></footer>
+    <dialog id="night" aria-label="星の間">
+        <div class="night-controls">
+            <button id="leave-night" aria-label="辞書に戻る" autofocus>←</button>
+            <button id="pause-night" aria-label="一時停止">Ⅱ</button>
+        </div>
+        <div id="stream"></div>
+    </dialog>
     <dialog id="word-dialog" aria-labelledby="word-title">
         <div class="dialog-top"><span class="eyebrow">単語の詳細</span><button id="close-word" class="icon-button"
                 aria-label="単語の詳細を閉じる">×</button></div>

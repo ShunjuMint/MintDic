@@ -1,3 +1,4 @@
+import {setupNight} from './night.js?v=4';
 import {loadLanguageFont} from './language-font.js';
 void loadLanguageFont();
 import {classColors} from './appearance.js';
@@ -49,7 +50,7 @@ function setCanonical(path) {
 function syncURL(){const query=stateQuery(state);history.replaceState(null,'',location.pathname+(query?'?'+query:'')+location.hash);}
 function change(values){Object.assign(state,values,{page:1});render();syncURL();}
 function toggleTag(tag){change({tags:state.tags.includes(tag)?state.tags.filter(t=>t!==tag):[...state.tags,tag]});}
-function tagChip(tag){return button('# '+tag,'tag-chip',()=>{if($('word-dialog').open)closeWord();toggleTag(tag);});}
+function tagChip(tag){return button('# '+tag,'tag-chip',()=>{if($('word-dialog').open)closeWord();if($('night').open)$('night').close();toggleTag(tag);});}
 function appendBatch(manual=false){
   observer?.unobserve(more);
   if(shown>=results.length){more.hidden=true;return;}
@@ -141,5 +142,6 @@ try{
   const positions=new Set(classes.map(c=>c.name));if(state.pos)positions.add(state.pos);
   for(const pos of [...positions].sort((a,b)=>a.localeCompare(b,'ja'))){const o=el('option',pos);o.value=pos;applyPosColor(o,pos);$('pos').append(o);}
   if(config.repositoryUrl){const url=new URL(config.repositoryUrl);if(url.protocol==='https:'&&url.hostname==='github.com'){$('repo-link').href=url.href;$('repo-link').hidden=false;$('site-footer').hidden=false;}}
+  if(words.length) setupNight(words, openWord);
   ready=true;controls();render();if(state.word)openWord(state.word,false);syncURL();
 }catch(error){$('about-text').textContent='説明を読み込めませんでした。ページを再読み込みしてください。';console.error(error);$('result-count').textContent='読み込みエラー';$('message').hidden=false;$('message').textContent='辞書を読み込めませんでした。\nページを再読み込みしてください。ファイルを直接開いている場合は、READMEのプレビュー手順をご確認ください。';}

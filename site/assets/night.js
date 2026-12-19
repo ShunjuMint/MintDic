@@ -26,7 +26,7 @@ export function setupNight(words, openWord) {
     button.textContent = word.form;
     button.dataset.id = word.id;
     button.setAttribute('aria-label', word.form + '、' + word.meanings.join('、'));
-    button.style.marginInline = (14 + Math.random() * 36) + 'px';
+    button.style.marginInline = Math.round(14 + Math.random() * 36) + 'px';
   }
 
   function layout() {
@@ -43,7 +43,7 @@ export function setupNight(words, openWord) {
       const depth = [.42, .74, .54, .86, .48, .65, .38][i % 7];
       row.className = 'night-row';
       row.style.height = height + 'px';
-      row.style.fontSize = height * depth + 'px';
+      row.style.fontSize = height * depth * 1.2 + 'px';
       row.style.setProperty('--light', .18 + depth * .85);
       stream.append(row);
       // Keep spare words beyond both edges so wrapping never leaves a gap.
@@ -64,7 +64,9 @@ export function setupNight(words, openWord) {
   }
 
   function firstWidth(row) {
-    return row.children[1].offsetLeft - row.firstElementChild.offsetLeft;
+    // Only the recycled word and its own two margins move the remaining words.
+    const first = row.firstElementChild;
+    return first.getBoundingClientRect().width + 2 * parseFloat(first.style.marginInline);
   }
 
   function position(lane) {
@@ -72,7 +74,7 @@ export function setupNight(words, openWord) {
   }
 
   function animate(time) {
-    const seconds = Math.min((time - lastTime) / 1000, .05);
+    const seconds = Math.max(0, Math.min((time - lastTime) / 1000, .05));
     lastTime = time;
     if (!paused && !detail.open && !keyboardFocus) {
       for (const lane of lanes) {

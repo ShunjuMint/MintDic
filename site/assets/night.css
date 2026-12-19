@@ -45,23 +45,22 @@ html:has(#night[open]) { overflow: hidden; }
 .night-row button {
   flex: none;
   font: inherit;
-  line-height: 1.1;
-  padding: .08em;
+  line-height: 1;
+  padding: 0 .08em;
   white-space: nowrap;
-  color: #beffe1;
+  color: #baffc4;
   opacity: var(--light);
-  text-shadow: 0 0 .16em #86ffc279, 0 0 .55em #31dc9859;
+  text-shadow: 0 0 .16em #8aff9d79, 0 0 .55em #39dd6159;
   transition: color .15s, opacity .15s, text-shadow .15s;
 }
 .language-font-ready .night-row button {
   font-family: var(--font-family-Tum);
   font-feature-settings: "liga", "clig", "calt";
 }
-.night-row:nth-child(3n) button { color: #b9eaff; text-shadow: 0 0 .34em #69c6ff99; }
 .night-row button:is(:hover,:focus-visible) {
-  color: white;
+  color: #edfff0;
   opacity: 1;
-  text-shadow: 0 0 .15em white, 0 0 .48em #74ffd6, 0 0 .8em #43ffa9;
+  text-shadow: 0 0 .15em white, 0 0 .48em #88ff9d, 0 0 .8em #50ff74;
 }
 #night[open] + #word-dialog {
   --white: #0b1715;

@@ -34,7 +34,7 @@ export function setupNight(words, openWord) {
     keyboardFocus = false;
     stream.replaceChildren();
     const width = stream.clientWidth;
-    const count = Math.max(3, Math.round(stream.clientHeight / (width < 600 ? 50 : 65)));
+    const count = Math.max(2, Math.round(stream.clientHeight / (width < 600 ? 100 : 130)));
     const height = stream.clientHeight / count;
     lanes = [];
     for (let i = 0; i < count; i++) {

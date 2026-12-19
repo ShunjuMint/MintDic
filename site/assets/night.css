@@ -48,19 +48,24 @@ html:has(#night[open]) { overflow: hidden; }
   line-height: 1;
   padding: 0 .08em;
   white-space: nowrap;
-  color: #baffc4;
+  color: #fafbff;
   opacity: var(--light);
-  text-shadow: 0 0 .16em #8aff9d79, 0 0 .55em #39dd6159;
+  text-shadow: 0 0 .16em #ffffff70, 0 0 .55em #b9ceff4d;
   transition: color .15s, opacity .15s, text-shadow .15s;
+}
+.night-row button.cool { color: #e1edff; }
+.night-row button.warm {
+  color: #fff5df;
+  text-shadow: 0 0 .16em #fff9ed70, 0 0 .55em #ffe0a94d;
 }
 .language-font-ready .night-row button {
   font-family: var(--font-family-Tum);
   font-feature-settings: "liga", "clig", "calt";
 }
 .night-row button:is(:hover,:focus-visible) {
-  color: #edfff0;
+  color: white;
   opacity: 1;
-  text-shadow: 0 0 .15em white, 0 0 .48em #88ff9d, 0 0 .8em #50ff74;
+  text-shadow: 0 0 .15em white, 0 0 .48em #e8efff, 0 0 .8em #a9c5ff;
 }
 #night[open] + #word-dialog {
   --white: #0b1715;

@@ -23,6 +23,8 @@ export function setupNight(words, openWord) {
 
   function fill(button) {
     const word = nextWord();
+    const tint = Math.random();
+    button.className = tint < .15 ? 'warm' : tint < .35 ? 'cool' : '';
     button.textContent = word.form;
     button.dataset.id = word.id;
     button.setAttribute('aria-label', word.form + '、' + word.meanings.join('、'));
@@ -53,7 +55,7 @@ export function setupNight(words, openWord) {
         fill(button);
         row.append(button);
       }
-      const speed = 28 + depth * 65 + Math.random() * 30;
+      const speed = (28 + depth * 65 + Math.random() * 30) * .75;
       lanes.push({row, direction, speed, offset: Math.random() * 100});
     }
     for (const lane of lanes) {

@@ -1,4 +1,4 @@
-import {setupNight} from './night.js?v=3';
+import {setupNight} from './night.js?v=4';
 import {loadLanguageFont} from './language-font.js';
 void loadLanguageFont();
 import {classColors} from './appearance.js';

@@ -1,5 +1,5 @@
 .brand-group { display: flex; align-items: center; gap: .4rem; }
-#night-entry { color: var(--green); font-size: 1.15rem; width: 34px; height: 36px; }
+#night-entry { touch-action: manipulation; user-select: none; -webkit-touch-callout: none; color: var(--green); font-size: 1.15rem; width: 34px; height: 36px; }
 #night-entry:hover { text-shadow: 0 0 9px #629460; }
 html:has(#night[open]) { overflow: hidden; }
 #night {
@@ -67,7 +67,10 @@ html:has(#night[open]) { overflow: hidden; }
   opacity: 1;
   text-shadow: 0 0 .15em white, 0 0 .48em #e8efff, 0 0 .8em #a9c5ff;
 }
-#night[open] + #word-dialog {
+html.dark, #night[open] + #word-dialog {
+  color-scheme: dark;
+  --accent: #2b5145;
+  --border-accent: #477864;
   --white: #0b1715;
   --paper: #06100e;
   --soft: #132c26;
@@ -77,17 +80,27 @@ html:has(#night[open]) { overflow: hidden; }
   --line: #305449;
   --hover: #214237;
   color: var(--ink);
+}
+html.dark { background: var(--paper); }
+html.dark .search-box kbd { color: var(--muted); }
+html.dark .tag-filter:hover { background: var(--hover); }
+html.dark .word-number { color: var(--muted); }
+html.dark .example { border-color: var(--border-accent); }
+html.dark .reference { color: var(--ink); }
+html.dark .reference a { color: var(--green); }
+html.dark .reference h2 { border-color: var(--line); }
+html.dark dialog:not(#night), #night[open] + #word-dialog {
   box-shadow: 0 0 65px #43ffbc1a;
 }
-#night[open] + #word-dialog::backdrop { background: #000a; backdrop-filter: blur(5px); }
-#night[open] + #word-dialog #word-title {
+html.dark dialog:not(#night)::backdrop, #night[open] + #word-dialog::backdrop { background: #000a; backdrop-filter: blur(5px); }
+:is(html.dark #word-dialog, #night[open] + #word-dialog) #word-title {
   background: transparent;
   padding-inline: 0;
   padding-bottom: .1em;
   color: #d5ffef;
   text-shadow: 0 0 .32em #61ffbd75;
 }
-#night[open] + #word-dialog #word-title .romanization { color: var(--green); }
+:is(html.dark #word-dialog, #night[open] + #word-dialog) #word-title .romanization { color: var(--green); }
 @media (prefers-reduced-motion: no-preference) {
   #stream { animation: night-appear .55s ease-out; }
   #night[open] + #word-dialog[open] { animation: night-appear .28s ease-out; }

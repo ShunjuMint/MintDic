@@ -29,31 +29,10 @@
   document.addEventListener('DOMContentLoaded', () => {
     const star = document.getElementById('night-entry');
     if (!star) return;
-    let timer;
-    let held = false;
-    function cancel() {
-      clearTimeout(timer);
-    }
-    star.addEventListener('pointerdown', event => {
-      if (!event.isPrimary || event.button !== 0) return;
-      cancel();
-      held = false;
-      timer = setTimeout(() => {
-        held = true;
-        toggle();
-      }, 650);
-    });
-    for (const type of ['pointerup', 'pointercancel', 'pointerleave', 'blur']) {
-      star.addEventListener(type, cancel);
-    }
-    window.addEventListener('blur', cancel);
-    star.addEventListener('contextmenu', event => event.preventDefault());
     star.addEventListener('click', event => {
-      if (event.shiftKey || (held && event.detail > 0)) {
-        event.stopImmediatePropagation();
-        if (!held || event.detail === 0) toggle();
-      }
-      held = false;
+      if (!event.shiftKey || event.detail === 0) return;
+      event.stopImmediatePropagation();
+      toggle();
     }, true);
   });
 })();

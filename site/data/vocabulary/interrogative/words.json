@@ -15,9 +15,13 @@
       "代名疑問詞",
       "疑問"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-04",
-    "examples": [],
+    "examples": [
+      
+    ],
     "sense": "話者にとってわからないものを指す。",
     "usageNote": "格変化によって意味合いが変化することで、疑問文で用いられる。"
   },
@@ -36,10 +40,66 @@
       "指示",
       "疑問"
     ],
-    "related": [],
+    "related": [
+      
+    ],
     "updated": "2026-12-08",
-    "examples": [],
+    "examples": [
+      
+    ],
     "syllableDivision": "mius",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-2599591acdb64555bda59dd0d15cac42",
+    "form": "cain",
+    "ipa": "kain",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "どんな"
+    ],
+    "tags": [
+      "修飾疑問詞",
+      "疑問"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-19",
+    "examples": [
+      
+    ],
+    "syllableDivision": "cain",
+    "syllableStructure": "CVVC"
+  },
+  {
+    "id": "w-859c428dfb834254815b6d563c22aad3",
+    "form": "vais",
+    "ipa": "vais",
+    "etymology": "",
+    "notes": "",
+    "ipaManual": false,
+    "meanings": [
+      "いくつ",
+      "どれほど",
+      "どれくらい"
+    ],
+    "tags": [
+      "修飾疑問詞",
+      "数量",
+      "程度",
+      "疑問"
+    ],
+    "related": [
+      
+    ],
+    "updated": "2026-12-20",
+    "examples": [
+      
+    ],
+    "syllableDivision": "vais",
     "syllableStructure": "CVVC"
   }
 ]

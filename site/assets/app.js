@@ -2,7 +2,7 @@ import {setupNight} from './night.js?v=4';
 import {loadLanguageFont} from './language-font.js';
 void loadLanguageFont();
 import {classColors} from './appearance.js';
-import {prepareWords,searchWords,readState,stateQuery,normalize} from './core.js?v=search2';
+import {prepareWords,searchWords,readState,stateQuery,normalize,tagCounts} from './core.js?v=search2';
 const $=id=>document.getElementById(id);
 const el=(tag,text,className)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n;};
 const button=(text,className,action)=>{const n=el('button',text,className);n.type='button';n.addEventListener('click',action);return n;};
@@ -90,10 +90,23 @@ function render(){
     ...state.pos.map(p=>button(p+' ×','active-filter',()=>togglePos(p))),
     ...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
   for(const b of $('pos').children)b.setAttribute('aria-pressed',String(state.pos.includes(b.value)));
-  document.querySelectorAll('.tag-filter').forEach(b=>b.setAttribute('aria-pressed',String(state.tags.includes(b.dataset.tag))));
+  $('clear-filters').disabled=!count;
+  $('show-results').textContent=results.length ? results.length.toLocaleString()+'語を見る' : '該当なし・閉じる';
+  const counts=tagCounts(words,state,results);
+  for(const b of $('tag-list').children){
+    const tag=b.dataset.tag;
+    const selected=state.tags.includes(tag);
+    const hits=counts.get(tag)??0;
+    b.setAttribute('aria-pressed',String(selected));
+    b.disabled=!selected && !hits;
+    b.lastElementChild.textContent=hits.toLocaleString();
+  }
 
   $('message').hidden=results.length>0;
-  if(!results.length)$('message').textContent=words.length?'一致する単語はありません。':'まだ単語が登録されていません。';
+  if(!results.length){
+    $('message').textContent=words.length?'一致する単語はありません。':'まだ単語が登録されていません。';
+    if(count)$('message').append(button('絞り込みを解除','outline',clearFilters));
+  }
 }
 function controls(){
   $('query').value=state.q;$('sort').value=state.sort;
@@ -137,10 +150,15 @@ $('about-button').onclick=()=>$('about-dialog').showModal();$('close-about').onc
 $('query').addEventListener('input',()=>{if(ready)change({q:$('query').value});});
 $('sort').onchange=()=>change({sort:$('sort').value});
 const filterToggle=$('filter-toggle');
-filterToggle.onclick=()=>{
-  const expanded=filterToggle.getAttribute('aria-expanded')!=='true';
+function setFiltersExpanded(expanded){
   filterToggle.setAttribute('aria-expanded',String(expanded));
   $('filter-panel').classList.toggle('expanded',expanded);
+}
+filterToggle.onclick=()=>setFiltersExpanded(filterToggle.getAttribute('aria-expanded')!=='true');
+$('show-results').onclick=()=>{
+  setFiltersExpanded(false);
+  $('results-title').focus({preventScroll:true});
+  filterToggle.scrollIntoView({block:'start'});
 };
 const views=document.querySelectorAll('[data-view]');
 function setView(view){
@@ -153,8 +171,39 @@ for(const b of views)b.onclick=()=>{
   try{localStorage.setItem('mintdic-view',b.dataset.view);}catch{}
 };
 for(const n of document.querySelectorAll('[name=mode]'))n.onchange=()=>change({mode:n.value});
-$('reset').onclick=()=>{state=readState('');controls();$('tag-query').value='';filterTags();render();syncURL();};
-function filterTags(){const q=normalize($('tag-query').value);let visible=0;document.querySelectorAll('.tag-filter').forEach(b=>{b.hidden=!normalize(b.dataset.tag).includes(q);if(!b.hidden)visible++;});$('tag-empty').hidden=visible>0;}
+function clearFilters(){
+  $('tag-query').value='';
+  filterTags();
+  change({pos:[],tags:[]});
+}
+$('clear-filters').onclick=clearFilters;
+$('reset').onclick=()=>{
+  state=readState('');
+  controls();
+  $('tag-order').value='name';
+  sortTags();
+  clearFilters();
+};
+function sortTags(){
+  const byCount=$('tag-order').value==='count';
+  const list=$('tag-list');
+  const sorted=[...list.children].sort((a,b)=>
+    (byCount && Number(b.dataset.total)-Number(a.dataset.total)) ||
+    a.dataset.tag.localeCompare(b.dataset.tag,'ja'));
+  list.replaceChildren(...sorted);
+  list.scrollTop=0;
+}
+$('tag-order').onchange=sortTags;
+function filterTags(){
+  const q=normalize($('tag-query').value).trim().replace(/^#\s*/,'');
+  let visible=0;
+  for(const b of $('tag-list').children){
+    b.hidden=!normalize(b.dataset.tag).includes(q);
+    if(!b.hidden)visible++;
+  }
+  $('tag-list').scrollTop=0;
+  $('tag-empty').hidden=visible>0;
+}
 $('tag-query').oninput=filterTags;
 
 window.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();$('query').focus();}});
@@ -168,7 +217,14 @@ try{
   $('total').textContent=words.length.toLocaleString();
   const tags=new Map();words.forEach(w=>w.tags.forEach(t=>tags.set(t,(tags.get(t)||0)+1)));
   $('tag-total').textContent=tags.size;
-  for(const [tag,count] of [...tags].sort(([a],[b])=>a.localeCompare(b,'ja'))){const b=button('','tag-filter',()=>toggleTag(tag));b.dataset.tag=tag;b.setAttribute('aria-pressed','false');b.append(el('span','# '+tag,'tag-name'),el('span',count,'tag-number'));$('tag-list').append(b);}
+  for(const [tag,count] of tags){
+    const b=button('','tag-filter',()=>toggleTag(tag));
+    b.dataset.tag=tag;
+    b.dataset.total=count;
+    b.append(el('span','# '+tag,'tag-name'),el('span',count,'tag-number'));
+    $('tag-list').append(b);
+  }
+  sortTags();
   const positions=new Set([...classes.map(c=>c.name),...state.pos]);
   for(const pos of [...positions].sort((a,b)=>a.localeCompare(b,'ja'))){
     const b=button(pos,'pos-badge',()=>togglePos(pos));

@@ -1,6 +1,6 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {prepareWords,searchWords,readState,stateQuery} from '../site/assets/core.js';
+import {prepareWords,searchWords,readState,stateQuery,tagCounts} from '../site/assets/core.js';
 import {validate,loadAndValidate} from '../scripts/validate.mjs';
 const {config}=await loadAndValidate();
 const words=[
@@ -8,6 +8,17 @@ const words=[
  {id:'b',form:'VALUE',pos:'動詞',meanings:['別の意味'],tags:['タグ1']}
 ];
 const prepared=prepareWords(words);const state=values=>({...readState(''),...values});
+test('タグ件数はANDでは選択を含み、ORでは検索語と品詞だけを反映する',()=>{
+  const counts=filters=>{
+    const s=state({tags:['タグ2'],...filters});
+    return tagCounts(prepared,s,searchWords(prepared,s));
+  };
+  assert.equal(counts({}).get('タグ1'),1);
+  assert.equal(counts({mode:'any'}).get('タグ1'),2);
+  assert.equal(counts({mode:'any',pos:['動詞']}).has('タグ2'),false);
+  assert.equal(counts({mode:'any',q:'value'}).get('タグ1'),1);
+  assert.equal(counts({pos:['動詞']}).size,0);
+});
 test('日本語・発音・複数語・全角英字の検索',()=>{assert.equal(searchWords(prepared,state({q:'検索用 意味'}))[0].id,'a');assert.equal(searchWords(prepared,state({q:'ＴＥＳＴ'}))[0].id,'a');assert.equal(searchWords(prepared,state({q:'teːst'}))[0].id,'a');});
 test('タグAND/ORと品詞の組み合わせ',()=>{assert.equal(searchWords(prepared,state({tags:['タグ1','タグ2']})).length,1);assert.equal(searchWords(prepared,state({tags:['タグ1','タグ2'],mode:'any'})).length,2);assert.equal(searchWords(prepared,state({tags:['タグ1'],pos:['動詞']}))[0].id,'b');});
 test('未知タグと空検索',()=>{assert.equal(searchWords(prepared,state({tags:['ないタグ']})).length,0);assert.equal(searchWords(prepared,state({q:'  '})).length,words.length);});

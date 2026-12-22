@@ -54,23 +54,32 @@
                 <div class="filter-heading">
                     <h2><span class="filter-title">絞り込み</span><button id="filter-toggle" type="button"
                         aria-expanded="false" aria-controls="filter-panel">絞り込み<span id="filter-count"></span></button></h2>
-                    <button id="reset" class="text-button">リセット</button>
+                    <button id="clear-filters" class="text-button" disabled>絞り込み解除</button>
                 </div>
+                <div id="active-filters" class="active-filters" aria-label="選択した品詞とタグ"></div>
                 <div id="filter-panel">
                     <div class="filter-heading">
                         <h3 id="pos-label">品詞</h3><span class="small">複数選択可</span>
                     </div>
                     <div id="pos" role="group" aria-labelledby="pos-label"></div>
                     <div class="filter-heading tags-heading">
-                        <h3>タグ</h3><span class="small">複数選択可</span>
+                        <h3>タグ</h3>
+                        <select id="tag-order" aria-label="タグの並び順">
+                            <option value="name">名前順</option>
+                            <option value="count">収録語数順</option>
+                        </select>
                     </div><label class="sr-only" for="tag-query">タグを検索</label><input id="tag-query" type="search"
                         placeholder="タグを検索" autocomplete="off">
                     <fieldset class="match-mode">
                         <legend class="sr-only">タグの一致条件</legend><label><input type="radio" name="mode" value="all" checked>
                             すべて一致</label><label><input type="radio" name="mode" value="any"> どれか一致</label>
                     </fieldset>
-                    <div id="tag-list" class="tag-list"></div>
+                    <div id="tag-list" class="tag-list" aria-label="タグと該当語数"></div>
                     <p id="tag-empty" class="small" hidden>一致するタグはありません。</p>
+                    <div class="filter-actions">
+                        <button id="reset" class="text-button">すべてリセット</button>
+                        <button id="show-results" type="button" aria-controls="results-title">結果を見る</button>
+                    </div>
                 </div>
             </aside>
             <section class="results">
@@ -89,7 +98,6 @@
                         </div>
                     </div>
                 </div>
-                <div id="active-filters" class="active-filters" aria-label="選択した品詞とタグ"></div>
                 <div id="message" class="message" role="status" hidden></div>
                 <div id="cards" class="cards"></div>
                 <div class="list-more"><button id="load-more" type="button" class="outline" aria-controls="cards" hidden>さらに表示</button></div>

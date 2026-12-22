@@ -32,6 +32,16 @@ export function searchWords(words, state) {
   }
   return results;
 }
+// In OR mode show each tag's own count within the query and POS, not the union.
+export function tagCounts(words, state, results) {
+  const pool = state.mode === 'any' && state.tags.length
+    ? searchWords(words, {...state, tags:[]}) : results;
+  const counts = new Map();
+  for (const word of pool) {
+    for (const tag of word.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+  }
+  return counts;
+}
 export function readState(search) {
   const p = new URLSearchParams(search);
   return {q:p.get('q') ?? '', tags:[...new Set(p.getAll('tag'))], pos:[...new Set(p.getAll('pos').filter(Boolean))], mode:p.get('mode') === 'any' ? 'any':'all', sort:['form','updated'].includes(p.get('sort')) ? p.get('sort'):'source', page: Math.max(1, Math.min(100000, Number.parseInt(p.get('page'),10) || 1)), word:p.get('word') ?? ''};

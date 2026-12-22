@@ -2,7 +2,7 @@ import {setupNight} from './night.js?v=4';
 import {loadLanguageFont} from './language-font.js';
 void loadLanguageFont();
 import {classColors} from './appearance.js';
-import {prepareWords,searchWords,readState,stateQuery,normalize} from './core.js';
+import {prepareWords,searchWords,readState,stateQuery,normalize} from './core.js?v=search2';
 const $=id=>document.getElementById(id);
 const el=(tag,text,className)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n;};
 const button=(text,className,action)=>{const n=el('button',text,className);n.type='button';n.addEventListener('click',action);return n;};
@@ -32,9 +32,8 @@ function applyPosColor(node,name){
   node.style.setProperty('--pos-foreground',colors.foreground);
 }
 function posBadge(name){const node=el('span',name||'未分類','pos-badge');applyPosColor(node,name);return node;}
-function updatePosSelect(){
-  if($('pos').value)applyPosColor($('pos'),$('pos').value);
-  else{ $('pos').style.removeProperty('--pos-background');$('pos').style.removeProperty('--pos-foreground'); }
+function togglePos(pos){
+  change({pos:state.pos.includes(pos) ? state.pos.filter(p=>p!==pos) : [...state.pos,pos]});
 }
 let words=[], state=readState(location.search), currentWord=null, ready=false;
 const homeTitle = document.title;
@@ -61,7 +60,17 @@ function appendBatch(manual=false){
     const card=el('article',undefined,'word-card');const top=el('div',undefined,'card-top');top.append(posBadge(w.pos),el('span',String(i+1).padStart(3,'0'),'word-number'));
     const open=button('','word-open',()=>openWord(w.id));open.append(wordTitle('h3',w.form));open.setAttribute('aria-label',`${w.form} の詳細を開く`);
     const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));
-    card.append(top,open,el('p',pronunciationText(w),'pronunciation'),el('p',w.meanings.slice(0,2).join(' / ')+(w.meanings.length>2?' …':''),'meaning'),tags);fragment.append(card);
+    const info=el('div',undefined,'word-info');
+    info.append(open,el('p',pronunciationText(w),'pronunciation'));
+    if(w.matchedInflections){
+      info.append(el('p',w.matchedInflections.map(i=>i.label+' '+i.form).join(' / '),'matched-form'));
+    }
+    const meaning=el('p',w.meanings.slice(0,2).join(' / '),'meaning');
+    if(w.meanings.length>2){
+      meaning.append(el('span',' …','more-hint'),el('span',' / '+w.meanings.slice(2).join(' / '),'more-meanings'));
+    }
+    card.append(top,info,meaning,tags);
+    fragment.append(card);
   }
   $('cards').append(fragment);
   shown=end;
@@ -75,14 +84,19 @@ function render(){
   $('result-count').textContent=`${results.length.toLocaleString()} / ${words.length.toLocaleString()} 語`;
   $('cards').replaceChildren();
   appendBatch();
-  $('active-filters').replaceChildren(...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
+  const count=state.pos.length+state.tags.length;
+  $('filter-count').textContent=count ? '（'+count+'）' : '';
+  $('active-filters').replaceChildren(
+    ...state.pos.map(p=>button(p+' ×','active-filter',()=>togglePos(p))),
+    ...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
+  for(const b of $('pos').children)b.setAttribute('aria-pressed',String(state.pos.includes(b.value)));
   document.querySelectorAll('.tag-filter').forEach(b=>b.setAttribute('aria-pressed',String(state.tags.includes(b.dataset.tag))));
 
   $('message').hidden=results.length>0;
   if(!results.length)$('message').textContent=words.length?'一致する単語はありません。':'まだ単語が登録されていません。';
 }
 function controls(){
-  $('query').value=state.q;$('pos').value=state.pos;updatePosSelect();$('sort').value=state.sort;
+  $('query').value=state.q;$('sort').value=state.sort;
   document.querySelectorAll('[name=mode]').forEach(n=>n.checked=n.value===state.mode);
 }
 function section(title,node){const s=el('section',undefined,'detail-section');s.append(el('h3',title),node);return s;}
@@ -121,7 +135,23 @@ $('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog')){co
 $('copy-link').onclick=async()=>{if(!currentWord)return;const link=new URL(location.href);link.search=stateQuery({...readState(''),word:currentWord.id});link.hash='';try{await navigator.clipboard.writeText(link.href);$('copy-status').textContent='コピーしました';}catch{$('fallback-link').hidden=false;$('fallback-link').value=link.href;$('fallback-link').select();$('copy-status').textContent='下のURLをコピーしてください';}};
 $('about-button').onclick=()=>$('about-dialog').showModal();$('close-about').onclick=()=>$('about-dialog').close();
 $('query').addEventListener('input',()=>{if(ready)change({q:$('query').value});});
-$('pos').onchange=()=>{updatePosSelect();change({pos:$('pos').value});};$('sort').onchange=()=>change({sort:$('sort').value});
+$('sort').onchange=()=>change({sort:$('sort').value});
+const filterToggle=$('filter-toggle');
+filterToggle.onclick=()=>{
+  const expanded=filterToggle.getAttribute('aria-expanded')!=='true';
+  filterToggle.setAttribute('aria-expanded',String(expanded));
+  $('filter-panel').classList.toggle('expanded',expanded);
+};
+const views=document.querySelectorAll('[data-view]');
+function setView(view){
+  $('cards').classList.toggle('list-view',view==='list');
+  for(const b of views)b.setAttribute('aria-pressed',String(b.dataset.view===view));
+}
+try{if(localStorage.getItem('mintdic-view')==='list')setView('list');}catch{}
+for(const b of views)b.onclick=()=>{
+  setView(b.dataset.view);
+  try{localStorage.setItem('mintdic-view',b.dataset.view);}catch{}
+};
 for(const n of document.querySelectorAll('[name=mode]'))n.onchange=()=>change({mode:n.value});
 $('reset').onclick=()=>{state=readState('');controls();$('tag-query').value='';filterTags();render();syncURL();};
 function filterTags(){const q=normalize($('tag-query').value);let visible=0;document.querySelectorAll('.tag-filter').forEach(b=>{b.hidden=!normalize(b.dataset.tag).includes(q);if(!b.hidden)visible++;});$('tag-empty').hidden=visible>0;}
@@ -139,8 +169,13 @@ try{
   const tags=new Map();words.forEach(w=>w.tags.forEach(t=>tags.set(t,(tags.get(t)||0)+1)));
   $('tag-total').textContent=tags.size;
   for(const [tag,count] of [...tags].sort(([a],[b])=>a.localeCompare(b,'ja'))){const b=button('','tag-filter',()=>toggleTag(tag));b.dataset.tag=tag;b.setAttribute('aria-pressed','false');b.append(el('span','# '+tag,'tag-name'),el('span',count,'tag-number'));$('tag-list').append(b);}
-  const positions=new Set(classes.map(c=>c.name));if(state.pos)positions.add(state.pos);
-  for(const pos of [...positions].sort((a,b)=>a.localeCompare(b,'ja'))){const o=el('option',pos);o.value=pos;applyPosColor(o,pos);$('pos').append(o);}
+  const positions=new Set([...classes.map(c=>c.name),...state.pos]);
+  for(const pos of [...positions].sort((a,b)=>a.localeCompare(b,'ja'))){
+    const b=button(pos,'pos-badge',()=>togglePos(pos));
+    b.value=pos;
+    applyPosColor(b,pos);
+    $('pos').append(b);
+  }
   if(config.repositoryUrl){const url=new URL(config.repositoryUrl);if(url.protocol==='https:'&&url.hostname==='github.com'){$('repo-link').href=url.href;$('repo-link').hidden=false;$('site-footer').hidden=false;}}
   if(words.length) setupNight(words, openWord);
   ready=true;controls();render();if(state.word)openWord(state.word,false);syncURL();

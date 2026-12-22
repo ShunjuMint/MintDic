@@ -9,7 +9,7 @@ const words=prepareWords([
 const ids=values=>searchWords(words,{...readState(''),...values}).map(w=>w.id);
 test('初期表示と絞り込みでJSONの配列順を保持する',()=>{
  assert.deepEqual(ids({}),['z','a','m']);
- for(const filters of [{q:'共通'},{pos:'名詞'},{tags:['対象']}])assert.deepEqual(ids(filters),['z','m']);
+ for(const filters of [{q:'共通'},{pos:['名詞']},{tags:['対象']}])assert.deepEqual(ids(filters),['z','m']);
  assert.equal(readState('?sort=unknown').sort,'source');
 });
 test('明示的な並べ替えから登録順に戻せて元データを変更しない',()=>{

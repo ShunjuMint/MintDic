@@ -741,10 +741,6 @@ dialog::backdrop {
     margin-bottom: 12px;
   }
 
-  .filters>select {
-    max-width: 230px;
-  }
-
   .tags-heading {
     margin-top: 20px;
   }
@@ -947,14 +943,105 @@ dialog::backdrop {
   margin: 0;
 }
 
-#pos, #pos option {
-  background-color: var(--pos-background, var(--white));
-  color: var(--pos-foreground, var(--ink));
+#filter-toggle { display: none; }
+#filter-panel .filter-heading { margin-bottom: 12px; }
+#pos-label { font-size: var(--font-size-label); }
+#pos, .results-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
 }
-
-#pos option[value=""] {
-  --pos-background: var(--white);
-  --pos-foreground: var(--ink);
+#pos button { min-height: 36px; }
+#pos button[aria-pressed=false] {
+  color: var(--ink);
+  background: var(--white);
+}
+#pos button[aria-pressed=true] {
+  border-color: currentColor;
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+#pos button[aria-pressed=true]::before { content: "✓ "; }
+.results-tools { gap: 12px; }
+.view-switch {
+  display: flex;
+  padding: 3px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.view-switch button {
+  font-size: var(--font-size-small);
+  color: var(--muted);
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+.view-switch button[aria-pressed=true] {
+  color: var(--green);
+  background: var(--white);
+  box-shadow: 0 1px 3px #142d2026;
+  font-weight: 700;
+}
+.matched-form {
+  margin-top: 6px;
+  color: var(--green);
+  font-size: var(--font-size-label);
+  overflow-wrap: anywhere;
+}
+.cards:not(.list-view) .more-meanings, .list-view .more-hint { display: none; }
+.cards.list-view {
+  grid-template-columns: minmax(0,1fr);
+  gap: 8px;
+}
+.list-view .word-card {
+  --font-size-language-word: 2.5rem;
+  --font-size-romanization: 1.125rem;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.2fr);
+  grid-template-areas: "top tags" "word meaning";
+  align-items: center;
+  min-height: 0;
+  padding: 14px 18px;
+  gap: 6px 18px;
+}
+.list-view .card-top { grid-area: top; margin: 0; justify-content: start; }
+.list-view .word-info { grid-area: word; }
+.list-view .meaning { grid-area: meaning; margin: 0; }
+.list-view .card-tags { grid-area: tags; margin: 0; }
+@media(min-width:1000px) {
+  .list-view .word-card {
+    grid-template-columns: 6rem minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);
+    grid-template-areas: "top word meaning tags";
+  }
+  .list-view .card-top { flex-direction: column; align-items: start; }
+}
+@media(max-width:700px) {
+  .filter-title, #filter-panel:not(.expanded) { display: none; }
+  #filter-toggle { display: inline-flex; padding: 10px 0; align-items: center; }
+  #filter-toggle::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-left: 10px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  #filter-toggle[aria-expanded=true]::after { transform: rotate(225deg); }
+  .filters { padding-bottom: 8px; margin-bottom: 16px; }
+  .filters > .filter-heading { margin-bottom: 0; }
+  #filter-panel { padding: 12px 0; }
+  .results-tools { width: 100%; justify-content: space-between; gap: 8px; }
+  .view-switch button { padding: 9px 8px; }
+  .list-view .word-card {
+    --font-size-language-word: 2rem;
+    --font-size-romanization: 1rem;
+    padding: 12px;
+    gap: 8px;
+    grid-template-areas: "top top" "word meaning" "tags tags";
+  }
+  .list-view .card-top { justify-content: space-between; }
+  .list-view .card-tags:empty { display: none; }
 }
 
 /* フォントファイルは assets/fonts/ に配置します。

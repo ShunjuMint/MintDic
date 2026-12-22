@@ -14,8 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;600;700&amp;display=swap">
-    <link rel="stylesheet" href="./assets/style.css?v=d66a1c5e9f05">
-    <script type="module" src="./assets/app.js?v=night4"></script>
+    <link rel="stylesheet" href="./assets/style.css?v=search2">
+    <script type="module" src="./assets/app.js?v=search2"></script>
     <link rel="stylesheet" href="./assets/night.css?v=5">
 </head>
 
@@ -52,31 +52,44 @@
                     </div>
                 </dl>
                 <div class="filter-heading">
-                    <h2>絞り込み</h2><button id="reset" class="text-button">リセット</button>
-                </div><label class="field-label" for="pos">品詞</label><select id="pos">
-                    <option value="">すべての品詞</option>
-                </select>
-                <div class="filter-heading tags-heading">
-                    <h3>タグ</h3><span class="small">複数選択可</span>
-                </div><label class="sr-only" for="tag-query">タグを検索</label><input id="tag-query" type="search"
-                    placeholder="タグを検索" autocomplete="off">
-                <fieldset class="match-mode">
-                    <legend class="sr-only">タグの一致条件</legend><label><input type="radio" name="mode" value="all" checked>
-                        すべて一致</label><label><input type="radio" name="mode" value="any"> どれか一致</label>
-                </fieldset>
-                <div id="tag-list" class="tag-list"></div>
-                <p id="tag-empty" class="small" hidden>一致するタグはありません。</p>
+                    <h2><span class="filter-title">絞り込み</span><button id="filter-toggle" type="button"
+                        aria-expanded="false" aria-controls="filter-panel">絞り込み<span id="filter-count"></span></button></h2>
+                    <button id="reset" class="text-button">リセット</button>
+                </div>
+                <div id="filter-panel">
+                    <div class="filter-heading">
+                        <h3 id="pos-label">品詞</h3><span class="small">複数選択可</span>
+                    </div>
+                    <div id="pos" role="group" aria-labelledby="pos-label"></div>
+                    <div class="filter-heading tags-heading">
+                        <h3>タグ</h3><span class="small">複数選択可</span>
+                    </div><label class="sr-only" for="tag-query">タグを検索</label><input id="tag-query" type="search"
+                        placeholder="タグを検索" autocomplete="off">
+                    <fieldset class="match-mode">
+                        <legend class="sr-only">タグの一致条件</legend><label><input type="radio" name="mode" value="all" checked>
+                            すべて一致</label><label><input type="radio" name="mode" value="any"> どれか一致</label>
+                    </fieldset>
+                    <div id="tag-list" class="tag-list"></div>
+                    <p id="tag-empty" class="small" hidden>一致するタグはありません。</p>
+                </div>
             </aside>
             <section class="results">
                 <div class="results-heading">
                     <h2 id="results-title" tabindex="-1">単語 <span id="result-count" aria-live="polite">読み込み中…</span>
-                    </h2><label class="sort-label">並び順 <select id="sort">
+                    </h2>
+                    <div class="results-tools">
+                        <label class="sort-label">並び順 <select id="sort">
                             <option value="source">登録順</option>
                             <option value="form">綴り順</option>
-                            <option value="updated">更新日の新しい順</option>
+                            <option value="updated">更新日順</option>
                         </select></label>
+                        <div class="view-switch" role="group" aria-label="表示形式">
+                            <button type="button" data-view="grid" aria-pressed="true">カード</button>
+                            <button type="button" data-view="list" aria-pressed="false">リスト</button>
+                        </div>
+                    </div>
                 </div>
-                <div id="active-filters" class="active-filters" aria-label="選択したタグ"></div>
+                <div id="active-filters" class="active-filters" aria-label="選択した品詞とタグ"></div>
                 <div id="message" class="message" role="status" hidden></div>
                 <div id="cards" class="cards"></div>
                 <div class="list-more"><button id="load-more" type="button" class="outline" aria-controls="cards" hidden>さらに表示</button></div>

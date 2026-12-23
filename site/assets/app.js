@@ -81,7 +81,7 @@ function appendBatch(manual=false){
 function render(){
   results=searchWords(words,state);
   shown=0;state.page=1;
-  $('result-count').textContent=`${results.length.toLocaleString()} / ${words.length.toLocaleString()} 語`;
+  $('result-count').textContent=results.length===words.length ? `全${words.length.toLocaleString()}語` : `${results.length.toLocaleString()}語 / 全${words.length.toLocaleString()}語`;
   $('cards').replaceChildren();
   appendBatch();
   const count=state.pos.length+state.tags.length;
@@ -91,6 +91,9 @@ function render(){
     ...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
   for(const b of $('pos').children)b.setAttribute('aria-pressed',String(state.pos.includes(b.value)));
   $('clear-filters').disabled=!count;
+  $('tag-settings-toggle').textContent=state.tags.length>1 || state.mode==='any'
+    ? (state.mode==='all'?'すべて一致':'どれか一致') : 'タグ設定';
+  $('tag-settings-toggle').setAttribute('aria-label','タグ設定を開閉、現在は'+(state.mode==='all'?'すべて一致':'どれか一致'));
   $('show-results').textContent=results.length ? results.length.toLocaleString()+'語を見る' : '該当なし・閉じる';
   const counts=tagCounts(words,state,results);
   for(const b of $('tag-list').children){
@@ -165,7 +168,7 @@ function setView(view){
   $('cards').classList.toggle('list-view',view==='list');
   for(const b of views)b.setAttribute('aria-pressed',String(b.dataset.view===view));
 }
-try{if(localStorage.getItem('mintdic-view')==='list')setView('list');}catch{}
+try{if(localStorage.getItem('mintdic-view')==='grid')setView('grid');}catch{}
 for(const b of views)b.onclick=()=>{
   setView(b.dataset.view);
   try{localStorage.setItem('mintdic-view',b.dataset.view);}catch{}
@@ -194,6 +197,11 @@ function sortTags(){
   list.scrollTop=0;
 }
 $('tag-order').onchange=sortTags;
+$('tag-settings-toggle').onclick=()=>{
+  const settings=$('tag-settings');
+  settings.hidden=!settings.hidden;
+  $('tag-settings-toggle').setAttribute('aria-expanded',String(!settings.hidden));
+};
 function filterTags(){
   const q=normalize($('tag-query').value).trim().replace(/^#\s*/,'');
   let visible=0;

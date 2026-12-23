@@ -15,9 +15,9 @@
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="./assets/style.css?v=trial3">
-    <script type="module" src="./assets/app.js?v=trial1"></script>
+    <script type="module" src="./assets/app.js?v=pos1"></script>
     <link rel="stylesheet" href="./assets/night.css?v=5">
-    <link rel="stylesheet" href="./assets/dictionary.css?v=trial4">
+    <link rel="stylesheet" href="./assets/dictionary.css?v=pos1">
 </head>
 
 <body>
@@ -51,11 +51,15 @@
                 <div id="active-filters" class="active-filters" aria-label="選択した品詞とタグ"></div>
                 <div id="filter-panel">
                     <div class="filter-heading">
-                        <h3 id="pos-label">品詞</h3><span class="small">複数選択可</span>
+                        <h3 id="pos-label">品詞</h3><button id="clear-pos" class="text-button" type="button" disabled>品詞を解除</button>
                     </div>
                     <div id="pos" role="group" aria-labelledby="pos-label"></div>
+                    <section id="grammar" aria-labelledby="grammar-label" hidden>
+                        <h3 id="grammar-label">文法分類</h3>
+                        <div id="grammar-groups"></div>
+                    </section>
                     <div class="filter-heading tags-heading">
-                        <h3>タグ</h3>
+                        <h3>意味タグ</h3>
                         <button id="tag-settings-toggle" class="text-button" type="button" aria-controls="tag-settings" aria-expanded="false">タグ設定</button>
                     </div>
                     <div id="tag-settings" hidden>
@@ -68,8 +72,8 @@
                             すべて一致</label><label><input type="radio" name="mode" value="any"> どれか一致</label>
                     </fieldset>
                     </div>
-                    <label class="sr-only" for="tag-query">タグを検索</label>
-                    <input id="tag-query" type="search" placeholder="タグを検索" autocomplete="off">
+                    <label class="sr-only" for="tag-query">意味タグを検索</label>
+                    <input id="tag-query" type="search" placeholder="意味タグを検索" autocomplete="off">
                     <div id="tag-list" class="tag-list" aria-label="タグと該当語数"></div>
                     <p id="tag-empty" class="small" hidden>一致するタグはありません。</p>
                     <div class="filter-actions">

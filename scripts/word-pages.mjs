@@ -1,4 +1,5 @@
 import {mkdir, writeFile} from 'node:fs/promises';
+import {grammarTags} from '../site/assets/core.js';
 
 export const wordPath = id => 'words/' + encodeURIComponent(id) + '.html';
 
@@ -14,7 +15,8 @@ export async function writeWordPages(words, output, base, esc) {
     const title = word.form + '（' + meanings + '）｜人工言語Tum辞書';
     const body = [
       section('意味', '<ol>' + word.meanings.map(m => '<li>' + esc(m) + '</li>').join('') + '</ol>'),
-      section('タグ', paragraph(word.tags.join('・'))),
+      section('文法分類', paragraph(word.tags.filter(tag=>grammarTags.has(tag)).join('・'))),
+      section('意味タグ', paragraph(word.tags.filter(tag=>!grammarTags.has(tag)).join('・'))),
       section('語義', paragraph(word.sense ?? word.usage)),
       section('語法', paragraph(word.usageNote)),
       section('活用形', word.tumInflections.map(f => paragraph(f.label + '　' + f.form)).join('')),

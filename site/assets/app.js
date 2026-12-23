@@ -2,7 +2,7 @@ import {setupNight} from './night.js?v=4';
 import {loadLanguageFont} from './language-font.js';
 void loadLanguageFont();
 import {classColors} from './appearance.js';
-import {prepareWords,searchWords,readState,stateQuery,normalize,tagCounts} from './core.js?v=search2';
+import {prepareWords,searchWords,readState,stateQuery,normalize,tagCounts,grammarByPos,grammarTags,positionCounts} from './core.js?v=pos1';
 const $=id=>document.getElementById(id);
 const el=(tag,text,className)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n;};
 const button=(text,className,action)=>{const n=el('button',text,className);n.type='button';n.addEventListener('click',action);return n;};
@@ -33,7 +33,50 @@ function applyPosColor(node,name){
 }
 function posBadge(name){const node=el('span',name||'未分類','pos-badge');applyPosColor(node,name);return node;}
 function togglePos(pos){
-  change({pos:state.pos.includes(pos) ? state.pos.filter(p=>p!==pos) : [...state.pos,pos]});
+  if(!state.pos.includes(pos))return change({pos:[...state.pos,pos]});
+  change({pos:state.pos.filter(p=>p!==pos),
+    grammar:state.grammar.filter(tag=>!grammarByPos.get(pos)?.includes(tag))});
+}
+function toggleGrammar(pos,tag){
+  change({pos:state.pos.includes(pos)?state.pos:[...state.pos,pos],
+    grammar:state.grammar.includes(tag)?state.grammar.filter(t=>t!==tag):[...state.grammar,tag]});
+}
+function choice(name,action){
+  const label=el('label',undefined,'filter-choice');
+  const input=el('input');
+  input.type='checkbox';
+  input.value=name;
+  input.onchange=action;
+  label.append(input,el('span',name),el('span','0','choice-count'));
+  return label;
+}
+function setupPositions(positions,tags){
+  for(const pos of positions){
+    $('pos').append(choice(pos,()=>togglePos(pos)));
+    const options=(grammarByPos.get(pos)??[]).filter(t=>tags.has(t));
+    if(!options.length)continue;
+    const group=el('fieldset');
+    group.dataset.pos=pos;
+    group.append(el('legend',pos));
+    for(const tag of options)group.append(choice(tag,()=>toggleGrammar(pos,tag)));
+    $('grammar-groups').append(group);
+  }
+}
+function updatePositions(){
+  const counts=positionCounts(words,state);
+  const selected=new Set([...state.pos,...state.grammar]);
+  for(const label of document.querySelectorAll('.filter-choice')){
+    const input=label.firstElementChild;
+    const hits=counts.get(input.value)??0;
+    input.checked=selected.has(input.value);
+    input.disabled=!hits&&!input.checked;
+    label.lastElementChild.textContent=hits.toLocaleString();
+  }
+  for(const group of $('grammar-groups').children)group.hidden=!state.pos.includes(group.dataset.pos);
+  const visible=$('grammar-groups').querySelectorAll('fieldset:not([hidden])');
+  $('grammar').hidden=!visible.length;
+  for(const group of visible)group.querySelector('legend').classList.toggle('sr-only',visible.length===1);
+  $('clear-pos').disabled=!state.pos.length;
 }
 let words=[], state=readState(location.search), currentWord=null, ready=false;
 const homeTitle = document.title;
@@ -49,7 +92,17 @@ function setCanonical(path) {
 function syncURL(){const query=stateQuery(state);history.replaceState(null,'',location.pathname+(query?'?'+query:'')+location.hash);}
 function change(values){Object.assign(state,values,{page:1});render();syncURL();}
 function toggleTag(tag){change({tags:state.tags.includes(tag)?state.tags.filter(t=>t!==tag):[...state.tags,tag]});}
-function tagChip(tag){return button('# '+tag,'tag-chip',()=>{if($('word-dialog').open)closeWord();if($('night').open)$('night').close();toggleTag(tag);});}
+function tagChip(tag,pos){
+  const grammar=grammarTags.has(tag);
+  const chip=button(grammar?tag:'# '+tag,grammar?'tag-chip grammar-chip':'tag-chip',()=>{
+    if($('word-dialog').open)closeWord();
+    if($('night').open)$('night').close();
+    if(grammar)toggleGrammar(pos,tag);
+    else toggleTag(tag);
+  });
+  if(grammar)chip.title='文法分類で絞り込む';
+  return chip;
+}
 function appendBatch(manual=false){
   observer?.unobserve(more);
   if(shown>=results.length){more.hidden=true;return;}
@@ -60,7 +113,7 @@ function appendBatch(manual=false){
     const card=el('article',undefined,'word-card');const top=el('div',undefined,'card-top');top.append(posBadge(w.pos),el('span',String(i+1).padStart(3,'0'),'word-number'));
     const open=button('','word-open',()=>openWord(w.id));open.append(wordTitle('h3',w.form));open.setAttribute('aria-label',`${w.form} の詳細を開く`);
     open.setAttribute('aria-haspopup','dialog');
-    const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));
+    const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t,w.pos)));
     const info=el('div',undefined,'word-info');
     info.append(open,el('p',pronunciationText(w),'pronunciation'));
     if(w.matchedInflections){
@@ -103,12 +156,14 @@ function render(){
   $('result-count').textContent=results.length===words.length ? `全${words.length.toLocaleString()}語` : `${results.length.toLocaleString()}語 / 全${words.length.toLocaleString()}語`;
   $('cards').replaceChildren();
   appendBatch();
-  const count=state.pos.length+state.tags.length;
+  const fullPositions=state.pos.filter(pos=>!grammarByPos.get(pos)?.some(t=>state.grammar.includes(t)));
+  const count=fullPositions.length+state.grammar.length+state.tags.length;
   $('filter-count').textContent=count ? '（'+count+'）' : '';
   $('active-filters').replaceChildren(
-    ...state.pos.map(p=>button(p+' ×','active-filter',()=>togglePos(p))),
+    ...fullPositions.map(p=>button(p+' ×','active-filter',()=>togglePos(p))),
+    ...state.grammar.map(t=>button(t+' ×','active-filter',()=>change({grammar:state.grammar.filter(g=>g!==t)}))),
     ...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
-  for(const b of $('pos').children)b.setAttribute('aria-pressed',String(state.pos.includes(b.value)));
+  updatePositions();
   $('clear-filters').disabled=!count;
   $('tag-settings-toggle').textContent=state.tags.length>1 || state.mode==='any'
     ? (state.mode==='all'?'すべて一致':'どれか一致') : 'タグ設定';
@@ -145,7 +200,11 @@ function openWord(id,writeURL=true){
   const pronunciation=pronunciationText(w);
   if(pronunciation)body.append(el('p',pronunciation,'pronunciation'));
   const meanings=el('ol');w.meanings.forEach(m=>meanings.append(el('li',m)));body.append(section('意味',meanings));
-  if(w.tags.length){const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));body.append(section('タグ',tags));}
+  for(const [name,grammar] of [['文法分類',true],['意味タグ',false]]){
+    const tags=el('div',undefined,'card-tags');
+    for(const t of w.tags)if(grammarTags.has(t)===grammar)tags.append(tagChip(t,w.pos));
+    if(tags.childElementCount)body.append(section(name,tags));
+  }
   const sense = w.sense ?? w.usage;
   for (const [label, text] of [['語義', sense], ['語法', w.usageNote]]) {
     if (typeof text === 'string' && text.trim()) body.append(section(label, el('p', text, 'paragraph')));
@@ -196,8 +255,9 @@ for(const n of document.querySelectorAll('[name=mode]'))n.onchange=()=>change({m
 function clearFilters(){
   $('tag-query').value='';
   filterTags();
-  change({pos:[],tags:[]});
+  change({pos:[],grammar:[],tags:[]});
 }
+$('clear-pos').onclick=()=>change({pos:[],grammar:[]});
 $('clear-filters').onclick=clearFilters;
 $('reset').onclick=()=>{
   state=readState('');
@@ -245,6 +305,7 @@ try{
   const tags=new Map();words.forEach(w=>w.tags.forEach(t=>tags.set(t,(tags.get(t)||0)+1)));
   $('tag-total').textContent=tags.size;
   for(const [tag,count] of tags){
+    if(grammarTags.has(tag))continue;
     const b=button('','tag-filter',()=>toggleTag(tag));
     b.dataset.tag=tag;
     b.dataset.total=count;
@@ -253,12 +314,7 @@ try{
   }
   sortTags();
   const positions=new Set([...classes.map(c=>c.name),...state.pos]);
-  for(const pos of [...positions].sort((a,b)=>a.localeCompare(b,'ja'))){
-    const b=button(pos,'pos-badge',()=>togglePos(pos));
-    b.value=pos;
-    applyPosColor(b,pos);
-    $('pos').append(b);
-  }
+  setupPositions(positions,tags);
   if(config.repositoryUrl){const url=new URL(config.repositoryUrl);if(url.protocol==='https:'&&url.hostname==='github.com'){$('repo-link').href=url.href;$('repo-link').hidden=false;$('site-footer').hidden=false;}}
   if(words.length) setupNight(words, openWord);
   ready=true;controls();render();if(state.word)openWord(state.word,false);syncURL();

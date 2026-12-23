@@ -27,6 +27,8 @@ test('複数ファイルの例文を参照順に公開し、共有例文の修�
   const run=(script,args=[])=>spawnSync(process.execPath,[path.join(root,'scripts',script),...args],{cwd:root,encoding:'utf8'});
   try{
     await cp(new URL('../scripts/',import.meta.url),path.join(root,'scripts'),{recursive:true});
+    await cp(new URL('../site/assets/core.js',import.meta.url),path.join(root,'site/assets/core.js'));
+    await write('package.json',{type:'module'});
     await mkdir(path.join(root,'site/data/word class'),{recursive:true});
     await mkdir(path.join(root,'site/data/vocabulary/noun'),{recursive:true});
     await mkdir(path.join(root,'site/data/sample sentence'),{recursive:true});

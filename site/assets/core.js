@@ -1,4 +1,26 @@
 export const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase('ja');
+// Display classification only. Vocabulary and inflection rules keep their original tags.
+export const grammarByPos = new Map([
+  ['名詞', ['人称','数詞']],
+  ['動詞', ['第一動詞','第二動詞']],
+  ['修飾詞', ['第一修飾詞','第二修飾詞']],
+  ['接続詞', ['並列','選択']],
+  ['機能詞', ['名詞機能語','動詞機能語','助動機能詞','格','相','節','モダリティ']],
+  ['疑問詞', ['代名疑問詞','修飾疑問詞','疑問']]
+]);
+export const grammarTags = new Set([...grammarByPos.values()].flat());
+
+export function positionCounts(words,state) {
+  const pool=searchWords(words,{...state,pos:[],grammar:[]});
+  const counts=new Map();
+  for(const w of pool){
+    counts.set(w.pos,(counts.get(w.pos)??0)+1);
+    for(const tag of w.tags){
+      if(grammarTags.has(tag))counts.set(tag,(counts.get(tag)??0)+1);
+    }
+  }
+  return counts;
+}
 export function prepareWords(words) {
   return words.map(w => ({
     ...w,
@@ -13,8 +35,15 @@ export function searchWords(words, state) {
   const query = normalize(state.q).trim();
   const tokens = query.split(/\s+/).filter(Boolean);
   const results = [];
+  const subgroups = new Map();
+  for(const pos of state.pos){
+    const chosen=(grammarByPos.get(pos)??[]).filter(tag=>state.grammar?.includes(tag));
+    if(chosen.length)subgroups.set(pos,chosen);
+  }
   for (const w of words) {
     if (state.pos.length && !state.pos.includes(w.pos)) continue;
+    const group=subgroups.get(w.pos);
+    if(group && !group.some(tag=>w.tags.includes(tag)))continue;
     if (state.tags.length && !(state.mode === 'any' ? state.tags.some(t => w.tags.includes(t)) : state.tags.every(t => w.tags.includes(t)))) continue;
     // Match whole inflections only, so short fragments don't pull in every conjugation.
     const matches = w._inflections.filter(i => i.key && (i.key === query || tokens.includes(i.key)));
@@ -44,13 +73,16 @@ export function tagCounts(words, state, results) {
 }
 export function readState(search) {
   const p = new URLSearchParams(search);
-  return {q:p.get('q') ?? '', tags:[...new Set(p.getAll('tag'))], pos:[...new Set(p.getAll('pos').filter(Boolean))], mode:p.get('mode') === 'any' ? 'any':'all', sort:['form','updated'].includes(p.get('sort')) ? p.get('sort'):'source', page: Math.max(1, Math.min(100000, Number.parseInt(p.get('page'),10) || 1)), word:p.get('word') ?? ''};
+  const pos=[...new Set(p.getAll('pos').filter(Boolean))];
+  const grammar=[...new Set(p.getAll('grammar'))].filter(tag=>pos.some(part=>grammarByPos.get(part)?.includes(tag)));
+  return {q:p.get('q') ?? '', tags:[...new Set(p.getAll('tag'))], pos, grammar, mode:p.get('mode') === 'any' ? 'any':'all', sort:['form','updated'].includes(p.get('sort')) ? p.get('sort'):'source', page: Math.max(1, Math.min(100000, Number.parseInt(p.get('page'),10) || 1)), word:p.get('word') ?? ''};
 }
 export function stateQuery(s) {
   const p = new URLSearchParams();
   if(s.q) p.set('q',s.q);
   s.tags.forEach(t=>p.append('tag',t));
   s.pos.forEach(pos=>p.append('pos',pos));
+  s.grammar?.forEach(tag=>p.append('grammar',tag));
   if(s.mode==='any') p.set('mode','any');
   if(s.sort==='updated'||s.sort==='form') p.set('sort',s.sort);
   if(s.page>1) p.set('page',String(s.page));

@@ -32,10 +32,29 @@
 .filters { padding-right: 22px; }
 .filters > .filter-heading { margin-bottom: 16px; min-height: 36px; }
 #filter-panel .filter-heading { margin-bottom: 8px; }
-#pos { gap: 5px; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); }
-#pos button { border-radius: 2px; font-size: .8125rem; padding: 4px 0; min-height: 34px; }
-#pos button[aria-pressed=true] { box-shadow: none; }
-#pos button[aria-pressed=false]:hover { background: var(--hover); }
+#pos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 12px; }
+#clear-pos { font-size: var(--font-size-small); }
+#clear-pos:disabled { visibility: hidden; }
+.filter-choice {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 5px;
+  align-items: center;
+  min-height: 34px;
+  cursor: pointer;
+  font-size: var(--font-size-small);
+}
+.filter-choice input { margin: 0; width: 14px; height: 14px; accent-color: var(--green); }
+.filter-choice:has(:disabled) { opacity: .55; cursor: default; }
+.filter-choice:has(:checked) { color: var(--green); font-weight: 600; }
+.filter-choice:has(:enabled):hover { background: var(--hover); }
+.choice-count { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .75rem; }
+#grammar { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+#grammar-label { font-size: var(--font-size-label); }
+#grammar fieldset { border: none; margin: 8px 0 0; padding: 0 0 0 12px; min-width: 0; }
+#grammar legend { padding: 0; color: var(--muted); font-size: var(--font-size-small); }
+#grammar fieldset:has(.sr-only) { padding-left: 0; }
+.word-card .tag-chip.grammar-chip { color: var(--green); font-weight: 500; }
 #clear-filters:disabled { visibility: hidden; }
 .tags-heading { margin-top: 20px; }
 #tag-query { padding: 7px 10px; border-radius: 2px; }
@@ -123,7 +142,10 @@ dialog:not(#night)::backdrop { backdrop-filter: none; }
   .sort-label select { padding-left: 8px; padding-right: 24px; }
   .sort-label::after { right: 10px; }
   .view-switch button { min-height: 40px; padding-inline: 7px; }
-  #pos button, .tag-filter { min-height: 40px; }
+  .filter-choice, .tag-filter { min-height: 40px; }
+  .filter-choice input { width: 16px; height: 16px; }
+  #pos { column-gap: 22px; }
+  #grammar fieldset:not([hidden]) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 18px; padding: 0; }
   #tag-query { font-size: 1rem; }
   .tag-list { gap: 5px; }
 }

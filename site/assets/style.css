@@ -418,12 +418,6 @@ select,#tag-query {
   line-height: 1.25;
 }
 
-.word-open:hover {
-  color: var(--green);
-  text-decoration: underline;
-  text-underline-offset: 6px;
-}
-
 .pronunciation {
   font-size: var(--font-size-label);
   color: var(--muted);

@@ -1112,6 +1112,7 @@ dialog::backdrop {
 
 #word-title .romanization {
   font-size: var(--font-size-romanization-detail);
+  color: var(--green);
 }
 
 /* 読み込み中も表示領域とアクセシブルな名前を維持します。 */
@@ -1137,7 +1138,9 @@ dialog::backdrop {
   line-height: 1.2;
 }
 #word-title {
-  padding-top: var(--font-size-romanization-detail);
+  color: var(--ink);
+  margin-top: .5rem;
+  padding: calc(var(--font-size-romanization-detail) + .4em) 0 .1em;
 }
 
 /* 辞書・文法書の相互リンクで共通の表示 */
@@ -1189,13 +1192,13 @@ header nav .site-switch:focus-visible {
 }
 
 /* 章・節・項の見出し */
-.markdown-body h1, #word-title {
+.markdown-body h1 {
   background: var(--green);
   color: var(--white);
   border-radius: 4px;
   padding: .55em .8em;
 }
-.markdown-body h1 .romanization, #word-title .romanization { color: var(--white); }
+.markdown-body h1 .romanization { color: var(--white); }
 .markdown-body h2, .detail-section h3 {
   border: 0;
   border-inline-start: 4px solid var(--green);
@@ -1211,7 +1214,6 @@ header nav .site-switch:focus-visible {
   padding: .45em .65em;
 }
 .markdown-body :is(h1,h2,h3):has(ruby) { padding-block-start: 1.1em; }
-#word-title { margin-top: .5rem; padding-top: calc(var(--font-size-romanization-detail) + .4em); }
 .detail-section { border-top: 0; padding-top: 0; }
 .detail-section h3 { font-size: var(--font-size-label); letter-spacing: normal; }
 

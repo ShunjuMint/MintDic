@@ -103,6 +103,7 @@ dialog:not(#night)::backdrop { backdrop-filter: none; }
   border-top: 1px solid var(--line);
 }
 .word-card {
+  cursor: pointer;
   transition: none;
   --font-size-language-word: 2.5rem;
   --font-size-romanization: 1.125rem;

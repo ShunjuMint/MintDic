@@ -59,6 +59,7 @@ function appendBatch(manual=false){
     const w=results[i];
     const card=el('article',undefined,'word-card');const top=el('div',undefined,'card-top');top.append(posBadge(w.pos),el('span',String(i+1).padStart(3,'0'),'word-number'));
     const open=button('','word-open',()=>openWord(w.id));open.append(wordTitle('h3',w.form));open.setAttribute('aria-label',`${w.form} の詳細を開く`);
+    open.setAttribute('aria-haspopup','dialog');
     const tags=el('div',undefined,'card-tags');w.tags.forEach(t=>tags.append(tagChip(t)));
     const info=el('div',undefined,'word-info');
     info.append(open,el('p',pronunciationText(w),'pronunciation'));
@@ -78,6 +79,24 @@ function appendBatch(manual=false){
   if(manual) $('cards').children[start].querySelector('.word-open').focus();
   if(!more.hidden) observer?.observe(more);
 }
+// Touch browsers can shift a click across the separator between two rows.
+const cards=$('cards');
+let touchedCard=null;
+cards.addEventListener('pointerdown',event=>{
+  touchedCard=event.pointerType==='touch'
+    ? document.elementFromPoint(event.clientX,event.clientY)?.closest('.word-card') : null;
+});
+cards.addEventListener('pointercancel',()=>{touchedCard=null;});
+cards.addEventListener('click',event=>{
+  const card=touchedCard ?? event.target.closest('.word-card');
+  touchedCard=null;
+  if(!card || !cards.contains(card) || event.target.closest('button, a') || event.defaultPrevented)return;
+  const selection=window.getSelection();
+  if(selection && !selection.isCollapsed && selection.containsNode(card,true))return;
+  const open=card.querySelector('.word-open');
+  open.focus({preventScroll:true});
+  open.click();
+});
 function render(){
   results=searchWords(words,state);
   shown=0;state.page=1;

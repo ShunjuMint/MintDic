@@ -160,8 +160,8 @@ function render(){
   const count=fullPositions.length+state.grammar.length+state.tags.length;
   $('filter-count').textContent=count ? '（'+count+'）' : '';
   $('active-filters').replaceChildren(
-    ...fullPositions.map(p=>button(p+' ×','active-filter',()=>togglePos(p))),
-    ...state.grammar.map(t=>button(t+' ×','active-filter',()=>change({grammar:state.grammar.filter(g=>g!==t)}))),
+    ...fullPositions.map(p=>button(p+' ×','active-filter pos-summary',()=>togglePos(p))),
+    ...state.grammar.map(t=>button(t+' ×','active-filter pos-summary',()=>change({grammar:state.grammar.filter(g=>g!==t)}))),
     ...state.tags.map(t=>button('# '+t+' ×','active-filter',()=>toggleTag(t))));
   updatePositions();
   $('clear-filters').disabled=!count;

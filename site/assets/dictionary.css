@@ -8,7 +8,6 @@
   border-bottom-color: var(--green);
 }
 .brand-group { margin-left: -8px; }
-.brand { font-size: 1.22rem; color: var(--green); }
 .header nav { gap: 20px; }
 .header .nav-item {
   display: inline-flex;
@@ -111,7 +110,6 @@ dialog:not(#night)::backdrop { backdrop-filter: none; }
   .header, main { padding-inline: 16px; }
   .header { grid-template-columns: 1fr auto; padding-block: 6px 12px; gap: 6px; }
   .header .brand-group { gap: 0; }
-  .header .brand { font-size: 1rem; }
   .header nav { flex-wrap: nowrap; gap: 12px; }
   .header nav, .sort-label, .view-switch button { font-size: .8125rem; }
   .search-area { grid-column: 1/-1; grid-row: 2; }
